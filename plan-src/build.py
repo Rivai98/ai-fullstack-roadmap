@@ -2,6 +2,7 @@
 import json, datetime as dt
 from src import *
 from weeks import WEEKS
+import dsa as DSAPLAN
 START = dt.date(2026, 11, 29)  # Sunday
 DAYN = ['الاتنين','التلات','الأربع','الخميس','الجمعة','السبت','الأحد']  # python weekday 0=Mon
 MON = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']
@@ -13,9 +14,9 @@ days=[]; weeks=[]
 for w in WEEKS:
     n=w['n']; ws=START+dt.timedelta(days=7*(n-1)); we=ws+dt.timedelta(days=6)
     weeks.append(dict(n=n, ph=w['ph'], phase=PH[w['ph']][0], title=w['title'], product=w['product'], goal=w['goal'],
-        learn=w['learn'], done=w['done'], dsa=w['dsa'], gate=w.get('gate'), test=w['test'],
+        learn=w['learn'], done=w['done'], dsa=DSAPLAN.W[n-1]['topic'], gate=w.get('gate'), test=w['test'],
         start=ws.isoformat(), end=we.isoformat(), range=f'{short(ws)} – {short(we)}',
-        probs=[[a,LC+b+'/'] for a,b in w['probs']]))
+        probs=[list(x[3]) for x in DSAPLAN.W[n-1]['days'] if x[3]]))
     apply_t = 'التقديم (ساعة)' if n>=10 else 'التقديم (30 د)'
     apply_d = ('5 طلبات جودة + لينك ShipOps + follow-up + referral.' if n>=10 else 'وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.')
     if n>=13: apply_d += ' وضيف شركات remote برا.'
@@ -32,7 +33,7 @@ for w in WEEKS:
             ]
             days.append(dict(base, kind='light', gate=False, topic=f'مراجعة الأسبوع {n}', title=f'{base["dn"]} · مراجعة الأسبوع {n}', tasks=tasks))
             continue
-        x=w['days'][wi]; pn,pslug=w['probs'][wi]; wi+=1
+        x=w['days'][wi]; ds=DSAPLAN.W[n-1]['days'][wi]; wi+=1
         src=x['srcs']; main=src[0]; alts=src[1:]
         ld = f'{main[0]}: {main[2]}' if main[2] else main[0]
         if alts: ld += '. لو حابب تسمعه من حد تاني: ' + '، '.join(f'{a[0]}' + (f' ({a[2]})' if a[2] else '') for a in alts)
@@ -40,7 +41,7 @@ for w in WEEKS:
         tasks=[
           dict(ic='📘',k='learn',t=f'الدرس: {x["ltitle"]} (ساعتين)',d=ld,l=[[a[0],a[1]] for a in src]),
           dict(ic='🚪' if gate else '🛠️',k='build',t=(x['btitle'][2:] if gate and x['btitle'][:1] in '🚪🏁' else x['btitle'])+' (ساعتين)',d=x['bdesc'],l=[]),
-          dict(ic='🧩',k='dsa',t=f'DSA: {w["dsa"]} (ساعة)',d=(f'مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: {pn}. واشرح الحل بصوتك بالإنجليزي.' if wi==1 else f'المسألة: {pn}. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.'),l=[[pn,LC+pslug+'/'],['NeetCode',NEET]]),
+          dict(ic='🧩',k='dsa',t=f'DSA: {ds[0]} (ساعة)',d=' '.join(p for p in [ds[1], (f'ولو فاضل وقت: {ds[3][0]}.' if ds[3] else '')] if p),l=[list(x) for x in ds[2]]+([list(ds[3])] if ds[3] else [])),
           dict(ic='📨',k='apply',t=apply_t,d=apply_d,l=[['موقع الوظايف',JOBS]]),
           dict(ic='✍️',k='log',t='التسجيل (20 د)',d='ملاحظة في ملاحظاتي + commit + سطر في سجل الإنجازات.',l=[['ملاحظاتي',NOTES],['سجل الإنجازات',BRAG]]),
         ]

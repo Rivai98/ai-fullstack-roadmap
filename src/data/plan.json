@@ -47,7 +47,7 @@
 "الكود على GitHub بـ commits واضحة",
 "نسخة منشورة بلينك"
 ],
-"dsa": "Big-O + Arrays",
+"dsa": "++C: مراجعة Arrays + 2D Arrays",
 "gate": null,
 "test": "جاوب الـ10 أسئلة في صفحة «مراجعة JavaScript السريعة»، واكتب تمارين 1–5 من دماغك.",
 "start": "2026-11-29",
@@ -59,24 +59,24 @@
 "https://leetcode.com/problems/running-sum-of-1d-array/"
 ],
 [
-"Max Consecutive Ones",
-"https://leetcode.com/problems/max-consecutive-ones/"
+"Matrix Diagonal Sum",
+"https://leetcode.com/problems/matrix-diagonal-sum/"
 ],
 [
-"Remove Element",
-"https://leetcode.com/problems/remove-element/"
+"Transpose Matrix",
+"https://leetcode.com/problems/transpose-matrix/"
 ],
 [
-"Squares of a Sorted Array",
-"https://leetcode.com/problems/squares-of-a-sorted-array/"
+"Richest Customer Wealth",
+"https://leetcode.com/problems/richest-customer-wealth/"
 ],
 [
-"Merge Sorted Array",
-"https://leetcode.com/problems/merge-sorted-array/"
+"Rotate Image",
+"https://leetcode.com/problems/rotate-image/"
 ],
 [
-"Best Time to Buy and Sell Stock",
-"https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+"Find Winner on a Tic Tac Toe Game",
+"https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/"
 ]
 ]
 },
@@ -102,7 +102,7 @@
 "تقرير اليوم بالأعداد",
 "v0.2 منشورة"
 ],
-"dsa": "Strings",
+"dsa": "++C: Functions + Recursion",
 "gate": null,
 "test": "من غير AI (30 د): صفحة بتعرض لستة من array، وفيها فلتر بزرار، وتشتغل على الموبايل.",
 "start": "2026-12-06",
@@ -110,28 +110,28 @@
 "range": "6 ديسمبر – 12 ديسمبر",
 "probs": [
 [
+"Fizz Buzz",
+"https://leetcode.com/problems/fizz-buzz/"
+],
+[
+"Subtract the Product and Sum of Digits",
+"https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/"
+],
+[
+"Count Odd Numbers in an Interval",
+"https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/"
+],
+[
+"Fibonacci Number",
+"https://leetcode.com/problems/fibonacci-number/"
+],
+[
+"Power of Two",
+"https://leetcode.com/problems/power-of-two/"
+],
+[
 "Reverse String",
 "https://leetcode.com/problems/reverse-string/"
-],
-[
-"Valid Palindrome",
-"https://leetcode.com/problems/valid-palindrome/"
-],
-[
-"Valid Anagram",
-"https://leetcode.com/problems/valid-anagram/"
-],
-[
-"Longest Common Prefix",
-"https://leetcode.com/problems/longest-common-prefix/"
-],
-[
-"First Unique Character in a String",
-"https://leetcode.com/problems/first-unique-character-in-a-string/"
-],
-[
-"Is Subsequence",
-"https://leetcode.com/problems/is-subsequence/"
 ]
 ]
 },
@@ -157,7 +157,7 @@
 "README فيه screenshots",
 "عديت بوابة الرجوع"
 ],
-"dsa": "Hashing",
+"dsa": "++C: Recursion + مشروع + Struct",
 "gate": "بوابة الرجوع",
 "test": "اشرح بصوتك: إيه اللي بيحصل من ساعة ما تكتب fetch لحد ما الداتا تظهر؟ وإيه الفرق بين then وawait؟",
 "start": "2026-12-13",
@@ -165,28 +165,28 @@
 "range": "13 ديسمبر – 19 ديسمبر",
 "probs": [
 [
-"Two Sum",
-"https://leetcode.com/problems/two-sum/"
+"Watermelon (Codeforces)",
+"https://codeforces.com/problemset/problem/4/A"
 ],
 [
-"Contains Duplicate",
-"https://leetcode.com/problems/contains-duplicate/"
+"Way Too Long Words (Codeforces)",
+"https://codeforces.com/problemset/problem/71/A"
 ],
 [
-"Majority Element",
-"https://leetcode.com/problems/majority-element/"
+"Team (Codeforces)",
+"https://codeforces.com/problemset/problem/231/A"
 ],
 [
-"Ransom Note",
-"https://leetcode.com/problems/ransom-note/"
+"Bit++ (Codeforces)",
+"https://codeforces.com/problemset/problem/282/A"
 ],
 [
-"Isomorphic Strings",
-"https://leetcode.com/problems/isomorphic-strings/"
+"Domino piling (Codeforces)",
+"https://codeforces.com/problemset/problem/50/A"
 ],
 [
-"Group Anagrams",
-"https://leetcode.com/problems/group-anagrams/"
+"Beautiful Matrix (Codeforces)",
+"https://codeforces.com/problemset/problem/263/A"
 ]
 ]
 },
@@ -214,7 +214,7 @@
 "Postgres شغال في Docker وفيه الجداول وبيانات تجريبية",
 "5 queries بـ JOIN وGROUP BY"
 ],
-"dsa": "Two Pointers",
+"dsa": "++C: Templates + STL",
 "gate": null,
 "test": "من غير مساعدة: 5 queries على جداول ShipOps (WHERE، ORDER BY، JOIN، GROUP BY، COUNT).",
 "start": "2026-12-20",
@@ -222,28 +222,28 @@
 "range": "20 ديسمبر – 26 ديسمبر",
 "probs": [
 [
-"Move Zeroes",
-"https://leetcode.com/problems/move-zeroes/"
+"Two Sum",
+"https://leetcode.com/problems/two-sum/"
 ],
 [
-"Two Sum II",
-"https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+"Contains Duplicate",
+"https://leetcode.com/problems/contains-duplicate/"
 ],
 [
-"Remove Duplicates from Sorted Array",
-"https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+"Valid Anagram",
+"https://leetcode.com/problems/valid-anagram/"
 ],
 [
-"Valid Palindrome II",
-"https://leetcode.com/problems/valid-palindrome-ii/"
+"Valid Parentheses",
+"https://leetcode.com/problems/valid-parentheses/"
 ],
 [
-"Container With Most Water",
-"https://leetcode.com/problems/container-with-most-water/"
+"Group Anagrams",
+"https://leetcode.com/problems/group-anagrams/"
 ],
 [
-"3Sum",
-"https://leetcode.com/problems/3sum/"
+"Top K Frequent Elements",
+"https://leetcode.com/problems/top-k-frequent-elements/"
 ]
 ]
 },
@@ -272,7 +272,7 @@
 "المندوب يشوف شحناته بس",
 "تحديث الحالة جوه transaction"
 ],
-"dsa": "Sliding Window",
+"dsa": "++C: مشروع Library + Pointers",
 "gate": null,
 "test": "ارسم بإيدك: request بيعدي بإيه في Express (middleware ← validation ← auth ← route ← DB ← response).",
 "start": "2026-12-27",
@@ -280,28 +280,28 @@
 "range": "27 ديسمبر – 2 يناير",
 "probs": [
 [
-"Maximum Average Subarray I",
-"https://leetcode.com/problems/maximum-average-subarray-i/"
+"Stones on the Table (Codeforces)",
+"https://codeforces.com/problemset/problem/266/A"
 ],
 [
-"Contains Duplicate II",
-"https://leetcode.com/problems/contains-duplicate-ii/"
+"Helpful Maths (Codeforces)",
+"https://codeforces.com/problemset/problem/339/A"
 ],
 [
-"Longest Substring Without Repeating Characters",
-"https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+"Word Capitalization (Codeforces)",
+"https://codeforces.com/problemset/problem/281/A"
 ],
 [
-"Minimum Size Subarray Sum",
-"https://leetcode.com/problems/minimum-size-subarray-sum/"
+"Petya and Strings (Codeforces)",
+"https://codeforces.com/problemset/problem/112/A"
 ],
 [
-"Permutation in String",
-"https://leetcode.com/problems/permutation-in-string/"
+"Boy or Girl (Codeforces)",
+"https://codeforces.com/problemset/problem/236/A"
 ],
 [
-"Longest Repeating Character Replacement",
-"https://leetcode.com/problems/longest-repeating-character-replacement/"
+"Anton and Danik (Codeforces)",
+"https://codeforces.com/problemset/problem/734/A"
 ]
 ]
 },
@@ -331,7 +331,7 @@
 "migrations بـ Drizzle",
 "عديت بوابة الباك إند"
 ],
-"dsa": "Stack & Queue",
+"dsa": "++C: OOP (1)",
 "gate": "بوابة الباك إند",
 "test": "من غير AI: endpoint صغير بـ Express + TypeScript + Zod + test واحد، في 45 دقيقة.",
 "start": "2027-01-03",
@@ -339,28 +339,28 @@
 "range": "3 يناير – 9 يناير",
 "probs": [
 [
-"Valid Parentheses",
-"https://leetcode.com/problems/valid-parentheses/"
-],
-[
-"Baseball Game",
-"https://leetcode.com/problems/baseball-game/"
-],
-[
 "Min Stack",
 "https://leetcode.com/problems/min-stack/"
+],
+[
+"Design Parking System",
+"https://leetcode.com/problems/design-parking-system/"
 ],
 [
 "Implement Queue using Stacks",
 "https://leetcode.com/problems/implement-queue-using-stacks/"
 ],
 [
-"Evaluate Reverse Polish Notation",
-"https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+"Design HashSet",
+"https://leetcode.com/problems/design-hashset/"
 ],
 [
-"Daily Temperatures",
-"https://leetcode.com/problems/daily-temperatures/"
+"Design HashMap",
+"https://leetcode.com/problems/design-hashmap/"
+],
+[
+"Implement Stack using Queues",
+"https://leetcode.com/problems/implement-stack-using-queues/"
 ]
 ]
 },
@@ -386,7 +386,7 @@
 "فلاتر بـ useState",
 "فورم إضافة شحنة"
 ],
-"dsa": "Linked List",
+"dsa": "++C: OOP (2) + Book Reader",
 "gate": null,
 "test": "من غير AI: component فيه لستة وstate لفلتر، في 30 دقيقة.",
 "start": "2027-01-10",
@@ -394,28 +394,24 @@
 "range": "10 يناير – 16 يناير",
 "probs": [
 [
-"Reverse Linked List",
-"https://leetcode.com/problems/reverse-linked-list/"
+"Design Browser History",
+"https://leetcode.com/problems/design-browser-history/"
 ],
 [
-"Merge Two Sorted Lists",
-"https://leetcode.com/problems/merge-two-sorted-lists/"
+"Simple Bank System",
+"https://leetcode.com/problems/simple-bank-system/"
 ],
 [
-"Middle of the Linked List",
-"https://leetcode.com/problems/middle-of-the-linked-list/"
+"Design an Ordered Stream",
+"https://leetcode.com/problems/design-an-ordered-stream/"
 ],
 [
-"Linked List Cycle",
-"https://leetcode.com/problems/linked-list-cycle/"
+"Seat Reservation Manager",
+"https://leetcode.com/problems/seat-reservation-manager/"
 ],
 [
-"Remove Nth Node From End of List",
-"https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
-],
-[
-"Reorder List",
-"https://leetcode.com/problems/reorder-list/"
+"Design Linked List",
+"https://leetcode.com/problems/design-linked-list/"
 ]
 ]
 },
@@ -439,7 +435,7 @@
 "المندوب يغيّر الحالة من موبايله",
 "routes محمية"
 ],
-"dsa": "Binary Search",
+"dsa": "آخر ++C + بداية DSA: Vector",
 "gate": null,
 "test": "اشرح بصوتك: useEffect بيشتغل إمتى، وإزاي بتمنع إنه يجيب الداتا مرتين.",
 "start": "2027-01-17",
@@ -447,28 +443,24 @@
 "range": "17 يناير – 23 يناير",
 "probs": [
 [
-"Binary Search",
-"https://leetcode.com/problems/binary-search/"
+"Concatenation of Array",
+"https://leetcode.com/problems/concatenation-of-array/"
 ],
 [
-"Search Insert Position",
-"https://leetcode.com/problems/search-insert-position/"
+"Shuffle the Array",
+"https://leetcode.com/problems/shuffle-the-array/"
 ],
 [
-"First Bad Version",
-"https://leetcode.com/problems/first-bad-version/"
+"Move Zeroes",
+"https://leetcode.com/problems/move-zeroes/"
 ],
 [
-"Search a 2D Matrix",
-"https://leetcode.com/problems/search-a-2d-matrix/"
+"Rotate Array",
+"https://leetcode.com/problems/rotate-array/"
 ],
 [
-"Koko Eating Bananas",
-"https://leetcode.com/problems/koko-eating-bananas/"
-],
-[
-"Find Minimum in Rotated Sorted Array",
-"https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+"Merge Sorted Array",
+"https://leetcode.com/problems/merge-sorted-array/"
 ]
 ]
 },
@@ -494,7 +486,7 @@
 "فلاتر في الـURL",
 "pagination في الـAPI والواجهة"
 ],
-"dsa": "Trees (DFS)",
+"dsa": "DSA: Complexity + Singly Linked List",
 "gate": null,
 "test": "اشرح بصوتك: الفرق بين server وclient components، وإمتى تستخدم كل واحد.",
 "start": "2027-01-24",
@@ -502,28 +494,28 @@
 "range": "24 يناير – 30 يناير",
 "probs": [
 [
-"Maximum Depth of Binary Tree",
-"https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+"Running Sum of 1d Array",
+"https://leetcode.com/problems/running-sum-of-1d-array/"
 ],
 [
-"Invert Binary Tree",
-"https://leetcode.com/problems/invert-binary-tree/"
+"Contains Duplicate",
+"https://leetcode.com/problems/contains-duplicate/"
 ],
 [
-"Same Tree",
-"https://leetcode.com/problems/same-tree/"
+"Reverse Linked List",
+"https://leetcode.com/problems/reverse-linked-list/"
 ],
 [
-"Symmetric Tree",
-"https://leetcode.com/problems/symmetric-tree/"
+"Middle of the Linked List",
+"https://leetcode.com/problems/middle-of-the-linked-list/"
 ],
 [
-"Path Sum",
-"https://leetcode.com/problems/path-sum/"
+"Remove Linked List Elements",
+"https://leetcode.com/problems/remove-linked-list-elements/"
 ],
 [
-"Diameter of Binary Tree",
-"https://leetcode.com/problems/diameter-of-binary-tree/"
+"Merge Two Sorted Lists",
+"https://leetcode.com/problems/merge-two-sorted-lists/"
 ]
 ]
 },
@@ -550,7 +542,7 @@
 "CV جديد + LinkedIn متحدّث",
 "بدأت التقديم المكثف"
 ],
-"dsa": "Trees (BFS + BST)",
+"dsa": "DSA: Linked List (2) + Doubly",
 "gate": "بوابة جاهز للتقديم",
 "test": "اعرض ShipOps على حد كأنه انترفيو: 5 دقايق، من المشكلة لحد الكود.",
 "start": "2027-01-31",
@@ -558,28 +550,28 @@
 "range": "31 يناير – 6 فبراير",
 "probs": [
 [
-"Binary Tree Level Order Traversal",
-"https://leetcode.com/problems/binary-tree-level-order-traversal/"
+"Swap Nodes in Pairs",
+"https://leetcode.com/problems/swap-nodes-in-pairs/"
 ],
 [
-"Binary Tree Right Side View",
-"https://leetcode.com/problems/binary-tree-right-side-view/"
+"Odd Even Linked List",
+"https://leetcode.com/problems/odd-even-linked-list/"
 ],
 [
-"Validate Binary Search Tree",
-"https://leetcode.com/problems/validate-binary-search-tree/"
+"Design Linked List",
+"https://leetcode.com/problems/design-linked-list/"
 ],
 [
-"Kth Smallest Element in a BST",
-"https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+"Palindrome Linked List",
+"https://leetcode.com/problems/palindrome-linked-list/"
 ],
 [
-"Lowest Common Ancestor of a BST",
-"https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+"Remove Nth Node From End of List",
+"https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
 ],
 [
-"Subtree of Another Tree",
-"https://leetcode.com/problems/subtree-of-another-tree/"
+"Reorder List",
+"https://leetcode.com/problems/reorder-list/"
 ]
 ]
 },
@@ -606,7 +598,7 @@
 "rate limit وحد للتكلفة",
 "الردود بتتعرض بأمان"
 ],
-"dsa": "Heaps",
+"dsa": "DSA: Stack + Queue",
 "gate": null,
 "test": "اكتب من دماغك: request للموديل فيه system prompt وstructured output بـ Zod.",
 "start": "2027-02-07",
@@ -614,28 +606,28 @@
 "range": "7 فبراير – 13 فبراير",
 "probs": [
 [
-"Kth Largest Element in a Stream",
-"https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+"Valid Parentheses",
+"https://leetcode.com/problems/valid-parentheses/"
 ],
 [
-"Last Stone Weight",
-"https://leetcode.com/problems/last-stone-weight/"
+"Baseball Game",
+"https://leetcode.com/problems/baseball-game/"
 ],
 [
-"Kth Largest Element in an Array",
-"https://leetcode.com/problems/kth-largest-element-in-an-array/"
+"Score of Parentheses",
+"https://leetcode.com/problems/score-of-parentheses/"
 ],
 [
-"Top K Frequent Elements",
-"https://leetcode.com/problems/top-k-frequent-elements/"
+"Asteroid Collision",
+"https://leetcode.com/problems/asteroid-collision/"
 ],
 [
-"K Closest Points to Origin",
-"https://leetcode.com/problems/k-closest-points-to-origin/"
+"Implement Stack using Queues",
+"https://leetcode.com/problems/implement-stack-using-queues/"
 ],
 [
-"Task Scheduler",
-"https://leetcode.com/problems/task-scheduler/"
+"Design Circular Deque",
+"https://leetcode.com/problems/design-circular-deque/"
 ]
 ]
 },
@@ -663,7 +655,7 @@
 "15 eval بسكريبت",
 "MCP server صغير"
 ],
-"dsa": "Graphs",
+"dsa": "DSA: Binary Tree",
 "gate": null,
 "test": "ارسم الـagent loop بإيدك، واشرح: إمتى تستخدم agent وإمتى function عادية؟",
 "start": "2027-02-14",
@@ -671,28 +663,28 @@
 "range": "14 فبراير – 20 فبراير",
 "probs": [
 [
-"Flood Fill",
-"https://leetcode.com/problems/flood-fill/"
+"Maximum Depth of Binary Tree",
+"https://leetcode.com/problems/maximum-depth-of-binary-tree/"
 ],
 [
-"Number of Islands",
-"https://leetcode.com/problems/number-of-islands/"
+"Path Sum",
+"https://leetcode.com/problems/path-sum/"
 ],
 [
-"Max Area of Island",
-"https://leetcode.com/problems/max-area-of-island/"
+"Sum of Left Leaves",
+"https://leetcode.com/problems/sum-of-left-leaves/"
 ],
 [
-"Rotting Oranges",
-"https://leetcode.com/problems/rotting-oranges/"
+"Binary Tree Level Order Traversal",
+"https://leetcode.com/problems/binary-tree-level-order-traversal/"
 ],
 [
-"Clone Graph",
-"https://leetcode.com/problems/clone-graph/"
+"Cousins in Binary Tree",
+"https://leetcode.com/problems/cousins-in-binary-tree/"
 ],
 [
-"Course Schedule",
-"https://leetcode.com/problems/course-schedule/"
+"Diameter of Binary Tree",
+"https://leetcode.com/problems/diameter-of-binary-tree/"
 ]
 ]
 },
@@ -718,7 +710,7 @@
 "E2E test",
 "لينك + فيديو + README + بوست"
 ],
-"dsa": "Backtracking",
+"dsa": "DSA: BST + Heap",
 "gate": "بوابة ShipOps AI",
 "test": "من غير AI: Dockerfile لـ API بسيط، وشغّله.",
 "start": "2027-02-21",
@@ -726,28 +718,28 @@
 "range": "21 فبراير – 27 فبراير",
 "probs": [
 [
-"Subsets",
-"https://leetcode.com/problems/subsets/"
+"Search in a Binary Search Tree",
+"https://leetcode.com/problems/search-in-a-binary-search-tree/"
 ],
 [
-"Permutations",
-"https://leetcode.com/problems/permutations/"
+"Delete Node in a BST",
+"https://leetcode.com/problems/delete-node-in-a-bst/"
 ],
 [
-"Combination Sum",
-"https://leetcode.com/problems/combination-sum/"
+"Validate Binary Search Tree",
+"https://leetcode.com/problems/validate-binary-search-tree/"
 ],
 [
-"Letter Combinations of a Phone Number",
-"https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+"Kth Largest Element in a Stream",
+"https://leetcode.com/problems/kth-largest-element-in-a-stream/"
 ],
 [
-"Generate Parentheses",
-"https://leetcode.com/problems/generate-parentheses/"
+"Last Stone Weight",
+"https://leetcode.com/problems/last-stone-weight/"
 ],
 [
-"Word Search",
-"https://leetcode.com/problems/word-search/"
+"Kth Largest Element in an Array",
+"https://leetcode.com/problems/kth-largest-element-in-an-array/"
 ]
 ]
 },
@@ -771,7 +763,7 @@
 "custom hook للشحنات",
 "spec مشروع Manhaj"
 ],
-"dsa": "Intervals + Greedy",
+"dsa": "DSA: Trie + Hash Tables",
 "gate": null,
 "test": "اشرح بصوتك: إمتى تستخدم Context، وإمتى state عادي، وإمتى server state.",
 "start": "2027-02-28",
@@ -779,28 +771,28 @@
 "range": "28 فبراير – 6 مارس",
 "probs": [
 [
-"Merge Intervals",
-"https://leetcode.com/problems/merge-intervals/"
+"Implement Trie",
+"https://leetcode.com/problems/implement-trie-prefix-tree/"
 ],
 [
-"Insert Interval",
-"https://leetcode.com/problems/insert-interval/"
+"Longest Word in Dictionary",
+"https://leetcode.com/problems/longest-word-in-dictionary/"
 ],
 [
-"Non-overlapping Intervals",
-"https://leetcode.com/problems/non-overlapping-intervals/"
+"Search Suggestions System",
+"https://leetcode.com/problems/search-suggestions-system/"
 ],
 [
-"Maximum Subarray",
-"https://leetcode.com/problems/maximum-subarray/"
+"Design HashMap",
+"https://leetcode.com/problems/design-hashmap/"
 ],
 [
-"Jump Game",
-"https://leetcode.com/problems/jump-game/"
+"Group Anagrams",
+"https://leetcode.com/problems/group-anagrams/"
 ],
 [
-"Gas Station",
-"https://leetcode.com/problems/gas-station/"
+"Longest Consecutive Sequence",
+"https://leetcode.com/problems/longest-consecutive-sequence/"
 ]
 ]
 },
@@ -826,7 +818,7 @@
 "رفض لما مفيش سند",
 "شات streaming بالمصادر"
 ],
-"dsa": "DP (1D)",
+"dsa": "DSA: Sorting + Binary Search",
 "gate": null,
 "test": "اشرح الـRAG pipeline بالرسم من غير ما تبص.",
 "start": "2027-03-07",
@@ -834,28 +826,28 @@
 "range": "7 مارس – 13 مارس",
 "probs": [
 [
-"Climbing Stairs",
-"https://leetcode.com/problems/climbing-stairs/"
+"Sort an Array",
+"https://leetcode.com/problems/sort-an-array/"
 ],
 [
-"Min Cost Climbing Stairs",
-"https://leetcode.com/problems/min-cost-climbing-stairs/"
+"Sort Colors",
+"https://leetcode.com/problems/sort-colors/"
 ],
 [
-"House Robber",
-"https://leetcode.com/problems/house-robber/"
+"Merge Intervals",
+"https://leetcode.com/problems/merge-intervals/"
 ],
 [
-"Coin Change",
-"https://leetcode.com/problems/coin-change/"
+"Binary Search",
+"https://leetcode.com/problems/binary-search/"
 ],
 [
-"Longest Increasing Subsequence",
-"https://leetcode.com/problems/longest-increasing-subsequence/"
+"Search Insert Position",
+"https://leetcode.com/problems/search-insert-position/"
 ],
 [
-"Word Break",
-"https://leetcode.com/problems/word-break/"
+"Find Right Interval",
+"https://leetcode.com/problems/find-right-interval/"
 ]
 ]
 },
@@ -881,7 +873,7 @@
 "tracing وجدول تكلفة",
 "لينك + eval report + فيديو"
 ],
-"dsa": "DP (2D) + Tries",
+"dsa": "DSA: Graphs (DFS + BFS)",
 "gate": "بوابة Manhaj",
 "test": "اشرح بالأرقام: إيه اللي اتحسّن لما غيّرت حجم الـchunk؟",
 "start": "2027-03-14",
@@ -889,28 +881,28 @@
 "range": "14 مارس – 20 مارس",
 "probs": [
 [
-"Unique Paths",
-"https://leetcode.com/problems/unique-paths/"
+"Find if Path Exists in Graph",
+"https://leetcode.com/problems/find-if-path-exists-in-graph/"
 ],
 [
-"Longest Common Subsequence",
-"https://leetcode.com/problems/longest-common-subsequence/"
+"Number of Islands",
+"https://leetcode.com/problems/number-of-islands/"
 ],
 [
-"Implement Trie",
-"https://leetcode.com/problems/implement-trie-prefix-tree/"
+"Flood Fill",
+"https://leetcode.com/problems/flood-fill/"
 ],
 [
-"Product of Array Except Self",
-"https://leetcode.com/problems/product-of-array-except-self/"
+"Rotting Oranges",
+"https://leetcode.com/problems/rotting-oranges/"
 ],
 [
-"Longest Consecutive Sequence",
-"https://leetcode.com/problems/longest-consecutive-sequence/"
+"Course Schedule",
+"https://leetcode.com/problems/course-schedule/"
 ],
 [
-"LRU Cache",
-"https://leetcode.com/problems/lru-cache/"
+"Max Area of Island",
+"https://leetcode.com/problems/max-area-of-island/"
 ]
 ]
 },
@@ -935,7 +927,7 @@
 "تصميم notifications",
 "design docs في الـREADMEs"
 ],
-"dsa": "مراجعة مختلطة (30 د للمسألة)",
+"dsa": "DSA: Dynamic Programming + Backtracking",
 "gate": null,
 "test": "صمّم نظام على ورقة في 30 دقيقة، واشرحه بالإنجليزي.",
 "start": "2027-03-21",
@@ -943,28 +935,28 @@
 "range": "21 مارس – 27 مارس",
 "probs": [
 [
-"Valid Sudoku",
-"https://leetcode.com/problems/valid-sudoku/"
+"Climbing Stairs",
+"https://leetcode.com/problems/climbing-stairs/"
 ],
 [
-"Search in Rotated Sorted Array",
-"https://leetcode.com/problems/search-in-rotated-sorted-array/"
+"House Robber",
+"https://leetcode.com/problems/house-robber/"
 ],
 [
-"Copy List with Random Pointer",
-"https://leetcode.com/problems/copy-list-with-random-pointer/"
+"Longest Increasing Subsequence",
+"https://leetcode.com/problems/longest-increasing-subsequence/"
 ],
 [
-"Construct Binary Tree from Preorder and Inorder",
-"https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+"Longest Common Subsequence",
+"https://leetcode.com/problems/longest-common-subsequence/"
 ],
 [
-"Pacific Atlantic Water Flow",
-"https://leetcode.com/problems/pacific-atlantic-water-flow/"
+"Subsets",
+"https://leetcode.com/problems/subsets/"
 ],
 [
-"Decode Ways",
-"https://leetcode.com/problems/decode-ways/"
+"Permutations",
+"https://leetcode.com/problems/permutations/"
 ]
 ]
 },
@@ -990,7 +982,7 @@
 "CV نهائي",
 "خطة الـ4 أسابيع الجاية"
 ],
-"dsa": "Mock (45 د لمسألتين)",
+"dsa": "DSA: Merge/Quick Sort + مسايل مختلطة",
 "gate": "🏁 النهاية",
 "test": "mock interview كامل: 45 د coding + 15 د behavioral.",
 "start": "2027-03-28",
@@ -998,28 +990,28 @@
 "range": "28 مارس – 3 أبريل",
 "probs": [
 [
-"Minimum Window Substring",
-"https://leetcode.com/problems/minimum-window-substring/"
+"Sort List",
+"https://leetcode.com/problems/sort-list/"
+],
+[
+"Coin Change",
+"https://leetcode.com/problems/coin-change/"
+],
+[
+"Longest Substring Without Repeating Characters",
+"https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+],
+[
+"Search in Rotated Sorted Array",
+"https://leetcode.com/problems/search-in-rotated-sorted-array/"
+],
+[
+"Product of Array Except Self",
+"https://leetcode.com/problems/product-of-array-except-self/"
 ],
 [
 "Merge k Sorted Lists",
 "https://leetcode.com/problems/merge-k-sorted-lists/"
-],
-[
-"Trapping Rain Water",
-"https://leetcode.com/problems/trapping-rain-water/"
-],
-[
-"Find Median from Data Stream",
-"https://leetcode.com/problems/find-median-from-data-stream/"
-],
-[
-"Serialize and Deserialize Binary Tree",
-"https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
-],
-[
-"Longest Palindromic Substring",
-"https://leetcode.com/problems/longest-palindromic-substring/"
 ]
 ]
 }
@@ -1071,16 +1063,24 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Big-O + Arrays (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Running Sum of 1d Array. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مراجعة Arrays سريعة (ساعة)",
+"d": "مراجعة سريعة في يوم واحد: 1D Arrays، وChar Arrays، ومقدمة الـ2D. عدّي على الدروس بسرعة وركّز على اللي ناسيه. ولو فاضل وقت: Running Sum of 1d Array.",
 "l": [
+[
+"كورس ++C (مصطفى سعد): 07 1D Arrays",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175216"
+],
+[
+"08 Char Array Intro",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175215"
+],
+[
+"09 2D Array Intro",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175214"
+],
 [
 "Running Sum of 1d Array",
 "https://leetcode.com/problems/running-sum-of-1d-array/"
-],
-[
-"NeetCode",
-"https://neetcode.io/roadmap"
 ]
 ]
 },
@@ -1156,16 +1156,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Big-O + Arrays (ساعة)",
-"d": "المسألة: Max Consecutive Ones. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 10 2D Arrays Practice (1) (ساعة)",
+"d": "ابدأ درس 10 من حيث وقفت. اكتب الكود معاه، متتفرجش بس. ولو فاضل وقت: Matrix Diagonal Sum.",
 "l": [
 [
-"Max Consecutive Ones",
-"https://leetcode.com/problems/max-consecutive-ones/"
+"كورس ++C (مصطفى سعد): 10 2D Arrays Practice",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175213"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Matrix Diagonal Sum",
+"https://leetcode.com/problems/matrix-diagonal-sum/"
 ]
 ]
 },
@@ -1237,16 +1237,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Big-O + Arrays (ساعة)",
-"d": "المسألة: Remove Element. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 10 2D Arrays Practice (2) (ساعة)",
+"d": "كمّل درس 10، وبعده جلسة حل مسايل الـ2D. ولو فاضل وقت: Transpose Matrix.",
 "l": [
 [
-"Remove Element",
-"https://leetcode.com/problems/remove-element/"
+"كورس ++C (مصطفى سعد): 10 2D Arrays Practice",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175213"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"10 NEW 2D array Problem Solving",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175206"
+],
+[
+"Transpose Matrix",
+"https://leetcode.com/problems/transpose-matrix/"
 ]
 ]
 },
@@ -1322,16 +1326,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Big-O + Arrays (ساعة)",
-"d": "المسألة: Squares of a Sorted Array. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب MultiArr 1 (ساعة)",
+"d": "حل الـ3 مسايل لوحدك الأول، وبعدها شوف الحل. ولو فاضل وقت: Richest Customer Wealth.",
 "l": [
 [
-"Squares of a Sorted Array",
-"https://leetcode.com/problems/squares-of-a-sorted-array/"
+"كورس ++C (مصطفى سعد): MultiArrHW 1",
+"https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141054"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحل",
+"https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141059"
+],
+[
+"Richest Customer Wealth",
+"https://leetcode.com/problems/richest-customer-wealth/"
 ]
 ]
 },
@@ -1403,16 +1411,24 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Big-O + Arrays (ساعة)",
-"d": "المسألة: Merge Sorted Array. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب MultiArr 2 (ساعة)",
+"d": "4 مسايل Medium لـ Hard. خد وقتك، ولو وقفت أكتر من 20 د في مسألة شوف الحل. ولو فاضل وقت: Rotate Image.",
 "l": [
 [
-"Merge Sorted Array",
-"https://leetcode.com/problems/merge-sorted-array/"
+"كورس ++C (مصطفى سعد): MultiArrHW 2",
+"https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141061"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحل 1",
+"https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141064"
+],
+[
+"الحل 2",
+"https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141091"
+],
+[
+"Rotate Image",
+"https://leetcode.com/problems/rotate-image/"
 ]
 ]
 },
@@ -1542,16 +1558,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Big-O + Arrays (ساعة)",
-"d": "المسألة: Best Time to Buy and Sell Stock. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Tic tac toe (ساعة)",
+"d": "اعمل لعبة Tic tac toe بالـ2D array، وبعدها قارن بالحل. ولو فاضل وقت: Find Winner on a Tic Tac Toe Game.",
 "l": [
 [
-"Best Time to Buy and Sell Stock",
-"https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+"كورس ++C (مصطفى سعد): MultiArrHW 3 Tic tac toe",
+"https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141097"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحل",
+"https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141099"
+],
+[
+"Find Winner on a Tic Tac Toe Game",
+"https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/"
 ]
 ]
 },
@@ -1623,16 +1643,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Strings (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Reverse String. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 11 Functions (1) (ساعة)",
+"d": "أول نص درس الـFunctions. ولو فاضل وقت: Fizz Buzz.",
 "l": [
 [
-"Reverse String",
-"https://leetcode.com/problems/reverse-string/"
+"كورس ++C (مصطفى سعد): 11 Functions",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175212"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Fizz Buzz",
+"https://leetcode.com/problems/fizz-buzz/"
 ]
 ]
 },
@@ -1704,16 +1724,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Strings (ساعة)",
-"d": "المسألة: Valid Palindrome. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 11 Functions (2) (ساعة)",
+"d": "كمّل درس الـFunctions. ولو فاضل وقت: Subtract the Product and Sum of Digits.",
 "l": [
 [
-"Valid Palindrome",
-"https://leetcode.com/problems/valid-palindrome/"
+"كورس ++C (مصطفى سعد): 11 Functions",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175212"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Subtract the Product and Sum of Digits",
+"https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/"
 ]
 ]
 },
@@ -1789,16 +1809,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Strings (ساعة)",
-"d": "المسألة: Valid Anagram. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Functions (ساعة)",
+"d": "حل الواجب لوحدك، وبعدها الحل. ولو فاضل وقت: Count Odd Numbers in an Interval.",
 "l": [
 [
-"Valid Anagram",
-"https://leetcode.com/problems/valid-anagram/"
+"كورس ++C (مصطفى سعد): Functions Homework",
+"https://cskilled.mykajabi.com/products/c/categories/2160573853/posts/2199506845"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحل",
+"https://cskilled.mykajabi.com/products/c/categories/2160573853/posts/2199506850"
+],
+[
+"Count Odd Numbers in an Interval",
+"https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/"
 ]
 ]
 },
@@ -1870,16 +1894,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Strings (ساعة)",
-"d": "المسألة: Longest Common Prefix. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 12 Q&A (ساعة)",
+"d": "أسئلة وإجابات. ركّز على الأسئلة اللي شبه اللي وقفتك. ولو فاضل وقت: Fibonacci Number.",
 "l": [
 [
-"Longest Common Prefix",
-"https://leetcode.com/problems/longest-common-prefix/"
+"كورس ++C (مصطفى سعد): 12 Q&A",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175211"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Fibonacci Number",
+"https://leetcode.com/problems/fibonacci-number/"
 ]
 ]
 },
@@ -1951,16 +1975,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Strings (ساعة)",
-"d": "المسألة: First Unique Character in a String. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 13 Pass by Reference + Recursion (1) (ساعة)",
+"d": "أول نص الدرس: pass by reference وبداية الـrecursion. ولو فاضل وقت: Power of Two.",
 "l": [
 [
-"First Unique Character in a String",
-"https://leetcode.com/problems/first-unique-character-in-a-string/"
+"كورس ++C (مصطفى سعد): 13 Pass by Reference - Recursive",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175210"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Power of Two",
+"https://leetcode.com/problems/power-of-two/"
 ]
 ]
 },
@@ -2086,16 +2110,24 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Strings (ساعة)",
-"d": "المسألة: Is Subsequence. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 13 Recursion (2) + واجب 1 (ساعة)",
+"d": "كمّل الدرس، وحل واجب الـrecursion الأول. ولو فاضل وقت: Reverse String.",
 "l": [
 [
-"Is Subsequence",
-"https://leetcode.com/problems/is-subsequence/"
+"كورس ++C (مصطفى سعد): 13 Recursive functions",
+"https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175210"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"RecHW 1",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506872"
+],
+[
+"الحل",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506929"
+],
+[
+"Reverse String",
+"https://leetcode.com/problems/reverse-string/"
 ]
 ]
 },
@@ -2167,16 +2199,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Hashing (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Two Sum. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Recursion 2 (ساعة)",
+"d": "9 مسايل. حل اللي تقدر عليه النهارده. ولو فاضل وقت: Watermelon (Codeforces).",
 "l": [
 [
-"Two Sum",
-"https://leetcode.com/problems/two-sum/"
+"كورس ++C (مصطفى سعد): RecHW 2",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506931"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Watermelon (Codeforces)",
+"https://codeforces.com/problemset/problem/4/A"
 ]
 ]
 },
@@ -2256,16 +2288,36 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Hashing (ساعة)",
-"d": "المسألة: Contains Duplicate. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: حلول Recursion 2 (ساعة)",
+"d": "شوف حلول اللي ما قدرتش عليه بس. ولو فاضل وقت: Way Too Long Words (Codeforces).",
 "l": [
 [
-"Contains Duplicate",
-"https://leetcode.com/problems/contains-duplicate/"
+"كورس ++C (مصطفى سعد): RecHW 2 حل 1",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506936"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"حل 2-4",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506941"
+],
+[
+"حل 5-6",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506943"
+],
+[
+"حل 7",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506946"
+],
+[
+"حل 8",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506963"
+],
+[
+"حل 9",
+"https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506964"
+],
+[
+"Way Too Long Words (Codeforces)",
+"https://codeforces.com/problemset/problem/71/A"
 ]
 ]
 },
@@ -2341,16 +2393,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Hashing (ساعة)",
-"d": "المسألة: Majority Element. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مشروع Hospital System (ساعة)",
+"d": "المشروع الأول: حاول تعمله لوحدك. ولو فاضل وقت: Team (Codeforces).",
 "l": [
 [
-"Majority Element",
-"https://leetcode.com/problems/majority-element/"
+"كورس ++C (مصطفى سعد): Hospital System Project",
+"https://cskilled.mykajabi.com/products/c/categories/2160624628/posts/2199721258"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Team (Codeforces)",
+"https://codeforces.com/problemset/problem/231/A"
 ]
 ]
 },
@@ -2426,16 +2478,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Hashing (ساعة)",
-"d": "المسألة: Ransom Note. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: حل Hospital System (ساعة)",
+"d": "قارن حلك بالحل. ولو فاضل وقت: Bit++ (Codeforces).",
 "l": [
 [
-"Ransom Note",
-"https://leetcode.com/problems/ransom-note/"
+"كورس ++C (مصطفى سعد): Hospital System Solution",
+"https://cskilled.mykajabi.com/products/c/categories/2160624628/posts/2199721292"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Bit++ (Codeforces)",
+"https://codeforces.com/problemset/problem/282/A"
 ]
 ]
 },
@@ -2503,16 +2555,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Hashing (ساعة)",
-"d": "المسألة: Isomorphic Strings. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 14 Struct (ساعة)",
+"d": "الـStructures. ولو فاضل وقت: Domino piling (Codeforces).",
 "l": [
 [
-"Isomorphic Strings",
-"https://leetcode.com/problems/isomorphic-strings/"
+"كورس ++C (مصطفى سعد): 14 Struct",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175346"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Domino piling (Codeforces)",
+"https://codeforces.com/problemset/problem/50/A"
 ]
 ]
 },
@@ -2638,16 +2690,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Hashing (ساعة)",
-"d": "المسألة: Group Anagrams. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Struct (ساعة)",
+"d": "مسألتين، وبعدها الحل. ولو فاضل وقت: Beautiful Matrix (Codeforces).",
 "l": [
 [
-"Group Anagrams",
-"https://leetcode.com/problems/group-anagrams/"
+"كورس ++C (مصطفى سعد): Structures Homework",
+"https://cskilled.mykajabi.com/products/c/categories/2160624639/posts/2199721295"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحل",
+"https://cskilled.mykajabi.com/products/c/categories/2160624639/posts/2199721310"
+],
+[
+"Beautiful Matrix (Codeforces)",
+"https://codeforces.com/problemset/problem/263/A"
 ]
 ]
 },
@@ -2723,16 +2779,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Two Pointers (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Move Zeroes. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 15 Initialization + Templates (ساعة)",
+"d": "ولو فاضل وقت: Two Sum.",
 "l": [
 [
-"Move Zeroes",
-"https://leetcode.com/problems/move-zeroes/"
+"كورس ++C (مصطفى سعد): 15 Initialization Templates",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175345"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Two Sum",
+"https://leetcode.com/problems/two-sum/"
 ]
 ]
 },
@@ -2804,16 +2860,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Two Pointers (ساعة)",
-"d": "المسألة: Two Sum II. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 16 STL 1 (ساعة)",
+"d": "vector وstring وfor-range. ولو فاضل وقت: Contains Duplicate.",
 "l": [
 [
-"Two Sum II",
-"https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+"كورس ++C (مصطفى سعد): 16 STL1",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175344"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Contains Duplicate",
+"https://leetcode.com/problems/contains-duplicate/"
 ]
 ]
 },
@@ -2885,16 +2941,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Two Pointers (ساعة)",
-"d": "المسألة: Remove Duplicates from Sorted Array. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 17 STL 2 (ساعة)",
+"d": "set وmap وstack وqueue. ولو فاضل وقت: Valid Anagram.",
 "l": [
 [
-"Remove Duplicates from Sorted Array",
-"https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+"كورس ++C (مصطفى سعد): 17 STL2",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175343"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Valid Anagram",
+"https://leetcode.com/problems/valid-anagram/"
 ]
 ]
 },
@@ -2970,16 +3026,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Two Pointers (ساعة)",
-"d": "المسألة: Valid Palindrome II. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 18 STL 3 + Files (ساعة)",
+"d": "ولو فاضل وقت: Valid Parentheses.",
 "l": [
 [
-"Valid Palindrome II",
-"https://leetcode.com/problems/valid-palindrome-ii/"
+"كورس ++C (مصطفى سعد): 18 STL 3 Practice - Files",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175341"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Valid Parentheses",
+"https://leetcode.com/problems/valid-parentheses/"
 ]
 ]
 },
@@ -3059,16 +3115,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Two Pointers (ساعة)",
-"d": "المسألة: Container With Most Water. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب STL (ساعة)",
+"d": "7 مسايل. حل اللي تقدر عليه. ولو فاضل وقت: Group Anagrams.",
 "l": [
 [
-"Container With Most Water",
-"https://leetcode.com/problems/container-with-most-water/"
+"كورس ++C (مصطفى سعد): STL Homework",
+"https://cskilled.mykajabi.com/products/c/categories/2160636458/posts/2199770315"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Group Anagrams",
+"https://leetcode.com/problems/group-anagrams/"
 ]
 ]
 },
@@ -3198,16 +3254,24 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Two Pointers (ساعة)",
-"d": "المسألة: 3Sum. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: حلول STL (ساعة)",
+"d": "ولو فاضل وقت: Top K Frequent Elements.",
 "l": [
 [
-"3Sum",
-"https://leetcode.com/problems/3sum/"
+"كورس ++C (مصطفى سعد): STL حل 1-3",
+"https://cskilled.mykajabi.com/products/c/categories/2160636458/posts/2199770324"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"حل 4-5",
+"https://cskilled.mykajabi.com/products/c/categories/2160636458/posts/2199770327"
+],
+[
+"حل 6-7",
+"https://cskilled.mykajabi.com/products/c/categories/2160636458/posts/2199770329"
+],
+[
+"Top K Frequent Elements",
+"https://leetcode.com/problems/top-k-frequent-elements/"
 ]
 ]
 },
@@ -3283,16 +3347,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Sliding Window (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Maximum Average Subarray I. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مشروع Library (ساعة)",
+"d": "المشروع التاني: حاول تعمله لوحدك. ولو فاضل وقت: Stones on the Table (Codeforces).",
 "l": [
 [
-"Maximum Average Subarray I",
-"https://leetcode.com/problems/maximum-average-subarray-i/"
+"كورس ++C (مصطفى سعد): Library Project",
+"https://cskilled.mykajabi.com/products/c/categories/2160635887/posts/2199767491"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Demo",
+"https://cskilled.mykajabi.com/products/c/categories/2160635887/posts/2199767502"
+],
+[
+"Stones on the Table (Codeforces)",
+"https://codeforces.com/problemset/problem/266/A"
 ]
 ]
 },
@@ -3364,16 +3432,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Sliding Window (ساعة)",
-"d": "المسألة: Contains Duplicate II. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: حل Library (ساعة)",
+"d": "ولو فاضل وقت: Helpful Maths (Codeforces).",
 "l": [
 [
-"Contains Duplicate II",
-"https://leetcode.com/problems/contains-duplicate-ii/"
+"كورس ++C (مصطفى سعد): Library Solution",
+"https://cskilled.mykajabi.com/products/c/categories/2160635887/posts/2199767506"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Helpful Maths (Codeforces)",
+"https://codeforces.com/problemset/problem/339/A"
 ]
 ]
 },
@@ -3453,16 +3521,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Sliding Window (ساعة)",
-"d": "المسألة: Longest Substring Without Repeating Characters. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 19 Pointers 1 (ساعة)",
+"d": "ولو فاضل وقت: Word Capitalization (Codeforces).",
 "l": [
 [
-"Longest Substring Without Repeating Characters",
-"https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+"كورس ++C (مصطفى سعد): 19 Pointers 1",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175340"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Word Capitalization (Codeforces)",
+"https://codeforces.com/problemset/problem/281/A"
 ]
 ]
 },
@@ -3542,16 +3610,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Sliding Window (ساعة)",
-"d": "المسألة: Minimum Size Subarray Sum. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 20 Pointers 2 (ساعة)",
+"d": "ولو فاضل وقت: Petya and Strings (Codeforces).",
 "l": [
 [
-"Minimum Size Subarray Sum",
-"https://leetcode.com/problems/minimum-size-subarray-sum/"
+"كورس ++C (مصطفى سعد): 20 Pointers 2",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175337"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Petya and Strings (Codeforces)",
+"https://codeforces.com/problemset/problem/112/A"
 ]
 ]
 },
@@ -3627,16 +3695,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Sliding Window (ساعة)",
-"d": "المسألة: Permutation in String. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 21 Stack & Heap + Header Files (ساعة)",
+"d": "ولو فاضل وقت: Boy or Girl (Codeforces).",
 "l": [
 [
-"Permutation in String",
-"https://leetcode.com/problems/permutation-in-string/"
+"كورس ++C (مصطفى سعد): 21 Stack & Heap",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175339"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Boy or Girl (Codeforces)",
+"https://codeforces.com/problemset/problem/236/A"
 ]
 ]
 },
@@ -3766,16 +3834,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Sliding Window (ساعة)",
-"d": "المسألة: Longest Repeating Character Replacement. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 22 Exception Handling (ساعة)",
+"d": "ولو فاضل وقت: Anton and Danik (Codeforces).",
 "l": [
 [
-"Longest Repeating Character Replacement",
-"https://leetcode.com/problems/longest-repeating-character-replacement/"
+"كورس ++C (مصطفى سعد): 22 Exception Handling",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175338"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Anton and Danik (Codeforces)",
+"https://codeforces.com/problemset/problem/734/A"
 ]
 ]
 },
@@ -3855,16 +3923,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Stack & Queue (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Valid Parentheses. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 23 Compiler + Debug (ساعة)",
+"d": "ولو فاضل وقت: Min Stack.",
 "l": [
 [
-"Valid Parentheses",
-"https://leetcode.com/problems/valid-parentheses/"
+"كورس ++C (مصطفى سعد): 23 Fundamentals - Compiler",
+"https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175336"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Min Stack",
+"https://leetcode.com/problems/min-stack/"
 ]
 ]
 },
@@ -3940,16 +4008,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Stack & Queue (ساعة)",
-"d": "المسألة: Baseball Game. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 24 OOP Intro (ساعة)",
+"d": "ولو فاضل وقت: Design Parking System.",
 "l": [
 [
-"Baseball Game",
-"https://leetcode.com/problems/baseball-game/"
+"كورس ++C (مصطفى سعد): 24 OOP - Intro",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175649"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Design Parking System",
+"https://leetcode.com/problems/design-parking-system/"
 ]
 ]
 },
@@ -4021,16 +4089,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Stack & Queue (ساعة)",
-"d": "المسألة: Min Stack. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 25 OOP Classes (ساعة)",
+"d": "ولو فاضل وقت: Implement Queue using Stacks.",
 "l": [
 [
-"Min Stack",
-"https://leetcode.com/problems/min-stack/"
+"كورس ++C (مصطفى سعد): 25 OOP - Classes",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175651"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Implement Queue using Stacks",
+"https://leetcode.com/problems/implement-queue-using-stacks/"
 ]
 ]
 },
@@ -4106,16 +4174,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Stack & Queue (ساعة)",
-"d": "المسألة: Implement Queue using Stacks. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 26 UML + OOP Practice (ساعة)",
+"d": "ولو فاضل وقت: Design HashSet.",
 "l": [
 [
-"Implement Queue using Stacks",
-"https://leetcode.com/problems/implement-queue-using-stacks/"
+"كورس ++C (مصطفى سعد): 26 UML Diagrams",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175647"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Design HashSet",
+"https://leetcode.com/problems/design-hashset/"
 ]
 ]
 },
@@ -4187,16 +4255,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Stack & Queue (ساعة)",
-"d": "المسألة: Evaluate Reverse Polish Notation. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 27 Q&A + Problem solving (ساعة)",
+"d": "ولو فاضل وقت: Design HashMap.",
 "l": [
 [
-"Evaluate Reverse Polish Notation",
-"https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+"كورس ++C (مصطفى سعد): 27 Q&A",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175639"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Design HashMap",
+"https://leetcode.com/problems/design-hashmap/"
 ]
 ]
 },
@@ -4322,16 +4390,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Stack & Queue (ساعة)",
-"d": "المسألة: Daily Temperatures. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 28 Inheritance (ساعة)",
+"d": "ولو فاضل وقت: Implement Stack using Queues.",
 "l": [
 [
-"Daily Temperatures",
-"https://leetcode.com/problems/daily-temperatures/"
+"كورس ++C (مصطفى سعد): 28 OOP - Inheritance",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175640"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Implement Stack using Queues",
+"https://leetcode.com/problems/implement-stack-using-queues/"
 ]
 ]
 },
@@ -4403,16 +4471,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Linked List (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Reverse Linked List. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 29 Polymorphism 1 (ساعة)",
+"d": "ولو فاضل وقت: Design Browser History.",
 "l": [
 [
-"Reverse Linked List",
-"https://leetcode.com/problems/reverse-linked-list/"
+"كورس ++C (مصطفى سعد): 29 Polymorphism 1",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175646"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Design Browser History",
+"https://leetcode.com/problems/design-browser-history/"
 ]
 ]
 },
@@ -4492,16 +4560,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Linked List (ساعة)",
-"d": "المسألة: Merge Two Sorted Lists. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 30 Polymorphism: Payroll (ساعة)",
+"d": "ولو فاضل وقت: Simple Bank System.",
 "l": [
 [
-"Merge Two Sorted Lists",
-"https://leetcode.com/problems/merge-two-sorted-lists/"
+"كورس ++C (مصطفى سعد): 30 Payroll Example",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175645"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Simple Bank System",
+"https://leetcode.com/problems/simple-bank-system/"
 ]
 ]
 },
@@ -4573,16 +4641,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Linked List (ساعة)",
-"d": "المسألة: Middle of the Linked List. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 31 Polymorphism: Devices (ساعة)",
+"d": "ولو فاضل وقت: Design an Ordered Stream.",
 "l": [
 [
-"Middle of the Linked List",
-"https://leetcode.com/problems/middle-of-the-linked-list/"
+"كورس ++C (مصطفى سعد): 31 Devices Example",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175644"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Design an Ordered Stream",
+"https://leetcode.com/problems/design-an-ordered-stream/"
 ]
 ]
 },
@@ -4650,16 +4718,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Linked List (ساعة)",
-"d": "المسألة: Linked List Cycle. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 32 OOP Big Picture (ساعة)",
+"d": "ولو فاضل وقت: Seat Reservation Manager.",
 "l": [
 [
-"Linked List Cycle",
-"https://leetcode.com/problems/linked-list-cycle/"
+"كورس ++C (مصطفى سعد): 32 OOP Big Picture",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175643"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Seat Reservation Manager",
+"https://leetcode.com/problems/seat-reservation-manager/"
 ]
 ]
 },
@@ -4735,16 +4803,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Linked List (ساعة)",
-"d": "المسألة: Remove Nth Node From End of List. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 33 Operator Overloading (ساعة)",
+"d": "ولو فاضل وقت: Design Linked List.",
 "l": [
 [
-"Remove Nth Node From End of List",
-"https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+"كورس ++C (مصطفى سعد): 33 Operator Overloading",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175642"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Design Linked List",
+"https://leetcode.com/problems/design-linked-list/"
 ]
 ]
 },
@@ -4870,16 +4938,12 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Linked List (ساعة)",
-"d": "المسألة: Reorder List. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: 34 Book Reader Project (ساعة)",
+"d": "ابدأ المشروع لوحدك.",
 "l": [
 [
-"Reorder List",
-"https://leetcode.com/problems/reorder-list/"
-],
-[
-"NeetCode",
-"https://neetcode.io/roadmap"
+"كورس ++C (مصطفى سعد): 34 Book Reader Project",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191176196"
 ]
 ]
 },
@@ -4947,16 +5011,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Binary Search (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Binary Search. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Book Reader (كمّل) (ساعة)",
+"d": "خلّص المشروع، وبعدها شوف فيديوهات الحل لو محتاج.",
 "l": [
 [
-"Binary Search",
-"https://leetcode.com/problems/binary-search/"
+"كورس ++C (مصطفى سعد): 34 Book Reader Project",
+"https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191176196"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"حلول المشروع",
+"https://cskilled.mykajabi.com/products/c/categories/2158521448/posts/2191177428"
 ]
 ]
 },
@@ -5032,16 +5096,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Binary Search (ساعة)",
-"d": "المسألة: Search Insert Position. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مراجعة + Vector 1 (ساعة)",
+"d": "أول كورس الـDSA: مراجعة Struct وClasses وPointers، وبعدها مقدمة الـData Structures. ولو فاضل وقت: Concatenation of Array.",
 "l": [
 [
-"Search Insert Position",
-"https://leetcode.com/problems/search-insert-position/"
+"كورس DSA (مصطفى سعد): 02 Review",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158512776/posts/2191175242"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"03 DS Intro - Vector1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158512776/posts/2191175328"
+],
+[
+"Concatenation of Array",
+"https://leetcode.com/problems/concatenation-of-array/"
 ]
 ]
 },
@@ -5109,16 +5177,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Binary Search (ساعة)",
-"d": "المسألة: First Bad Version. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Vector 2 (ساعة)",
+"d": "ولو فاضل وقت: Shuffle the Array.",
 "l": [
 [
-"First Bad Version",
-"https://leetcode.com/problems/first-bad-version/"
+"كورس DSA (مصطفى سعد): 04 Vector 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158512799/posts/2191175327"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Shuffle the Array",
+"https://leetcode.com/problems/shuffle-the-array/"
 ]
 ]
 },
@@ -5186,16 +5254,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Binary Search (ساعة)",
-"d": "المسألة: Search a 2D Matrix. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Vector (ساعة)",
+"d": "5 مسايل Medium. حل لوحدك الأول. ولو فاضل وقت: Move Zeroes.",
 "l": [
 [
-"Search a 2D Matrix",
-"https://leetcode.com/problems/search-a-2d-matrix/"
+"كورس DSA (مصطفى سعد): Vector Homework",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160029616/posts/2197229059"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Move Zeroes",
+"https://leetcode.com/problems/move-zeroes/"
 ]
 ]
 },
@@ -5263,16 +5331,32 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Binary Search (ساعة)",
-"d": "المسألة: Koko Eating Bananas. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: حلول Vector (ساعة)",
+"d": "ولو فاضل وقت: Rotate Array.",
 "l": [
 [
-"Koko Eating Bananas",
-"https://leetcode.com/problems/koko-eating-bananas/"
+"كورس DSA (مصطفى سعد): حل 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160029616/posts/2197229044"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"حل 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160029616/posts/2197229048"
+],
+[
+"حل 3",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160029616/posts/2197229051"
+],
+[
+"حل 4",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160029616/posts/2197229052"
+],
+[
+"حل 5",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160029616/posts/2197229053"
+],
+[
+"Rotate Array",
+"https://leetcode.com/problems/rotate-array/"
 ]
 ]
 },
@@ -5398,16 +5482,12 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Binary Search (ساعة)",
-"d": "المسألة: Find Minimum in Rotated Sorted Array. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مراجعة الأسبوع (ساعة)",
+"d": "أعد حل أصعب مسألتين وقفوك في الأسبوعين اللي فاتوا من غير ما تبص. ولو فاضل وقت: Merge Sorted Array.",
 "l": [
 [
-"Find Minimum in Rotated Sorted Array",
-"https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
-],
-[
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Merge Sorted Array",
+"https://leetcode.com/problems/merge-sorted-array/"
 ]
 ]
 },
@@ -5479,16 +5559,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (DFS) (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Maximum Depth of Binary Tree. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Complexity 1 (ساعة)",
+"d": "Big-O. ولو فاضل وقت: Running Sum of 1d Array.",
 "l": [
 [
-"Maximum Depth of Binary Tree",
-"https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+"كورس DSA (مصطفى سعد): 04 Complexity 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158512804/posts/2191175353"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Running Sum of 1d Array",
+"https://leetcode.com/problems/running-sum-of-1d-array/"
 ]
 ]
 },
@@ -5568,16 +5648,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (DFS) (ساعة)",
-"d": "المسألة: Invert Binary Tree. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Complexity 2 (ساعة)",
+"d": "ولو فاضل وقت: Contains Duplicate.",
 "l": [
 [
-"Invert Binary Tree",
-"https://leetcode.com/problems/invert-binary-tree/"
+"كورس DSA (مصطفى سعد): 05 Complexity",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158512804/posts/2191175352"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Contains Duplicate",
+"https://leetcode.com/problems/contains-duplicate/"
 ]
 ]
 },
@@ -5645,16 +5725,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (DFS) (ساعة)",
-"d": "المسألة: Same Tree. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Singly Linked List 1 (ساعة)",
+"d": "ولو فاضل وقت: Reverse Linked List.",
 "l": [
 [
-"Same Tree",
-"https://leetcode.com/problems/same-tree/"
+"كورس DSA (مصطفى سعد): 06 SLL 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158512879/posts/2191175650"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Reverse Linked List",
+"https://leetcode.com/problems/reverse-linked-list/"
 ]
 ]
 },
@@ -5730,16 +5810,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (DFS) (ساعة)",
-"d": "المسألة: Symmetric Tree. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Singly Linked List 2 (ساعة)",
+"d": "ولو فاضل وقت: Middle of the Linked List.",
 "l": [
 [
-"Symmetric Tree",
-"https://leetcode.com/problems/symmetric-tree/"
+"كورس DSA (مصطفى سعد): 07 SLL 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158512879/posts/2191175648"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Middle of the Linked List",
+"https://leetcode.com/problems/middle-of-the-linked-list/"
 ]
 ]
 },
@@ -5807,16 +5887,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (DFS) (ساعة)",
-"d": "المسألة: Path Sum. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب SLL 1 (ساعة)",
+"d": "6 مسايل Easy، وبعدها الحلول. ولو فاضل وقت: Remove Linked List Elements.",
 "l": [
 [
-"Path Sum",
-"https://leetcode.com/problems/path-sum/"
+"كورس DSA (مصطفى سعد): SLL HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160029655/posts/2197234521"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحلول",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160029655/posts/2197234524"
+],
+[
+"Remove Linked List Elements",
+"https://leetcode.com/problems/remove-linked-list-elements/"
 ]
 ]
 },
@@ -5938,16 +6022,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (DFS) (ساعة)",
-"d": "المسألة: Diameter of Binary Tree. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب SLL 2 (ساعة)",
+"d": "5 مسايل Easy لـ Medium، وبعدها الحلول. ولو فاضل وقت: Merge Two Sorted Lists.",
 "l": [
 [
-"Diameter of Binary Tree",
-"https://leetcode.com/problems/diameter-of-binary-tree/"
+"كورس DSA (مصطفى سعد): SLL HW 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031133/posts/2197234596"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحلول",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031133/posts/2197234591"
+],
+[
+"Merge Two Sorted Lists",
+"https://leetcode.com/problems/merge-two-sorted-lists/"
 ]
 ]
 },
@@ -6015,16 +6103,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (BFS + BST) (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Binary Tree Level Order Traversal. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب SLL 3 (ساعة)",
+"d": "6 مسايل Medium: swap وrotate وremove duplicates. ولو فاضل وقت: Swap Nodes in Pairs.",
 "l": [
 [
-"Binary Tree Level Order Traversal",
-"https://leetcode.com/problems/binary-tree-level-order-traversal/"
+"كورس DSA (مصطفى سعد): SLL HW 3 حل swap",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031139/posts/2197234668"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"rotate",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031139/posts/2197234669"
+],
+[
+"Swap Nodes in Pairs",
+"https://leetcode.com/problems/swap-nodes-in-pairs/"
 ]
 ]
 },
@@ -6100,16 +6192,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (BFS + BST) (ساعة)",
-"d": "المسألة: Binary Tree Right Side View. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب SLL 4 (ساعة)",
+"d": "Medium لـ Hard. ولو فاضل وقت: Odd Even Linked List.",
 "l": [
 [
-"Binary Tree Right Side View",
-"https://leetcode.com/problems/binary-tree-right-side-view/"
+"كورس DSA (مصطفى سعد): SLL HW 4",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031152/posts/2197234731"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحلول",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031152/posts/2197234732"
+],
+[
+"Odd Even Linked List",
+"https://leetcode.com/problems/odd-even-linked-list/"
 ]
 ]
 },
@@ -6181,16 +6277,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (BFS + BST) (ساعة)",
-"d": "المسألة: Validate Binary Search Tree. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Doubly Linked List (ساعة)",
+"d": "ولو فاضل وقت: Design Linked List.",
 "l": [
 [
-"Validate Binary Search Tree",
-"https://leetcode.com/problems/validate-binary-search-tree/"
+"كورس DSA (مصطفى سعد): 08 Doubly Linked List",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514178/posts/2191180373"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Design Linked List",
+"https://leetcode.com/problems/design-linked-list/"
 ]
 ]
 },
@@ -6262,16 +6358,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (BFS + BST) (ساعة)",
-"d": "المسألة: Kth Smallest Element in a BST. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب DLL 1 (ساعة)",
+"d": "ولو فاضل وقت: Palindrome Linked List.",
 "l": [
 [
-"Kth Smallest Element in a BST",
-"https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+"كورس DSA (مصطفى سعد): DLL HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031187/posts/2197234931"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحلول",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031187/posts/2197234932"
+],
+[
+"Palindrome Linked List",
+"https://leetcode.com/problems/palindrome-linked-list/"
 ]
 ]
 },
@@ -6343,16 +6443,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (BFS + BST) (ساعة)",
-"d": "المسألة: Lowest Common Ancestor of a BST. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب DLL 2 (ساعة)",
+"d": "ولو فاضل وقت: Remove Nth Node From End of List.",
 "l": [
 [
-"Lowest Common Ancestor of a BST",
-"https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+"كورس DSA (مصطفى سعد): DLL HW 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031190/posts/2197235002"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحلول",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031190/posts/2197235003"
+],
+[
+"Remove Nth Node From End of List",
+"https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
 ]
 ]
 },
@@ -6474,16 +6578,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Trees (BFS + BST) (ساعة)",
-"d": "المسألة: Subtree of Another Tree. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مناقشة الواجبات (اختياري) (ساعة)",
+"d": "من الـLive: مناقشة واجبات الـLinked List. أو كمّل أي واجب فاضل. ولو فاضل وقت: Reorder List.",
 "l": [
 [
-"Subtree of Another Tree",
-"https://leetcode.com/problems/subtree-of-another-tree/"
+"كورس DSA (مصطفى سعد): Live HW discussion",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160031173/posts/2197234888"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Reorder List",
+"https://leetcode.com/problems/reorder-list/"
 ]
 ]
 },
@@ -6563,16 +6667,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Heaps (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Kth Largest Element in a Stream. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Stack 1 (ساعة)",
+"d": "ولو فاضل وقت: Valid Parentheses.",
 "l": [
 [
-"Kth Largest Element in a Stream",
-"https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+"كورس DSA (مصطفى سعد): 09 Stack 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514182/posts/2191180389"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Valid Parentheses",
+"https://leetcode.com/problems/valid-parentheses/"
 ]
 ]
 },
@@ -6648,16 +6752,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Heaps (ساعة)",
-"d": "المسألة: Last Stone Weight. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Stack 2 (ساعة)",
+"d": "ولو فاضل وقت: Baseball Game.",
 "l": [
 [
-"Last Stone Weight",
-"https://leetcode.com/problems/last-stone-weight/"
+"كورس DSA (مصطفى سعد): 10 Stack 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514182/posts/2191180387"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Baseball Game",
+"https://leetcode.com/problems/baseball-game/"
 ]
 ]
 },
@@ -6733,16 +6837,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Heaps (ساعة)",
-"d": "المسألة: Kth Largest Element in an Array. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Stack 1 (ساعة)",
+"d": "6 مسايل، وبعدها الحلول. ولو فاضل وقت: Score of Parentheses.",
 "l": [
 [
-"Kth Largest Element in an Array",
-"https://leetcode.com/problems/kth-largest-element-in-an-array/"
+"كورس DSA (مصطفى سعد): Stk HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160036861/posts/2197254811"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحلول",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160036861/posts/2197254813"
+],
+[
+"Score of Parentheses",
+"https://leetcode.com/problems/score-of-parentheses/"
 ]
 ]
 },
@@ -6818,16 +6926,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Heaps (ساعة)",
-"d": "المسألة: Top K Frequent Elements. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Stack 2 (ساعة)",
+"d": "asteroid وnext greater وغيرهم. ولو فاضل وقت: Asteroid Collision.",
 "l": [
 [
-"Top K Frequent Elements",
-"https://leetcode.com/problems/top-k-frequent-elements/"
+"كورس DSA (مصطفى سعد): Stk HW 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160037240/posts/2197255494"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"الحلول",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160037240/posts/2197255491"
+],
+[
+"Asteroid Collision",
+"https://leetcode.com/problems/asteroid-collision/"
 ]
 ]
 },
@@ -6895,16 +7007,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Heaps (ساعة)",
-"d": "المسألة: K Closest Points to Origin. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Queue (ساعة)",
+"d": "ولو فاضل وقت: Implement Stack using Queues.",
 "l": [
 [
-"K Closest Points to Origin",
-"https://leetcode.com/problems/k-closest-points-to-origin/"
+"كورس DSA (مصطفى سعد): 11 Queue",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514192/posts/2191180427"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Implement Stack using Queues",
+"https://leetcode.com/problems/implement-stack-using-queues/"
 ]
 ]
 },
@@ -7030,16 +7142,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Heaps (ساعة)",
-"d": "المسألة: Task Scheduler. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Queue (ساعة)",
+"d": "ولو فاضل وقت: Design Circular Deque.",
 "l": [
 [
-"Task Scheduler",
-"https://leetcode.com/problems/task-scheduler/"
+"كورس DSA (مصطفى سعد): Queue HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160037826/posts/2197255950"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Queue HW 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160037839/posts/2197255971"
+],
+[
+"Design Circular Deque",
+"https://leetcode.com/problems/design-circular-deque/"
 ]
 ]
 },
@@ -7119,16 +7235,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Graphs (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Flood Fill. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Binary Tree 1 (ساعة)",
+"d": "ولو فاضل وقت: Maximum Depth of Binary Tree.",
 "l": [
 [
-"Flood Fill",
-"https://leetcode.com/problems/flood-fill/"
+"كورس DSA (مصطفى سعد): 12 Binary Tree 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514260/posts/2191180627"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Maximum Depth of Binary Tree",
+"https://leetcode.com/problems/maximum-depth-of-binary-tree/"
 ]
 ]
 },
@@ -7200,16 +7316,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Graphs (ساعة)",
-"d": "المسألة: Number of Islands. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Binary Tree 2 (ساعة)",
+"d": "ولو فاضل وقت: Path Sum.",
 "l": [
 [
-"Number of Islands",
-"https://leetcode.com/problems/number-of-islands/"
+"كورس DSA (مصطفى سعد): 13 Binary Tree 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514260/posts/2191180626"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Path Sum",
+"https://leetcode.com/problems/path-sum/"
 ]
 ]
 },
@@ -7281,16 +7397,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Graphs (ساعة)",
-"d": "المسألة: Max Area of Island. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Binary Tree 3 + Problem solving (ساعة)",
+"d": "ولو فاضل وقت: Sum of Left Leaves.",
 "l": [
 [
-"Max Area of Island",
-"https://leetcode.com/problems/max-area-of-island/"
+"كورس DSA (مصطفى سعد): 14 Binary tree",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514260/posts/2191180622"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"15 Is Full - Diameter",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514260/posts/2191180625"
+],
+[
+"Sum of Left Leaves",
+"https://leetcode.com/problems/sum-of-left-leaves/"
 ]
 ]
 },
@@ -7362,16 +7482,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Graphs (ساعة)",
-"d": "المسألة: Rotting Oranges. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Diameter + Level Order (ساعة)",
+"d": "ولو فاضل وقت: Binary Tree Level Order Traversal.",
 "l": [
 [
-"Rotting Oranges",
-"https://leetcode.com/problems/rotting-oranges/"
+"كورس DSA (مصطفى سعد): 16 Level Order Traversal",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514260/posts/2191180624"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Binary Tree Level Order Traversal",
+"https://leetcode.com/problems/binary-tree-level-order-traversal/"
 ]
 ]
 },
@@ -7443,16 +7563,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Graphs (ساعة)",
-"d": "المسألة: Clone Graph. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب BT 1 (ساعة)",
+"d": "6 مسايل Easy. ولو فاضل وقت: Cousins in Binary Tree.",
 "l": [
 [
-"Clone Graph",
-"https://leetcode.com/problems/clone-graph/"
+"كورس DSA (مصطفى سعد): BT HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038557/posts/2197256949"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Cousins in Binary Tree",
+"https://leetcode.com/problems/cousins-in-binary-tree/"
 ]
 ]
 },
@@ -7578,16 +7698,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Graphs (ساعة)",
-"d": "المسألة: Course Schedule. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب BT 2 (ساعة)",
+"d": "ولو فاضل وقت: Diameter of Binary Tree.",
 "l": [
 [
-"Course Schedule",
-"https://leetcode.com/problems/course-schedule/"
+"كورس DSA (مصطفى سعد): BT HW 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038580/posts/2197256968"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Diameter of Binary Tree",
+"https://leetcode.com/problems/diameter-of-binary-tree/"
 ]
 ]
 },
@@ -7659,16 +7779,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Backtracking (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Subsets. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: BST Intro (ساعة)",
+"d": "ولو فاضل وقت: Search in a Binary Search Tree.",
 "l": [
 [
-"Subsets",
-"https://leetcode.com/problems/subsets/"
+"كورس DSA (مصطفى سعد): 18 BST Intro",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514246/posts/2191180599"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Search in a Binary Search Tree",
+"https://leetcode.com/problems/search-in-a-binary-search-tree/"
 ]
 ]
 },
@@ -7736,16 +7856,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Backtracking (ساعة)",
-"d": "المسألة: Permutations. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: BST Successor + Deletion (ساعة)",
+"d": "ولو فاضل وقت: Delete Node in a BST.",
 "l": [
 [
-"Permutations",
-"https://leetcode.com/problems/permutations/"
+"كورس DSA (مصطفى سعد): 19 BST Successor",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514246/posts/2191180598"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"20 BST Deletion",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158514246/posts/2191180596"
+],
+[
+"Delete Node in a BST",
+"https://leetcode.com/problems/delete-node-in-a-bst/"
 ]
 ]
 },
@@ -7817,16 +7941,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Backtracking (ساعة)",
-"d": "المسألة: Combination Sum. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب BST (ساعة)",
+"d": "ولو فاضل وقت: Validate Binary Search Tree.",
 "l": [
 [
-"Combination Sum",
-"https://leetcode.com/problems/combination-sum/"
+"كورس DSA (مصطفى سعد): BST HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038828/posts/2197257126"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"BST HW 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038829/posts/2197257140"
+],
+[
+"Validate Binary Search Tree",
+"https://leetcode.com/problems/validate-binary-search-tree/"
 ]
 ]
 },
@@ -7898,16 +8026,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Backtracking (ساعة)",
-"d": "المسألة: Letter Combinations of a Phone Number. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Heap (ساعة)",
+"d": "ولو فاضل وقت: Kth Largest Element in a Stream.",
 "l": [
 [
-"Letter Combinations of a Phone Number",
-"https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+"كورس DSA (مصطفى سعد): 21 Heap",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521493/posts/2191211930"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Kth Largest Element in a Stream",
+"https://leetcode.com/problems/kth-largest-element-in-a-stream/"
 ]
 ]
 },
@@ -7975,16 +8103,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Backtracking (ساعة)",
-"d": "المسألة: Generate Parentheses. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Heap 1 (ساعة)",
+"d": "ولو فاضل وقت: Last Stone Weight.",
 "l": [
 [
-"Generate Parentheses",
-"https://leetcode.com/problems/generate-parentheses/"
+"كورس DSA (مصطفى سعد): Heap HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038863/posts/2197257234"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Last Stone Weight",
+"https://leetcode.com/problems/last-stone-weight/"
 ]
 ]
 },
@@ -8106,16 +8234,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Backtracking (ساعة)",
-"d": "المسألة: Word Search. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Heap 2 (ساعة)",
+"d": "ولو فاضل وقت: Kth Largest Element in an Array.",
 "l": [
 [
-"Word Search",
-"https://leetcode.com/problems/word-search/"
+"كورس DSA (مصطفى سعد): Heap HW 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038864/posts/2197257261"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Kth Largest Element in an Array",
+"https://leetcode.com/problems/kth-largest-element-in-an-array/"
 ]
 ]
 },
@@ -8183,16 +8311,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Intervals + Greedy (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Merge Intervals. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Trie (ساعة)",
+"d": "ولو فاضل وقت: Implement Trie.",
 "l": [
 [
-"Merge Intervals",
-"https://leetcode.com/problems/merge-intervals/"
+"كورس DSA (مصطفى سعد): 22 Trie",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521495/posts/2191211939"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Implement Trie",
+"https://leetcode.com/problems/implement-trie-prefix-tree/"
 ]
 ]
 },
@@ -8260,16 +8388,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Intervals + Greedy (ساعة)",
-"d": "المسألة: Insert Interval. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Trie 1 (ساعة)",
+"d": "ولو فاضل وقت: Longest Word in Dictionary.",
 "l": [
 [
-"Insert Interval",
-"https://leetcode.com/problems/insert-interval/"
+"كورس DSA (مصطفى سعد): Trie HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038886/posts/2197257322"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Longest Word in Dictionary",
+"https://leetcode.com/problems/longest-word-in-dictionary/"
 ]
 ]
 },
@@ -8341,16 +8469,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Intervals + Greedy (ساعة)",
-"d": "المسألة: Non-overlapping Intervals. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Trie 2 (ساعة)",
+"d": "autocomplete. ولو فاضل وقت: Search Suggestions System.",
 "l": [
 [
-"Non-overlapping Intervals",
-"https://leetcode.com/problems/non-overlapping-intervals/"
+"كورس DSA (مصطفى سعد): Trie HW 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038886/posts/2197257316"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Search Suggestions System",
+"https://leetcode.com/problems/search-suggestions-system/"
 ]
 ]
 },
@@ -8422,16 +8550,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Intervals + Greedy (ساعة)",
-"d": "المسألة: Maximum Subarray. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: HashTable 1 (ساعة)",
+"d": "ولو فاضل وقت: Design HashMap.",
 "l": [
 [
-"Maximum Subarray",
-"https://leetcode.com/problems/maximum-subarray/"
+"كورس DSA (مصطفى سعد): 24 HashTable 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160023508/posts/2197205487"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Design HashMap",
+"https://leetcode.com/problems/design-hashmap/"
 ]
 ]
 },
@@ -8499,16 +8627,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Intervals + Greedy (ساعة)",
-"d": "المسألة: Jump Game. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: HashTable 2 (ساعة)",
+"d": "ولو فاضل وقت: Group Anagrams.",
 "l": [
 [
-"Jump Game",
-"https://leetcode.com/problems/jump-game/"
+"كورس DSA (مصطفى سعد): 25 HashTable 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160023508/posts/2197205559"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Group Anagrams",
+"https://leetcode.com/problems/group-anagrams/"
 ]
 ]
 },
@@ -8638,16 +8766,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Intervals + Greedy (ساعة)",
-"d": "المسألة: Gas Station. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Hash (ساعة)",
+"d": "ولو فاضل وقت: Longest Consecutive Sequence.",
 "l": [
 [
-"Gas Station",
-"https://leetcode.com/problems/gas-station/"
+"كورس DSA (مصطفى سعد): Hash HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038980/posts/2197257845"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Longest Consecutive Sequence",
+"https://leetcode.com/problems/longest-consecutive-sequence/"
 ]
 ]
 },
@@ -8719,16 +8847,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (1D) (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Climbing Stairs. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Sorting 1 (ساعة)",
+"d": "ولو فاضل وقت: Sort an Array.",
 "l": [
 [
-"Climbing Stairs",
-"https://leetcode.com/problems/climbing-stairs/"
+"كورس DSA (مصطفى سعد): 26 Sorting 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521499/posts/2191211972"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Sort an Array",
+"https://leetcode.com/problems/sort-an-array/"
 ]
 ]
 },
@@ -8800,16 +8928,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (1D) (ساعة)",
-"d": "المسألة: Min Cost Climbing Stairs. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Sorting 2 (ساعة)",
+"d": "ولو فاضل وقت: Sort Colors.",
 "l": [
 [
-"Min Cost Climbing Stairs",
-"https://leetcode.com/problems/min-cost-climbing-stairs/"
+"كورس DSA (مصطفى سعد): 26 Sorting 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521499/posts/2191211971"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Sort Colors",
+"https://leetcode.com/problems/sort-colors/"
 ]
 ]
 },
@@ -8885,16 +9013,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (1D) (ساعة)",
-"d": "المسألة: House Robber. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Sorting 3: Problem solving (ساعة)",
+"d": "ولو فاضل وقت: Merge Intervals.",
 "l": [
 [
-"House Robber",
-"https://leetcode.com/problems/house-robber/"
+"كورس DSA (مصطفى سعد): 27 Sorting 3",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521499/posts/2191211970"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Merge Intervals",
+"https://leetcode.com/problems/merge-intervals/"
 ]
 ]
 },
@@ -8962,16 +9090,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (1D) (ساعة)",
-"d": "المسألة: Coin Change. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Binary Search 1 (ساعة)",
+"d": "ولو فاضل وقت: Binary Search.",
 "l": [
 [
-"Coin Change",
-"https://leetcode.com/problems/coin-change/"
+"كورس DSA (مصطفى سعد): 28 Binary Search 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521500/posts/2191211994"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Binary Search",
+"https://leetcode.com/problems/binary-search/"
 ]
 ]
 },
@@ -9039,16 +9167,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (1D) (ساعة)",
-"d": "المسألة: Longest Increasing Subsequence. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Binary Search 2 (ساعة)",
+"d": "ولو فاضل وقت: Search Insert Position.",
 "l": [
 [
-"Longest Increasing Subsequence",
-"https://leetcode.com/problems/longest-increasing-subsequence/"
+"كورس DSA (مصطفى سعد): 29 Binary Search 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521500/posts/2191211993"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Search Insert Position",
+"https://leetcode.com/problems/search-insert-position/"
 ]
 ]
 },
@@ -9174,16 +9302,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (1D) (ساعة)",
-"d": "المسألة: Word Break. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب Binary Search (ساعة)",
+"d": "ولو فاضل وقت: Find Right Interval.",
 "l": [
 [
-"Word Break",
-"https://leetcode.com/problems/word-break/"
+"كورس DSA (مصطفى سعد): BS HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160038992/posts/2197257893"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Find Right Interval",
+"https://leetcode.com/problems/find-right-interval/"
 ]
 ]
 },
@@ -9255,16 +9383,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (2D) + Tries (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Unique Paths. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Graph Representation + DFS (ساعة)",
+"d": "ولو فاضل وقت: Find if Path Exists in Graph.",
 "l": [
 [
-"Unique Paths",
-"https://leetcode.com/problems/unique-paths/"
+"كورس DSA (مصطفى سعد): 31 Graph Repr - DFS",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521506/posts/2191212035"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Find if Path Exists in Graph",
+"https://leetcode.com/problems/find-if-path-exists-in-graph/"
 ]
 ]
 },
@@ -9332,16 +9460,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (2D) + Tries (ساعة)",
-"d": "المسألة: Longest Common Subsequence. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: DFS on Matrix (ساعة)",
+"d": "ولو فاضل وقت: Number of Islands.",
 "l": [
 [
-"Longest Common Subsequence",
-"https://leetcode.com/problems/longest-common-subsequence/"
+"كورس DSA (مصطفى سعد): 32 DFS on Matrix",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521506/posts/2191212034"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Number of Islands",
+"https://leetcode.com/problems/number-of-islands/"
 ]
 ]
 },
@@ -9409,16 +9537,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (2D) + Tries (ساعة)",
-"d": "المسألة: Implement Trie. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: BFS 1 (ساعة)",
+"d": "ولو فاضل وقت: Flood Fill.",
 "l": [
 [
-"Implement Trie",
-"https://leetcode.com/problems/implement-trie-prefix-tree/"
+"كورس DSA (مصطفى سعد): 35 BFS",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521506/posts/2191212030"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Flood Fill",
+"https://leetcode.com/problems/flood-fill/"
 ]
 ]
 },
@@ -9494,16 +9622,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (2D) + Tries (ساعة)",
-"d": "المسألة: Product of Array Except Self. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: BFS 2 (ساعة)",
+"d": "ولو فاضل وقت: Rotting Oranges.",
 "l": [
 [
-"Product of Array Except Self",
-"https://leetcode.com/problems/product-of-array-except-self/"
+"كورس DSA (مصطفى سعد): 36 BFS",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521506/posts/2191212031"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Rotting Oranges",
+"https://leetcode.com/problems/rotting-oranges/"
 ]
 ]
 },
@@ -9575,16 +9703,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (2D) + Tries (ساعة)",
-"d": "المسألة: Longest Consecutive Sequence. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Topological Sort (ساعة)",
+"d": "ولو فاضل وقت: Course Schedule.",
 "l": [
 [
-"Longest Consecutive Sequence",
-"https://leetcode.com/problems/longest-consecutive-sequence/"
+"كورس DSA (مصطفى سعد): 37 Topo Sort 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521506/posts/2191212029"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Course Schedule",
+"https://leetcode.com/problems/course-schedule/"
 ]
 ]
 },
@@ -9706,16 +9834,20 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: DP (2D) + Tries (ساعة)",
-"d": "المسألة: LRU Cache. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: واجب DFS + BFS (ساعة)",
+"d": "ولو فاضل وقت: Max Area of Island.",
 "l": [
 [
-"LRU Cache",
-"https://leetcode.com/problems/lru-cache/"
+"كورس DSA (مصطفى سعد): DFS HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160039075/posts/2197258340"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"BFS HW 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2160039076/posts/2197258356"
+],
+[
+"Max Area of Island",
+"https://leetcode.com/problems/max-area-of-island/"
 ]
 ]
 },
@@ -9787,16 +9919,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: مراجعة مختلطة (30 د للمسألة) (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Valid Sudoku. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: DP Intro + Knapsack (ساعة)",
+"d": "ولو فاضل وقت: Climbing Stairs.",
 "l": [
 [
-"Valid Sudoku",
-"https://leetcode.com/problems/valid-sudoku/"
+"كورس DSA (مصطفى سعد): 39 DP Intro",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521513/posts/2191212095"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Climbing Stairs",
+"https://leetcode.com/problems/climbing-stairs/"
 ]
 ]
 },
@@ -9864,16 +9996,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: مراجعة مختلطة (30 د للمسألة) (ساعة)",
-"d": "المسألة: Search in Rotated Sorted Array. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Knapsack 2 (ساعة)",
+"d": "ولو فاضل وقت: House Robber.",
 "l": [
 [
-"Search in Rotated Sorted Array",
-"https://leetcode.com/problems/search-in-rotated-sorted-array/"
+"كورس DSA (مصطفى سعد): 40 Knapsack 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521513/posts/2191212094"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"House Robber",
+"https://leetcode.com/problems/house-robber/"
 ]
 ]
 },
@@ -9941,16 +10073,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: مراجعة مختلطة (30 د للمسألة) (ساعة)",
-"d": "المسألة: Copy List with Random Pointer. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: LIS (ساعة)",
+"d": "ولو فاضل وقت: Longest Increasing Subsequence.",
 "l": [
 [
-"Copy List with Random Pointer",
-"https://leetcode.com/problems/copy-list-with-random-pointer/"
+"كورس DSA (مصطفى سعد): 41 LIS",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521513/posts/2191212093"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Longest Increasing Subsequence",
+"https://leetcode.com/problems/longest-increasing-subsequence/"
 ]
 ]
 },
@@ -10022,16 +10154,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: مراجعة مختلطة (30 د للمسألة) (ساعة)",
-"d": "المسألة: Construct Binary Tree from Preorder and Inorder. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: LCS (ساعة)",
+"d": "ولو فاضل وقت: Longest Common Subsequence.",
 "l": [
 [
-"Construct Binary Tree from Preorder and Inorder",
-"https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+"كورس DSA (مصطفى سعد): 42 LCS",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521513/posts/2191212083"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Longest Common Subsequence",
+"https://leetcode.com/problems/longest-common-subsequence/"
 ]
 ]
 },
@@ -10099,16 +10231,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: مراجعة مختلطة (30 د للمسألة) (ساعة)",
-"d": "المسألة: Pacific Atlantic Water Flow. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Backtracking 1 (ساعة)",
+"d": "ولو فاضل وقت: Subsets.",
 "l": [
 [
-"Pacific Atlantic Water Flow",
-"https://leetcode.com/problems/pacific-atlantic-water-flow/"
+"كورس DSA (مصطفى سعد): 50 Backtracking 1",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521515/posts/2191212112"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Subsets",
+"https://leetcode.com/problems/subsets/"
 ]
 ]
 },
@@ -10230,16 +10362,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: مراجعة مختلطة (30 د للمسألة) (ساعة)",
-"d": "المسألة: Decode Ways. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Backtracking 2 (ساعة)",
+"d": "ولو فاضل وقت: Permutations.",
 "l": [
 [
-"Decode Ways",
-"https://leetcode.com/problems/decode-ways/"
+"كورس DSA (مصطفى سعد): 51 Backtracking 2",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521515/posts/2191212111"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Permutations",
+"https://leetcode.com/problems/permutations/"
 ]
 ]
 },
@@ -10311,16 +10443,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Mock (45 د لمسألتين) (ساعة)",
-"d": "مفهوم الأسبوع من كورس مصطفى سعد، وبعده المسألة: Minimum Window Substring. واشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: Merge Sort + Quick Sort (ساعة)",
+"d": "ولو فاضل وقت: Sort List.",
 "l": [
 [
-"Minimum Window Substring",
-"https://leetcode.com/problems/minimum-window-substring/"
+"كورس DSA (مصطفى سعد): 52 Merge and Quick Sort",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521534/posts/2191212174"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Sort List",
+"https://leetcode.com/problems/sort-list/"
 ]
 ]
 },
@@ -10392,16 +10524,16 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Mock (45 د لمسألتين) (ساعة)",
-"d": "المسألة: Merge k Sorted Lists. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: DP: Pick or Leave (ساعة)",
+"d": "ولو فاضل وقت: Coin Change.",
 "l": [
 [
-"Merge k Sorted Lists",
-"https://leetcode.com/problems/merge-k-sorted-lists/"
+"كورس DSA (مصطفى سعد): 43 Pick Or Leave Solving",
+"https://cskilled.mykajabi.com/products/c-5/categories/2158521513/posts/2191212092"
 ],
 [
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Coin Change",
+"https://leetcode.com/problems/coin-change/"
 ]
 ]
 },
@@ -10473,16 +10605,12 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Mock (45 د لمسألتين) (ساعة)",
-"d": "المسألة: Trapping Rain Water. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مسايل مختلطة (1) (ساعة)",
+"d": "45 د لمسألتين Medium كأنه انترفيو، واشرح بصوتك بالإنجليزي. ولو فاضل وقت: Longest Substring Without Repeating Characters.",
 "l": [
 [
-"Trapping Rain Water",
-"https://leetcode.com/problems/trapping-rain-water/"
-],
-[
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Longest Substring Without Repeating Characters",
+"https://leetcode.com/problems/longest-substring-without-repeating-characters/"
 ]
 ]
 },
@@ -10550,16 +10678,12 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Mock (45 د لمسألتين) (ساعة)",
-"d": "المسألة: Find Median from Data Stream. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مسايل مختلطة (2) (ساعة)",
+"d": "45 د لمسألتين Medium. ولو فاضل وقت: Search in Rotated Sorted Array.",
 "l": [
 [
-"Find Median from Data Stream",
-"https://leetcode.com/problems/find-median-from-data-stream/"
-],
-[
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Search in Rotated Sorted Array",
+"https://leetcode.com/problems/search-in-rotated-sorted-array/"
 ]
 ]
 },
@@ -10627,16 +10751,12 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Mock (45 د لمسألتين) (ساعة)",
-"d": "المسألة: Serialize and Deserialize Binary Tree. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: مسايل مختلطة (3) (ساعة)",
+"d": "45 د لمسألتين Medium. ولو فاضل وقت: Product of Array Except Self.",
 "l": [
 [
-"Serialize and Deserialize Binary Tree",
-"https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
-],
-[
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Product of Array Except Self",
+"https://leetcode.com/problems/product-of-array-except-self/"
 ]
 ]
 },
@@ -10758,16 +10878,12 @@
 {
 "ic": "🧩",
 "k": "dsa",
-"t": "DSA: Mock (45 د لمسألتين) (ساعة)",
-"d": "المسألة: Longest Palindromic Substring. حاول 25 د لوحدك، وبعدها اشرح الحل بصوتك بالإنجليزي.",
+"t": "DSA: اللي جاي بعد الخطة (ساعة)",
+"d": "حل مسألة، واكتب خطة باقي كورس الـDSA بعد الخطة: AVL، وGraph الجزء التاني (Dijkstra وMST)، وباقي الـDP. ولو فاضل وقت: Merge k Sorted Lists.",
 "l": [
 [
-"Longest Palindromic Substring",
-"https://leetcode.com/problems/longest-palindromic-substring/"
-],
-[
-"NeetCode",
-"https://neetcode.io/roadmap"
+"Merge k Sorted Lists",
+"https://leetcode.com/problems/merge-k-sorted-lists/"
 ]
 ]
 },
