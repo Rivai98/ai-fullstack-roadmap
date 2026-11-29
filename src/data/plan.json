@@ -47,7 +47,7 @@
 "الكود على GitHub بـ commits واضحة",
 "نسخة منشورة بلينك"
 ],
-"dsa": "++C: مراجعة Arrays + 2D Arrays",
+"dsa": "C++: مراجعة Arrays + 2D Arrays",
 "gate": null,
 "test": "جاوب الـ10 أسئلة في صفحة «مراجعة JavaScript السريعة»، واكتب تمارين 1–5 من دماغك.",
 "start": "2026-11-29",
@@ -102,7 +102,7 @@
 "تقرير اليوم بالأعداد",
 "v0.2 منشورة"
 ],
-"dsa": "++C: Functions + Recursion",
+"dsa": "C++: Functions + Recursion",
 "gate": null,
 "test": "من غير AI (30 د): صفحة بتعرض لستة من array، وفيها فلتر بزرار، وتشتغل على الموبايل.",
 "start": "2026-12-06",
@@ -157,7 +157,7 @@
 "README فيه screenshots",
 "عديت بوابة الرجوع"
 ],
-"dsa": "++C: Recursion + مشروع + Struct",
+"dsa": "C++: Recursion + مشروع + Struct",
 "gate": "بوابة الرجوع",
 "test": "اشرح بصوتك: إيه اللي بيحصل من ساعة ما تكتب fetch لحد ما الداتا تظهر؟ وإيه الفرق بين then وawait؟",
 "start": "2026-12-13",
@@ -214,7 +214,7 @@
 "Postgres شغال في Docker وفيه الجداول وبيانات تجريبية",
 "5 queries بـ JOIN وGROUP BY"
 ],
-"dsa": "++C: Templates + STL",
+"dsa": "C++: Templates + STL",
 "gate": null,
 "test": "من غير مساعدة: 5 queries على جداول ShipOps (WHERE، ORDER BY، JOIN، GROUP BY، COUNT).",
 "start": "2026-12-20",
@@ -272,7 +272,7 @@
 "المندوب يشوف شحناته بس",
 "تحديث الحالة جوه transaction"
 ],
-"dsa": "++C: مشروع Library + Pointers",
+"dsa": "C++: مشروع Library + Pointers",
 "gate": null,
 "test": "ارسم بإيدك: request بيعدي بإيه في Express (middleware ← validation ← auth ← route ← DB ← response).",
 "start": "2026-12-27",
@@ -331,7 +331,7 @@
 "migrations بـ Drizzle",
 "عديت بوابة الباك إند"
 ],
-"dsa": "++C: OOP (1)",
+"dsa": "C++: OOP (1)",
 "gate": "بوابة الباك إند",
 "test": "من غير AI: endpoint صغير بـ Express + TypeScript + Zod + test واحد، في 45 دقيقة.",
 "start": "2027-01-03",
@@ -386,7 +386,7 @@
 "فلاتر بـ useState",
 "فورم إضافة شحنة"
 ],
-"dsa": "++C: OOP (2) + Book Reader",
+"dsa": "C++: OOP (2) + Book Reader",
 "gate": null,
 "test": "من غير AI: component فيه لستة وstate لفلتر، في 30 دقيقة.",
 "start": "2027-01-10",
@@ -435,7 +435,7 @@
 "المندوب يغيّر الحالة من موبايله",
 "routes محمية"
 ],
-"dsa": "آخر ++C + بداية DSA: Vector",
+"dsa": "آخر C++ + بداية DSA: Vector",
 "gate": null,
 "test": "اشرح بصوتك: useEffect بيشتغل إمتى، وإزاي بتمنع إنه يجيب الداتا مرتين.",
 "start": "2027-01-17",
@@ -1067,7 +1067,7 @@
 "d": "مراجعة سريعة في يوم واحد: 1D Arrays، وChar Arrays، ومقدمة الـ2D. عدّي على الدروس بسرعة وركّز على اللي ناسيه. ولو فاضل وقت: Running Sum of 1d Array.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 07 1D Arrays",
+"كورس C++ (مصطفى سعد): 07 1D Arrays",
 "https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175216"
 ],
 [
@@ -1160,7 +1160,7 @@
 "d": "ابدأ درس 10 من حيث وقفت. اكتب الكود معاه، متتفرجش بس. ولو فاضل وقت: Matrix Diagonal Sum.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 10 2D Arrays Practice",
+"كورس C++ (مصطفى سعد): 10 2D Arrays Practice",
 "https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175213"
 ],
 [
@@ -1241,7 +1241,7 @@
 "d": "كمّل درس 10، وبعده جلسة حل مسايل الـ2D. ولو فاضل وقت: Transpose Matrix.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 10 2D Arrays Practice",
+"كورس C++ (مصطفى سعد): 10 2D Arrays Practice",
 "https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175213"
 ],
 [
@@ -1330,7 +1330,7 @@
 "d": "حل الـ3 مسايل لوحدك الأول، وبعدها شوف الحل. ولو فاضل وقت: Richest Customer Wealth.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): MultiArrHW 1",
+"كورس C++ (مصطفى سعد): MultiArrHW 1",
 "https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141054"
 ],
 [
@@ -1415,7 +1415,7 @@
 "d": "4 مسايل Medium لـ Hard. خد وقتك، ولو وقفت أكتر من 20 د في مسألة شوف الحل. ولو فاضل وقت: Rotate Image.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): MultiArrHW 2",
+"كورس C++ (مصطفى سعد): MultiArrHW 2",
 "https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141061"
 ],
 [
@@ -1562,7 +1562,7 @@
 "d": "اعمل لعبة Tic tac toe بالـ2D array، وبعدها قارن بالحل. ولو فاضل وقت: Find Winner on a Tic Tac Toe Game.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): MultiArrHW 3 Tic tac toe",
+"كورس C++ (مصطفى سعد): MultiArrHW 3 Tic tac toe",
 "https://cskilled.mykajabi.com/products/c/categories/2160482267/posts/2199141097"
 ],
 [
@@ -1647,7 +1647,7 @@
 "d": "أول نص درس الـFunctions. ولو فاضل وقت: Fizz Buzz.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 11 Functions",
+"كورس C++ (مصطفى سعد): 11 Functions",
 "https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175212"
 ],
 [
@@ -1728,7 +1728,7 @@
 "d": "كمّل درس الـFunctions. ولو فاضل وقت: Subtract the Product and Sum of Digits.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 11 Functions",
+"كورس C++ (مصطفى سعد): 11 Functions",
 "https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175212"
 ],
 [
@@ -1813,7 +1813,7 @@
 "d": "حل الواجب لوحدك، وبعدها الحل. ولو فاضل وقت: Count Odd Numbers in an Interval.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): Functions Homework",
+"كورس C++ (مصطفى سعد): Functions Homework",
 "https://cskilled.mykajabi.com/products/c/categories/2160573853/posts/2199506845"
 ],
 [
@@ -1898,7 +1898,7 @@
 "d": "أسئلة وإجابات. ركّز على الأسئلة اللي شبه اللي وقفتك. ولو فاضل وقت: Fibonacci Number.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 12 Q&A",
+"كورس C++ (مصطفى سعد): 12 Q&A",
 "https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175211"
 ],
 [
@@ -1979,7 +1979,7 @@
 "d": "أول نص الدرس: pass by reference وبداية الـrecursion. ولو فاضل وقت: Power of Two.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 13 Pass by Reference - Recursive",
+"كورس C++ (مصطفى سعد): 13 Pass by Reference - Recursive",
 "https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175210"
 ],
 [
@@ -2114,7 +2114,7 @@
 "d": "كمّل الدرس، وحل واجب الـrecursion الأول. ولو فاضل وقت: Reverse String.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 13 Recursive functions",
+"كورس C++ (مصطفى سعد): 13 Recursive functions",
 "https://cskilled.mykajabi.com/products/c/categories/2158512769/posts/2191175210"
 ],
 [
@@ -2203,7 +2203,7 @@
 "d": "9 مسايل. حل اللي تقدر عليه النهارده. ولو فاضل وقت: Watermelon (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): RecHW 2",
+"كورس C++ (مصطفى سعد): RecHW 2",
 "https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506931"
 ],
 [
@@ -2292,7 +2292,7 @@
 "d": "شوف حلول اللي ما قدرتش عليه بس. ولو فاضل وقت: Way Too Long Words (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): RecHW 2 حل 1",
+"كورس C++ (مصطفى سعد): RecHW 2 حل 1",
 "https://cskilled.mykajabi.com/products/c/categories/2160573855/posts/2199506936"
 ],
 [
@@ -2397,7 +2397,7 @@
 "d": "المشروع الأول: حاول تعمله لوحدك. ولو فاضل وقت: Team (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): Hospital System Project",
+"كورس C++ (مصطفى سعد): Hospital System Project",
 "https://cskilled.mykajabi.com/products/c/categories/2160624628/posts/2199721258"
 ],
 [
@@ -2482,7 +2482,7 @@
 "d": "قارن حلك بالحل. ولو فاضل وقت: Bit++ (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): Hospital System Solution",
+"كورس C++ (مصطفى سعد): Hospital System Solution",
 "https://cskilled.mykajabi.com/products/c/categories/2160624628/posts/2199721292"
 ],
 [
@@ -2559,7 +2559,7 @@
 "d": "الـStructures. ولو فاضل وقت: Domino piling (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 14 Struct",
+"كورس C++ (مصطفى سعد): 14 Struct",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175346"
 ],
 [
@@ -2694,7 +2694,7 @@
 "d": "مسألتين، وبعدها الحل. ولو فاضل وقت: Beautiful Matrix (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): Structures Homework",
+"كورس C++ (مصطفى سعد): Structures Homework",
 "https://cskilled.mykajabi.com/products/c/categories/2160624639/posts/2199721295"
 ],
 [
@@ -2783,7 +2783,7 @@
 "d": "ولو فاضل وقت: Two Sum.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 15 Initialization Templates",
+"كورس C++ (مصطفى سعد): 15 Initialization Templates",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175345"
 ],
 [
@@ -2864,7 +2864,7 @@
 "d": "vector وstring وfor-range. ولو فاضل وقت: Contains Duplicate.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 16 STL1",
+"كورس C++ (مصطفى سعد): 16 STL1",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175344"
 ],
 [
@@ -2945,7 +2945,7 @@
 "d": "set وmap وstack وqueue. ولو فاضل وقت: Valid Anagram.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 17 STL2",
+"كورس C++ (مصطفى سعد): 17 STL2",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175343"
 ],
 [
@@ -3030,7 +3030,7 @@
 "d": "ولو فاضل وقت: Valid Parentheses.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 18 STL 3 Practice - Files",
+"كورس C++ (مصطفى سعد): 18 STL 3 Practice - Files",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175341"
 ],
 [
@@ -3119,7 +3119,7 @@
 "d": "7 مسايل. حل اللي تقدر عليه. ولو فاضل وقت: Group Anagrams.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): STL Homework",
+"كورس C++ (مصطفى سعد): STL Homework",
 "https://cskilled.mykajabi.com/products/c/categories/2160636458/posts/2199770315"
 ],
 [
@@ -3258,7 +3258,7 @@
 "d": "ولو فاضل وقت: Top K Frequent Elements.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): STL حل 1-3",
+"كورس C++ (مصطفى سعد): STL حل 1-3",
 "https://cskilled.mykajabi.com/products/c/categories/2160636458/posts/2199770324"
 ],
 [
@@ -3351,7 +3351,7 @@
 "d": "المشروع التاني: حاول تعمله لوحدك. ولو فاضل وقت: Stones on the Table (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): Library Project",
+"كورس C++ (مصطفى سعد): Library Project",
 "https://cskilled.mykajabi.com/products/c/categories/2160635887/posts/2199767491"
 ],
 [
@@ -3436,7 +3436,7 @@
 "d": "ولو فاضل وقت: Helpful Maths (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): Library Solution",
+"كورس C++ (مصطفى سعد): Library Solution",
 "https://cskilled.mykajabi.com/products/c/categories/2160635887/posts/2199767506"
 ],
 [
@@ -3525,7 +3525,7 @@
 "d": "ولو فاضل وقت: Word Capitalization (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 19 Pointers 1",
+"كورس C++ (مصطفى سعد): 19 Pointers 1",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175340"
 ],
 [
@@ -3614,7 +3614,7 @@
 "d": "ولو فاضل وقت: Petya and Strings (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 20 Pointers 2",
+"كورس C++ (مصطفى سعد): 20 Pointers 2",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175337"
 ],
 [
@@ -3699,7 +3699,7 @@
 "d": "ولو فاضل وقت: Boy or Girl (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 21 Stack & Heap",
+"كورس C++ (مصطفى سعد): 21 Stack & Heap",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175339"
 ],
 [
@@ -3838,7 +3838,7 @@
 "d": "ولو فاضل وقت: Anton and Danik (Codeforces).",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 22 Exception Handling",
+"كورس C++ (مصطفى سعد): 22 Exception Handling",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175338"
 ],
 [
@@ -3927,7 +3927,7 @@
 "d": "ولو فاضل وقت: Min Stack.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 23 Fundamentals - Compiler",
+"كورس C++ (مصطفى سعد): 23 Fundamentals - Compiler",
 "https://cskilled.mykajabi.com/products/c/categories/2158512802/posts/2191175336"
 ],
 [
@@ -4012,7 +4012,7 @@
 "d": "ولو فاضل وقت: Design Parking System.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 24 OOP - Intro",
+"كورس C++ (مصطفى سعد): 24 OOP - Intro",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175649"
 ],
 [
@@ -4093,7 +4093,7 @@
 "d": "ولو فاضل وقت: Implement Queue using Stacks.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 25 OOP - Classes",
+"كورس C++ (مصطفى سعد): 25 OOP - Classes",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175651"
 ],
 [
@@ -4178,7 +4178,7 @@
 "d": "ولو فاضل وقت: Design HashSet.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 26 UML Diagrams",
+"كورس C++ (مصطفى سعد): 26 UML Diagrams",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175647"
 ],
 [
@@ -4259,7 +4259,7 @@
 "d": "ولو فاضل وقت: Design HashMap.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 27 Q&A",
+"كورس C++ (مصطفى سعد): 27 Q&A",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175639"
 ],
 [
@@ -4394,7 +4394,7 @@
 "d": "ولو فاضل وقت: Implement Stack using Queues.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 28 OOP - Inheritance",
+"كورس C++ (مصطفى سعد): 28 OOP - Inheritance",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175640"
 ],
 [
@@ -4475,7 +4475,7 @@
 "d": "ولو فاضل وقت: Design Browser History.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 29 Polymorphism 1",
+"كورس C++ (مصطفى سعد): 29 Polymorphism 1",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175646"
 ],
 [
@@ -4564,7 +4564,7 @@
 "d": "ولو فاضل وقت: Simple Bank System.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 30 Payroll Example",
+"كورس C++ (مصطفى سعد): 30 Payroll Example",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175645"
 ],
 [
@@ -4645,7 +4645,7 @@
 "d": "ولو فاضل وقت: Design an Ordered Stream.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 31 Devices Example",
+"كورس C++ (مصطفى سعد): 31 Devices Example",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175644"
 ],
 [
@@ -4722,7 +4722,7 @@
 "d": "ولو فاضل وقت: Seat Reservation Manager.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 32 OOP Big Picture",
+"كورس C++ (مصطفى سعد): 32 OOP Big Picture",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175643"
 ],
 [
@@ -4807,7 +4807,7 @@
 "d": "ولو فاضل وقت: Design Linked List.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 33 Operator Overloading",
+"كورس C++ (مصطفى سعد): 33 Operator Overloading",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191175642"
 ],
 [
@@ -4942,7 +4942,7 @@
 "d": "ابدأ المشروع لوحدك.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 34 Book Reader Project",
+"كورس C++ (مصطفى سعد): 34 Book Reader Project",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191176196"
 ]
 ]
@@ -5015,7 +5015,7 @@
 "d": "خلّص المشروع، وبعدها شوف فيديوهات الحل لو محتاج.",
 "l": [
 [
-"كورس ++C (مصطفى سعد): 34 Book Reader Project",
+"كورس C++ (مصطفى سعد): 34 Book Reader Project",
 "https://cskilled.mykajabi.com/products/c/categories/2158512878/posts/2191176196"
 ],
 [

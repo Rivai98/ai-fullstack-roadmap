@@ -9,8 +9,8 @@ const LIB = [
   ['Next.js (Udemy)', 'https://www.udemy.com/course/nextjs-build-dynamic-fast-scalable-web-applications/learn/', 'بديل', 'أساسيات Next.js في أسبوع 9.'],
   ['Catalyst: Backend + Frontend Mastery', 'https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/100', 'عمق', 'HTTP، وSQL، وTransactions، وAuth، وDocker، وCI/CD، وSystem Design، والانترفيو.'],
   ['مازن: AI Engineering (arabic.tech)', 'https://arabic.tech/learn/course/46/lesson/17038', 'بديل عربي للـAI', 'Prompting، وStructured outputs، وAgents، وRAG، وEvals، وPrompt injection.'],
-  ['مصطفى سعد: دبلومة البرمجة والـOOP بـ ++C', 'https://cskilled.mykajabi.com/products/c', 'ساعة الـDSA', 'إنت واقف عند درس 10. هتكمّل منه: Functions وRecursion وStruct وSTL وPointers وOOP، وكل درس وواجبه.', true],
-  ['مصطفى سعد: دبلومة هياكل البيانات والخوارزميات بـ ++C', 'https://cskilled.mykajabi.com/products/c-5', 'ساعة الـDSA بعدها', 'من أسبوع 8: Vector وLinked List وStack وQueue وTrees وHeap وHash وSorting وBinary Search وGraphs وDP.', true],
+  ['مصطفى سعد: دبلومة البرمجة والـOOP بـ C++', 'https://cskilled.mykajabi.com/products/c', 'ساعة الـDSA', 'إنت واقف عند درس 10. هتكمّل منه: Functions وRecursion وStruct وSTL وPointers وOOP، وكل درس وواجبه.', true],
+  ['مصطفى سعد: دبلومة هياكل البيانات والخوارزميات بـ C++', 'https://cskilled.mykajabi.com/products/c-5', 'ساعة الـDSA بعدها', 'من أسبوع 8: Vector وLinked List وStack وQueue وTrees وHeap وHash وSorting وBinary Search وGraphs وDP.', true],
   ['LeetCode وCodeforces وNeetCode', 'https://neetcode.io/roadmap', 'تمرين إضافي', 'مسألة على نفس موضوع اليوم لو فاضل وقت. مش لازم تمشي بالترتيب.'],
   ['roadmap.sh', 'https://roadmap.sh/full-stack', 'خريطة', 'نقط التفتيش (Static ← Interactivity ← CRUD ← Deployment ← CI/CD) ومواضيع الـAI Engineer.'],
 ]

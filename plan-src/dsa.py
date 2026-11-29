@@ -4,7 +4,7 @@
 # + an optional extra problem (LeetCode / Codeforces).
 CPP = 'https://cskilled.mykajabi.com/products/c/categories/'
 DSA = 'https://cskilled.mykajabi.com/products/c-5/categories/'
-CN, DN = 'كورس ++C (مصطفى سعد)', 'كورس DSA (مصطفى سعد)'
+CN, DN = 'كورس C++ (مصطفى سعد)', 'كورس DSA (مصطفى سعد)'
 def c(path): return CPP + path
 def d(path): return DSA + path
 def LC(n, slug): return (n, 'https://leetcode.com/problems/' + slug + '/')
@@ -12,7 +12,7 @@ def CF(name, cid, idx): return (name + ' (Codeforces)', f'https://codeforces.com
 
 # Each day: (short title, description, [(label, url)...] course links, extra problem)
 W = []
-W.append(dict(topic='++C: مراجعة Arrays + 2D Arrays', days=[
+W.append(dict(topic='C++: مراجعة Arrays + 2D Arrays', days=[
  ('مراجعة Arrays سريعة', 'مراجعة سريعة في يوم واحد: 1D Arrays، وChar Arrays، ومقدمة الـ2D. عدّي على الدروس بسرعة وركّز على اللي ناسيه.',
    [(CN+': 07 1D Arrays', c('2158512769/posts/2191175216')), ('08 Char Array Intro', c('2158512769/posts/2191175215')), ('09 2D Array Intro', c('2158512769/posts/2191175214'))], LC('Running Sum of 1d Array','running-sum-of-1d-array')),
  ('10 2D Arrays Practice (1)', 'ابدأ درس 10 من حيث وقفت. اكتب الكود معاه، متتفرجش بس.',
@@ -26,7 +26,7 @@ W.append(dict(topic='++C: مراجعة Arrays + 2D Arrays', days=[
  ('واجب Tic tac toe', 'اعمل لعبة Tic tac toe بالـ2D array، وبعدها قارن بالحل.',
    [(CN+': MultiArrHW 3 Tic tac toe', c('2160482267/posts/2199141097')), ('الحل', c('2160482267/posts/2199141099'))], LC('Find Winner on a Tic Tac Toe Game','find-winner-on-a-tic-tac-toe-game')),
 ]))
-W.append(dict(topic='++C: Functions + Recursion', days=[
+W.append(dict(topic='C++: Functions + Recursion', days=[
  ('11 Functions (1)', 'أول نص درس الـFunctions.', [(CN+': 11 Functions', c('2158512769/posts/2191175212'))], LC('Fizz Buzz','fizz-buzz')),
  ('11 Functions (2)', 'كمّل درس الـFunctions.', [(CN+': 11 Functions', c('2158512769/posts/2191175212'))], LC('Subtract the Product and Sum of Digits','subtract-the-product-and-sum-of-digits-of-an-integer')),
  ('واجب Functions', 'حل الواجب لوحدك، وبعدها الحل.', [(CN+': Functions Homework', c('2160573853/posts/2199506845')), ('الحل', c('2160573853/posts/2199506850'))], LC('Count Odd Numbers in an Interval','count-odd-numbers-in-an-interval-range')),
@@ -34,7 +34,7 @@ W.append(dict(topic='++C: Functions + Recursion', days=[
  ('13 Pass by Reference + Recursion (1)', 'أول نص الدرس: pass by reference وبداية الـrecursion.', [(CN+': 13 Pass by Reference - Recursive', c('2158512769/posts/2191175210'))], LC('Power of Two','power-of-two')),
  ('13 Recursion (2) + واجب 1', 'كمّل الدرس، وحل واجب الـrecursion الأول.', [(CN+': 13 Recursive functions', c('2158512769/posts/2191175210')), ('RecHW 1', c('2160573855/posts/2199506872')), ('الحل', c('2160573855/posts/2199506929'))], LC('Reverse String','reverse-string')),
 ]))
-W.append(dict(topic='++C: Recursion + مشروع + Struct', days=[
+W.append(dict(topic='C++: Recursion + مشروع + Struct', days=[
  ('واجب Recursion 2', '9 مسايل. حل اللي تقدر عليه النهارده.', [(CN+': RecHW 2', c('2160573855/posts/2199506931'))], CF('Watermelon', 4, 'A')),
  ('حلول Recursion 2', 'شوف حلول اللي ما قدرتش عليه بس.', [(CN+': RecHW 2 حل 1', c('2160573855/posts/2199506936')), ('حل 2-4', c('2160573855/posts/2199506941')), ('حل 5-6', c('2160573855/posts/2199506943')), ('حل 7', c('2160573855/posts/2199506946')), ('حل 8', c('2160573855/posts/2199506963')), ('حل 9', c('2160573855/posts/2199506964'))], CF('Way Too Long Words', 71, 'A')),
  ('مشروع Hospital System', 'المشروع الأول: حاول تعمله لوحدك.', [(CN+': Hospital System Project', c('2160624628/posts/2199721258'))], CF('Team', 231, 'A')),
@@ -42,7 +42,7 @@ W.append(dict(topic='++C: Recursion + مشروع + Struct', days=[
  ('14 Struct', 'الـStructures.', [(CN+': 14 Struct', c('2158512802/posts/2191175346'))], CF('Domino piling', 50, 'A')),
  ('واجب Struct', 'مسألتين، وبعدها الحل.', [(CN+': Structures Homework', c('2160624639/posts/2199721295')), ('الحل', c('2160624639/posts/2199721310'))], CF('Beautiful Matrix', 263, 'A')),
 ]))
-W.append(dict(topic='++C: Templates + STL', days=[
+W.append(dict(topic='C++: Templates + STL', days=[
  ('15 Initialization + Templates', '', [(CN+': 15 Initialization Templates', c('2158512802/posts/2191175345'))], LC('Two Sum','two-sum')),
  ('16 STL 1', 'vector وstring وfor-range.', [(CN+': 16 STL1', c('2158512802/posts/2191175344'))], LC('Contains Duplicate','contains-duplicate')),
  ('17 STL 2', 'set وmap وstack وqueue.', [(CN+': 17 STL2', c('2158512802/posts/2191175343'))], LC('Valid Anagram','valid-anagram')),
@@ -50,7 +50,7 @@ W.append(dict(topic='++C: Templates + STL', days=[
  ('واجب STL', '7 مسايل. حل اللي تقدر عليه.', [(CN+': STL Homework', c('2160636458/posts/2199770315'))], LC('Group Anagrams','group-anagrams')),
  ('حلول STL', '', [(CN+': STL حل 1-3', c('2160636458/posts/2199770324')), ('حل 4-5', c('2160636458/posts/2199770327')), ('حل 6-7', c('2160636458/posts/2199770329'))], LC('Top K Frequent Elements','top-k-frequent-elements')),
 ]))
-W.append(dict(topic='++C: مشروع Library + Pointers', days=[
+W.append(dict(topic='C++: مشروع Library + Pointers', days=[
  ('مشروع Library', 'المشروع التاني: حاول تعمله لوحدك.', [(CN+': Library Project', c('2160635887/posts/2199767491')), ('Demo', c('2160635887/posts/2199767502'))], CF('Stones on the Table', 266, 'A')),
  ('حل Library', '', [(CN+': Library Solution', c('2160635887/posts/2199767506'))], CF('Helpful Maths', 339, 'A')),
  ('19 Pointers 1', '', [(CN+': 19 Pointers 1', c('2158512802/posts/2191175340'))], CF('Word Capitalization', 281, 'A')),
@@ -58,7 +58,7 @@ W.append(dict(topic='++C: مشروع Library + Pointers', days=[
  ('21 Stack & Heap + Header Files', '', [(CN+': 21 Stack & Heap', c('2158512802/posts/2191175339'))], CF('Boy or Girl', 236, 'A')),
  ('22 Exception Handling', '', [(CN+': 22 Exception Handling', c('2158512802/posts/2191175338'))], CF('Anton and Danik', 734, 'A')),
 ]))
-W.append(dict(topic='++C: OOP (1)', days=[
+W.append(dict(topic='C++: OOP (1)', days=[
  ('23 Compiler + Debug', '', [(CN+': 23 Fundamentals - Compiler', c('2158512802/posts/2191175336'))], LC('Min Stack','min-stack')),
  ('24 OOP Intro', '', [(CN+': 24 OOP - Intro', c('2158512878/posts/2191175649'))], LC('Design Parking System','design-parking-system')),
  ('25 OOP Classes', '', [(CN+': 25 OOP - Classes', c('2158512878/posts/2191175651'))], LC('Implement Queue using Stacks','implement-queue-using-stacks')),
@@ -66,7 +66,7 @@ W.append(dict(topic='++C: OOP (1)', days=[
  ('27 Q&A + Problem solving', '', [(CN+': 27 Q&A', c('2158512878/posts/2191175639'))], LC('Design HashMap','design-hashmap')),
  ('28 Inheritance', '', [(CN+': 28 OOP - Inheritance', c('2158512878/posts/2191175640'))], LC('Implement Stack using Queues','implement-stack-using-queues')),
 ]))
-W.append(dict(topic='++C: OOP (2) + Book Reader', days=[
+W.append(dict(topic='C++: OOP (2) + Book Reader', days=[
  ('29 Polymorphism 1', '', [(CN+': 29 Polymorphism 1', c('2158512878/posts/2191175646'))], LC('Design Browser History','design-browser-history')),
  ('30 Polymorphism: Payroll', '', [(CN+': 30 Payroll Example', c('2158512878/posts/2191175645'))], LC('Simple Bank System','simple-bank-system')),
  ('31 Polymorphism: Devices', '', [(CN+': 31 Devices Example', c('2158512878/posts/2191175644'))], LC('Design an Ordered Stream','design-an-ordered-stream')),
@@ -74,7 +74,7 @@ W.append(dict(topic='++C: OOP (2) + Book Reader', days=[
  ('33 Operator Overloading', '', [(CN+': 33 Operator Overloading', c('2158512878/posts/2191175642'))], LC('Design Linked List','design-linked-list')),
  ('34 Book Reader Project', 'ابدأ المشروع لوحدك.', [(CN+': 34 Book Reader Project', c('2158512878/posts/2191176196'))], None),
 ]))
-W.append(dict(topic='آخر ++C + بداية DSA: Vector', days=[
+W.append(dict(topic='آخر C++ + بداية DSA: Vector', days=[
  ('Book Reader (كمّل)', 'خلّص المشروع، وبعدها شوف فيديوهات الحل لو محتاج.', [(CN+': 34 Book Reader Project', c('2158512878/posts/2191176196')), ('حلول المشروع', c('2158521448/posts/2191177428'))], None),
  ('مراجعة + Vector 1', 'أول كورس الـDSA: مراجعة Struct وClasses وPointers، وبعدها مقدمة الـData Structures.', [(DN+': 02 Review', d('2158512776/posts/2191175242')), ('03 DS Intro - Vector1', d('2158512776/posts/2191175328'))], LC('Concatenation of Array','concatenation-of-array')),
  ('Vector 2', '', [(DN+': 04 Vector 2', d('2158512799/posts/2191175327'))], LC('Shuffle the Array','shuffle-the-array')),
