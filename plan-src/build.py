@@ -3,7 +3,7 @@ import json, datetime as dt
 from src import *
 from weeks import WEEKS
 import dsa as DSAPLAN
-START = dt.date(2026, 11, 29)  # Sunday
+START = dt.date(2026, 12, 5)  # Saturday: week = Sat → Fri, Friday is the light review day
 DAYN = ['الاتنين','التلات','الأربع','الخميس','الجمعة','السبت','الأحد']  # python weekday 0=Mon
 MON = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']
 PH = {'p0':['الرجوع','var(--prep)'],'p1':['الباك إند','var(--p1)'],'p2':['React + Full-Stack','var(--p2)'],'p3':['AI Engineering','var(--p3)'],'p4':['مهندس قوي + انترفيو','var(--int)']}
@@ -24,7 +24,7 @@ for w in WEEKS:
     for k in range(7):
         date=ws+dt.timedelta(days=k); i=(date-START).days+1
         base=dict(i=i, date=date.isoformat(), w=n, dn=dname(date))
-        if k==5:  # Friday light
+        if date.weekday()==4:  # Friday light
             tasks=[
              dict(ic='🔄',k='review',t='مراجعة الأسبوع (30 د)',d='4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.',l=[['Weekly Reviews',REVIEWS],['ملاحظاتي',NOTES]]),
              dict(ic='🧪',k='test',t='اختبار الأسبوع من غير AI (45 د)',d=w['test'],l=[]),

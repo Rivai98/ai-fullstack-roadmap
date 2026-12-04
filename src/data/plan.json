@@ -1,6 +1,6 @@
 {
-"start": "2026-11-29",
-"end": "2027-04-03",
+"start": "2026-12-05",
+"end": "2027-04-09",
 "total": 126,
 "phases": {
 "p0": [
@@ -50,9 +50,9 @@
 "dsa": "C++: مراجعة Arrays + 2D Arrays",
 "gate": null,
 "test": "جاوب الـ10 أسئلة في صفحة «مراجعة JavaScript السريعة»، واكتب تمارين 1–5 من دماغك.",
-"start": "2026-11-29",
-"end": "2026-12-05",
-"range": "29 نوفمبر – 5 ديسمبر",
+"start": "2026-12-05",
+"end": "2026-12-11",
+"range": "5 ديسمبر – 11 ديسمبر",
 "probs": [
 [
 "Running Sum of 1d Array",
@@ -105,9 +105,9 @@
 "dsa": "C++: Functions + Recursion",
 "gate": null,
 "test": "من غير AI (30 د): صفحة بتعرض لستة من array، وفيها فلتر بزرار، وتشتغل على الموبايل.",
-"start": "2026-12-06",
-"end": "2026-12-12",
-"range": "6 ديسمبر – 12 ديسمبر",
+"start": "2026-12-12",
+"end": "2026-12-18",
+"range": "12 ديسمبر – 18 ديسمبر",
 "probs": [
 [
 "Fizz Buzz",
@@ -160,9 +160,9 @@
 "dsa": "C++: Recursion + مشروع + Struct",
 "gate": "بوابة الرجوع",
 "test": "اشرح بصوتك: إيه اللي بيحصل من ساعة ما تكتب fetch لحد ما الداتا تظهر؟ وإيه الفرق بين then وawait؟",
-"start": "2026-12-13",
-"end": "2026-12-19",
-"range": "13 ديسمبر – 19 ديسمبر",
+"start": "2026-12-19",
+"end": "2026-12-25",
+"range": "19 ديسمبر – 25 ديسمبر",
 "probs": [
 [
 "Watermelon (Codeforces)",
@@ -217,9 +217,9 @@
 "dsa": "C++: Templates + STL",
 "gate": null,
 "test": "من غير مساعدة: 5 queries على جداول ShipOps (WHERE، ORDER BY، JOIN، GROUP BY، COUNT).",
-"start": "2026-12-20",
-"end": "2026-12-26",
-"range": "20 ديسمبر – 26 ديسمبر",
+"start": "2026-12-26",
+"end": "2027-01-01",
+"range": "26 ديسمبر – 1 يناير",
 "probs": [
 [
 "Two Sum",
@@ -275,9 +275,9 @@
 "dsa": "C++: مشروع Library + Pointers",
 "gate": null,
 "test": "ارسم بإيدك: request بيعدي بإيه في Express (middleware ← validation ← auth ← route ← DB ← response).",
-"start": "2026-12-27",
-"end": "2027-01-02",
-"range": "27 ديسمبر – 2 يناير",
+"start": "2027-01-02",
+"end": "2027-01-08",
+"range": "2 يناير – 8 يناير",
 "probs": [
 [
 "Stones on the Table (Codeforces)",
@@ -334,9 +334,9 @@
 "dsa": "C++: OOP (1)",
 "gate": "بوابة الباك إند",
 "test": "من غير AI: endpoint صغير بـ Express + TypeScript + Zod + test واحد، في 45 دقيقة.",
-"start": "2027-01-03",
-"end": "2027-01-09",
-"range": "3 يناير – 9 يناير",
+"start": "2027-01-09",
+"end": "2027-01-15",
+"range": "9 يناير – 15 يناير",
 "probs": [
 [
 "Min Stack",
@@ -389,9 +389,9 @@
 "dsa": "C++: OOP (2) + Book Reader",
 "gate": null,
 "test": "من غير AI: component فيه لستة وstate لفلتر، في 30 دقيقة.",
-"start": "2027-01-10",
-"end": "2027-01-16",
-"range": "10 يناير – 16 يناير",
+"start": "2027-01-16",
+"end": "2027-01-22",
+"range": "16 يناير – 22 يناير",
 "probs": [
 [
 "Design Browser History",
@@ -438,9 +438,9 @@
 "dsa": "آخر C++ + بداية DSA: Vector",
 "gate": null,
 "test": "اشرح بصوتك: useEffect بيشتغل إمتى، وإزاي بتمنع إنه يجيب الداتا مرتين.",
-"start": "2027-01-17",
-"end": "2027-01-23",
-"range": "17 يناير – 23 يناير",
+"start": "2027-01-23",
+"end": "2027-01-29",
+"range": "23 يناير – 29 يناير",
 "probs": [
 [
 "Concatenation of Array",
@@ -489,9 +489,9 @@
 "dsa": "DSA: Complexity + Singly Linked List",
 "gate": null,
 "test": "اشرح بصوتك: الفرق بين server وclient components، وإمتى تستخدم كل واحد.",
-"start": "2027-01-24",
-"end": "2027-01-30",
-"range": "24 يناير – 30 يناير",
+"start": "2027-01-30",
+"end": "2027-02-05",
+"range": "30 يناير – 5 فبراير",
 "probs": [
 [
 "Running Sum of 1d Array",
@@ -545,9 +545,9 @@
 "dsa": "DSA: Linked List (2) + Doubly",
 "gate": "بوابة جاهز للتقديم",
 "test": "اعرض ShipOps على حد كأنه انترفيو: 5 دقايق، من المشكلة لحد الكود.",
-"start": "2027-01-31",
-"end": "2027-02-06",
-"range": "31 يناير – 6 فبراير",
+"start": "2027-02-06",
+"end": "2027-02-12",
+"range": "6 فبراير – 12 فبراير",
 "probs": [
 [
 "Swap Nodes in Pairs",
@@ -601,9 +601,9 @@
 "dsa": "DSA: Stack + Queue",
 "gate": null,
 "test": "اكتب من دماغك: request للموديل فيه system prompt وstructured output بـ Zod.",
-"start": "2027-02-07",
-"end": "2027-02-13",
-"range": "7 فبراير – 13 فبراير",
+"start": "2027-02-13",
+"end": "2027-02-19",
+"range": "13 فبراير – 19 فبراير",
 "probs": [
 [
 "Valid Parentheses",
@@ -658,9 +658,9 @@
 "dsa": "DSA: Binary Tree",
 "gate": null,
 "test": "ارسم الـagent loop بإيدك، واشرح: إمتى تستخدم agent وإمتى function عادية؟",
-"start": "2027-02-14",
-"end": "2027-02-20",
-"range": "14 فبراير – 20 فبراير",
+"start": "2027-02-20",
+"end": "2027-02-26",
+"range": "20 فبراير – 26 فبراير",
 "probs": [
 [
 "Maximum Depth of Binary Tree",
@@ -713,9 +713,9 @@
 "dsa": "DSA: BST + Heap",
 "gate": "بوابة ShipOps AI",
 "test": "من غير AI: Dockerfile لـ API بسيط، وشغّله.",
-"start": "2027-02-21",
-"end": "2027-02-27",
-"range": "21 فبراير – 27 فبراير",
+"start": "2027-02-27",
+"end": "2027-03-05",
+"range": "27 فبراير – 5 مارس",
 "probs": [
 [
 "Search in a Binary Search Tree",
@@ -766,9 +766,9 @@
 "dsa": "DSA: Trie + Hash Tables",
 "gate": null,
 "test": "اشرح بصوتك: إمتى تستخدم Context، وإمتى state عادي، وإمتى server state.",
-"start": "2027-02-28",
-"end": "2027-03-06",
-"range": "28 فبراير – 6 مارس",
+"start": "2027-03-06",
+"end": "2027-03-12",
+"range": "6 مارس – 12 مارس",
 "probs": [
 [
 "Implement Trie",
@@ -821,9 +821,9 @@
 "dsa": "DSA: Sorting + Binary Search",
 "gate": null,
 "test": "اشرح الـRAG pipeline بالرسم من غير ما تبص.",
-"start": "2027-03-07",
-"end": "2027-03-13",
-"range": "7 مارس – 13 مارس",
+"start": "2027-03-13",
+"end": "2027-03-19",
+"range": "13 مارس – 19 مارس",
 "probs": [
 [
 "Sort an Array",
@@ -876,9 +876,9 @@
 "dsa": "DSA: Graphs (DFS + BFS)",
 "gate": "بوابة Manhaj",
 "test": "اشرح بالأرقام: إيه اللي اتحسّن لما غيّرت حجم الـchunk؟",
-"start": "2027-03-14",
-"end": "2027-03-20",
-"range": "14 مارس – 20 مارس",
+"start": "2027-03-20",
+"end": "2027-03-26",
+"range": "20 مارس – 26 مارس",
 "probs": [
 [
 "Find if Path Exists in Graph",
@@ -930,9 +930,9 @@
 "dsa": "DSA: Dynamic Programming + Backtracking",
 "gate": null,
 "test": "صمّم نظام على ورقة في 30 دقيقة، واشرحه بالإنجليزي.",
-"start": "2027-03-21",
-"end": "2027-03-27",
-"range": "21 مارس – 27 مارس",
+"start": "2027-03-27",
+"end": "2027-04-02",
+"range": "27 مارس – 2 أبريل",
 "probs": [
 [
 "Climbing Stairs",
@@ -985,9 +985,9 @@
 "dsa": "DSA: Merge/Quick Sort + مسايل مختلطة",
 "gate": "🏁 النهاية",
 "test": "mock interview كامل: 45 د coding + 15 د behavioral.",
-"start": "2027-03-28",
-"end": "2027-04-03",
-"range": "28 مارس – 3 أبريل",
+"start": "2027-04-03",
+"end": "2027-04-09",
+"range": "3 أبريل – 9 أبريل",
 "probs": [
 [
 "Sort List",
@@ -1019,13 +1019,13 @@
 "days": [
 {
 "i": 1,
-"date": "2026-11-29",
+"date": "2026-12-05",
 "w": 1,
-"dn": "الأحد 29 نوفمبر",
+"dn": "السبت 5 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "مراجعة JavaScript",
-"title": "الأحد 29 نوفمبر · مراجعة JavaScript",
+"title": "السبت 5 ديسمبر · مراجعة JavaScript",
 "lesson": "مراجعة JavaScript السريعة",
 "build": "التسخين: تمارين على داتا الشحنات",
 "tasks": [
@@ -1116,13 +1116,13 @@
 },
 {
 "i": 2,
-"date": "2026-11-30",
+"date": "2026-12-06",
 "w": 1,
-"dn": "الاتنين 30 نوفمبر",
+"dn": "الأحد 6 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "DOM + Cookie Consent",
-"title": "الاتنين 30 نوفمبر · DOM + Cookie Consent",
+"title": "الأحد 6 ديسمبر · DOM + Cookie Consent",
 "lesson": "Essential JavaScript (1): Cookie Consent",
 "build": "ShipOps v0: هيكل الصفحة",
 "tasks": [
@@ -1201,13 +1201,13 @@
 },
 {
 "i": 3,
-"date": "2026-12-01",
+"date": "2026-12-07",
 "w": 1,
-"dn": "التلات 1 ديسمبر",
+"dn": "الاتنين 7 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Forms + FormData",
-"title": "التلات 1 ديسمبر · Forms + FormData",
+"title": "الاتنين 7 ديسمبر · Forms + FormData",
 "lesson": "Essential JavaScript (2): FormData والـradios",
 "build": "ShipOps: فورم إضافة شحنة",
 "tasks": [
@@ -1286,13 +1286,13 @@
 },
 {
 "i": 4,
-"date": "2026-12-02",
+"date": "2026-12-08",
 "w": 1,
-"dn": "الأربع 2 ديسمبر",
+"dn": "التلات 8 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Array methods",
-"title": "الأربع 2 ديسمبر · Array methods",
+"title": "التلات 8 ديسمبر · Array methods",
 "lesson": "Essential JavaScript (3): includes وarray methods",
 "build": "ShipOps: فلترة وبحث",
 "tasks": [
@@ -1375,13 +1375,13 @@
 },
 {
 "i": 5,
-"date": "2026-12-03",
+"date": "2026-12-09",
 "w": 1,
-"dn": "الخميس 3 ديسمبر",
+"dn": "الأربع 9 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Events + Twimba",
-"title": "الخميس 3 ديسمبر · Events + Twimba",
+"title": "الأربع 9 ديسمبر · Events + Twimba",
 "lesson": "Essential JavaScript (4): Twimba",
 "build": "ShipOps: تغيير الحالة",
 "tasks": [
@@ -1464,67 +1464,13 @@
 },
 {
 "i": 6,
-"date": "2026-12-04",
+"date": "2026-12-10",
 "w": 1,
-"dn": "الجمعة 4 ديسمبر",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 1",
-"title": "الجمعة 4 ديسمبر · مراجعة الأسبوع 1",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "جاوب الـ10 أسئلة في صفحة «مراجعة JavaScript السريعة»، واكتب تمارين 1–5 من دماغك.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 7,
-"date": "2026-12-05",
-"w": 1,
-"dn": "السبت 5 ديسمبر",
+"dn": "الخميس 10 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "localStorage + Git",
-"title": "السبت 5 ديسمبر · localStorage + Git",
+"title": "الخميس 10 ديسمبر · localStorage + Git",
 "lesson": "Essential JavaScript (5): Twimba + Git",
 "build": "ShipOps v0.1 منشور",
 "tasks": [
@@ -1606,14 +1552,68 @@
 ]
 },
 {
+"i": 7,
+"date": "2026-12-11",
+"w": 1,
+"dn": "الجمعة 11 ديسمبر",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 1",
+"title": "الجمعة 11 ديسمبر · مراجعة الأسبوع 1",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "جاوب الـ10 أسئلة في صفحة «مراجعة JavaScript السريعة»، واكتب تمارين 1–5 من دماغك.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 8,
-"date": "2026-12-06",
+"date": "2026-12-12",
 "w": 2,
-"dn": "الأحد 6 ديسمبر",
+"dn": "السبت 12 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Modules + Ternary",
-"title": "الأحد 6 ديسمبر · Modules + Ternary",
+"title": "السبت 12 ديسمبر · Modules + Ternary",
 "lesson": "Essential JavaScript (6): Mini Projects",
 "build": "ShipOps: قسّم الكود",
 "tasks": [
@@ -1688,13 +1688,13 @@
 },
 {
 "i": 9,
-"date": "2026-12-07",
+"date": "2026-12-13",
 "w": 2,
-"dn": "الاتنين 7 ديسمبر",
+"dn": "الأحد 13 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Restaurant Ordering",
-"title": "الاتنين 7 ديسمبر · Restaurant Ordering",
+"title": "الأحد 13 ديسمبر · Restaurant Ordering",
 "lesson": "Essential JavaScript (7): Restaurant Ordering app",
 "build": "ShipOps: تقرير اليوم",
 "tasks": [
@@ -1769,13 +1769,13 @@
 },
 {
 "i": 10,
-"date": "2026-12-08",
+"date": "2026-12-14",
 "w": 2,
-"dn": "التلات 8 ديسمبر",
+"dn": "الاتنين 14 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Flexbox + Grid",
-"title": "التلات 8 ديسمبر · Flexbox + Grid",
+"title": "الاتنين 14 ديسمبر · Flexbox + Grid",
 "lesson": "Responsive Design (1)",
 "build": "ShipOps: layout اللوحة",
 "tasks": [
@@ -1858,13 +1858,13 @@
 },
 {
 "i": 11,
-"date": "2026-12-09",
+"date": "2026-12-15",
 "w": 2,
-"dn": "الأربع 9 ديسمبر",
+"dn": "التلات 15 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Mobile-first",
-"title": "الأربع 9 ديسمبر · Mobile-first",
+"title": "التلات 15 ديسمبر · Mobile-first",
 "lesson": "Responsive Design (2): Product splash",
 "build": "ShipOps: صفحة المندوب",
 "tasks": [
@@ -1939,13 +1939,13 @@
 },
 {
 "i": 12,
-"date": "2026-12-10",
+"date": "2026-12-16",
 "w": 2,
-"dn": "الخميس 10 ديسمبر",
+"dn": "الأربع 16 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Media queries",
-"title": "الخميس 10 ديسمبر · Media queries",
+"title": "الأربع 16 ديسمبر · Media queries",
 "lesson": "Responsive Design (3): Learning Journal",
 "build": "ShipOps: جرّب على موبايلك",
 "tasks": [
@@ -2020,67 +2020,13 @@
 },
 {
 "i": 13,
-"date": "2026-12-11",
+"date": "2026-12-17",
 "w": 2,
-"dn": "الجمعة 11 ديسمبر",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 2",
-"title": "الجمعة 11 ديسمبر · مراجعة الأسبوع 2",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "من غير AI (30 د): صفحة بتعرض لستة من array، وفيها فلتر بزرار، وتشتغل على الموبايل.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 14,
-"date": "2026-12-12",
-"w": 2,
-"dn": "السبت 12 ديسمبر",
+"dn": "الخميس 17 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Accessibility",
-"title": "السبت 12 ديسمبر · Accessibility",
+"title": "الخميس 17 ديسمبر · Accessibility",
 "lesson": "Accessible Development",
 "build": "ShipOps v0.2 منشور",
 "tasks": [
@@ -2162,14 +2108,68 @@
 ]
 },
 {
+"i": 14,
+"date": "2026-12-18",
+"w": 2,
+"dn": "الجمعة 18 ديسمبر",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 2",
+"title": "الجمعة 18 ديسمبر · مراجعة الأسبوع 2",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "من غير AI (30 د): صفحة بتعرض لستة من array، وفيها فلتر بزرار، وتشتغل على الموبايل.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 15,
-"date": "2026-12-13",
+"date": "2026-12-19",
 "w": 3,
-"dn": "الأحد 13 ديسمبر",
+"dn": "السبت 19 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "APIs + JSON",
-"title": "الأحد 13 ديسمبر · APIs + JSON",
+"title": "السبت 19 ديسمبر · APIs + JSON",
 "lesson": "APIs and Async JS (1): BoredBot",
 "build": "ShipOps: الداتا من JSON",
 "tasks": [
@@ -2244,13 +2244,13 @@
 },
 {
 "i": 16,
-"date": "2026-12-14",
+"date": "2026-12-20",
 "w": 3,
-"dn": "الاتنين 14 ديسمبر",
+"dn": "الأحد 20 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "HTTP methods",
-"title": "الاتنين 14 ديسمبر · HTTP methods",
+"title": "الأحد 20 ديسمبر · HTTP methods",
 "lesson": "APIs and Async JS (2): GET وPOST",
 "build": "ShipOps: API تجريبي",
 "tasks": [
@@ -2353,13 +2353,13 @@
 },
 {
 "i": 17,
-"date": "2026-12-15",
+"date": "2026-12-21",
 "w": 3,
-"dn": "التلات 15 ديسمبر",
+"dn": "الاتنين 21 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "async/await",
-"title": "التلات 15 ديسمبر · async/await",
+"title": "الاتنين 21 ديسمبر · async/await",
 "lesson": "APIs and Async JS (3): async/await",
 "build": "ShipOps: async/await",
 "tasks": [
@@ -2438,13 +2438,13 @@
 },
 {
 "i": 18,
-"date": "2026-12-16",
+"date": "2026-12-22",
 "w": 3,
-"dn": "الأربع 16 ديسمبر",
+"dn": "التلات 22 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Promises",
-"title": "الأربع 16 ديسمبر · Promises",
+"title": "التلات 22 ديسمبر · Promises",
 "lesson": "APIs and Async JS (4): Promises",
 "build": "ShipOps: Promise.all",
 "tasks": [
@@ -2523,13 +2523,13 @@
 },
 {
 "i": 19,
-"date": "2026-12-17",
+"date": "2026-12-23",
 "w": 3,
-"dn": "الخميس 17 ديسمبر",
+"dn": "الأربع 23 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "Promise rejection",
-"title": "الخميس 17 ديسمبر · Promise rejection",
+"title": "الأربع 23 ديسمبر · Promise rejection",
 "lesson": "APIs and Async JS (5): Movie Watchlist",
 "build": "ShipOps v0.3",
 "tasks": [
@@ -2600,67 +2600,13 @@
 },
 {
 "i": 20,
-"date": "2026-12-18",
+"date": "2026-12-24",
 "w": 3,
-"dn": "الجمعة 18 ديسمبر",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 3",
-"title": "الجمعة 18 ديسمبر · مراجعة الأسبوع 3",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "اشرح بصوتك: إيه اللي بيحصل من ساعة ما تكتب fetch لحد ما الداتا تظهر؟ وإيه الفرق بين then وawait؟",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 21,
-"date": "2026-12-19",
-"w": 3,
-"dn": "السبت 19 ديسمبر",
+"dn": "الخميس 24 ديسمبر",
 "kind": "work",
 "gate": true,
 "topic": "🚪 بوابة الرجوع",
-"title": "السبت 19 ديسمبر · 🚪 بوابة الرجوع",
+"title": "الخميس 24 ديسمبر · 🚪 بوابة الرجوع",
 "lesson": "مراجعة: Git والـasync",
 "build": "🚪 بوابة الرجوع (90 د من غير AI)",
 "tasks": [
@@ -2738,14 +2684,68 @@
 ]
 },
 {
+"i": 21,
+"date": "2026-12-25",
+"w": 3,
+"dn": "الجمعة 25 ديسمبر",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 3",
+"title": "الجمعة 25 ديسمبر · مراجعة الأسبوع 3",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "اشرح بصوتك: إيه اللي بيحصل من ساعة ما تكتب fetch لحد ما الداتا تظهر؟ وإيه الفرق بين then وawait؟",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 22,
-"date": "2026-12-20",
+"date": "2026-12-26",
 "w": 4,
-"dn": "الأحد 20 ديسمبر",
+"dn": "السبت 26 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "أول سيرفر Node",
-"title": "الأحد 20 ديسمبر · أول سيرفر Node",
+"title": "السبت 26 ديسمبر · أول سيرفر Node",
 "lesson": "Node.js (1): Wild Horizons",
 "build": "ShipOps API: أول endpoint",
 "tasks": [
@@ -2824,13 +2824,13 @@
 },
 {
 "i": 23,
-"date": "2026-12-21",
+"date": "2026-12-27",
 "w": 4,
-"dn": "الاتنين 21 ديسمبر",
+"dn": "الأحد 27 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "fs + path + nodemon",
-"title": "الاتنين 21 ديسمبر · fs + path + nodemon",
+"title": "الأحد 27 ديسمبر · fs + path + nodemon",
 "lesson": "Node.js (2): fs وpath",
 "build": "ShipOps API: الفرونت من السيرفر",
 "tasks": [
@@ -2905,13 +2905,13 @@
 },
 {
 "i": 24,
-"date": "2026-12-22",
+"date": "2026-12-28",
 "w": 4,
-"dn": "التلات 22 ديسمبر",
+"dn": "الاتنين 28 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "POST + body",
-"title": "التلات 22 ديسمبر · POST + body",
+"title": "الاتنين 28 ديسمبر · POST + body",
 "lesson": "Node.js (3): GoldDigger",
 "build": "ShipOps API: POST",
 "tasks": [
@@ -2986,13 +2986,13 @@
 },
 {
 "i": 25,
-"date": "2026-12-23",
+"date": "2026-12-29",
 "w": 4,
-"dn": "الأربع 23 ديسمبر",
+"dn": "التلات 29 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "REST + status codes",
-"title": "الأربع 23 ديسمبر · REST + status codes",
+"title": "التلات 29 ديسمبر · REST + status codes",
 "lesson": "REST APIs: الأساسيات",
 "build": "ShipOps: API contract",
 "tasks": [
@@ -3071,13 +3071,13 @@
 },
 {
 "i": 26,
-"date": "2026-12-24",
+"date": "2026-12-30",
 "w": 4,
-"dn": "الخميس 24 ديسمبر",
+"dn": "الأربع 30 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "SQL (1)",
-"title": "الخميس 24 ديسمبر · SQL (1)",
+"title": "الأربع 30 ديسمبر · SQL (1)",
 "lesson": "Databases (1): SELECT وWHERE",
 "build": "ShipOps: تصميم الجداول",
 "tasks": [
@@ -3160,67 +3160,13 @@
 },
 {
 "i": 27,
-"date": "2026-12-25",
+"date": "2026-12-31",
 "w": 4,
-"dn": "الجمعة 25 ديسمبر",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 4",
-"title": "الجمعة 25 ديسمبر · مراجعة الأسبوع 4",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "من غير مساعدة: 5 queries على جداول ShipOps (WHERE، ORDER BY، JOIN، GROUP BY، COUNT).",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 28,
-"date": "2026-12-26",
-"w": 4,
-"dn": "السبت 26 ديسمبر",
+"dn": "الخميس 31 ديسمبر",
 "kind": "work",
 "gate": false,
 "topic": "SQL (2) + Docker",
-"title": "السبت 26 ديسمبر · SQL (2) + Docker",
+"title": "الخميس 31 ديسمبر · SQL (2) + Docker",
 "lesson": "Databases (2): GROUP BY وJOIN",
 "build": "ShipOps: Postgres في Docker",
 "tasks": [
@@ -3306,14 +3252,68 @@
 ]
 },
 {
+"i": 28,
+"date": "2027-01-01",
+"w": 4,
+"dn": "الجمعة 1 يناير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 4",
+"title": "الجمعة 1 يناير · مراجعة الأسبوع 4",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "من غير مساعدة: 5 queries على جداول ShipOps (WHERE، ORDER BY، JOIN، GROUP BY، COUNT).",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 29,
-"date": "2026-12-27",
+"date": "2027-01-02",
 "w": 5,
-"dn": "الأحد 27 ديسمبر",
+"dn": "السبت 2 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Express",
-"title": "الأحد 27 ديسمبر · Express",
+"title": "السبت 2 يناير · Express",
 "lesson": "Express.js (1): Startup Planet",
 "build": "ShipOps API: Express",
 "tasks": [
@@ -3396,13 +3396,13 @@
 },
 {
 "i": 30,
-"date": "2026-12-28",
+"date": "2027-01-03",
 "w": 5,
-"dn": "الاتنين 28 ديسمبر",
+"dn": "الأحد 3 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Express + DB",
-"title": "الاتنين 28 ديسمبر · Express + DB",
+"title": "الأحد 3 يناير · Express + DB",
 "lesson": "Express.js (2): middleware والـDB",
 "build": "ShipOps API: Postgres",
 "tasks": [
@@ -3477,13 +3477,13 @@
 },
 {
 "i": 31,
-"date": "2026-12-29",
+"date": "2027-01-04",
 "w": 5,
-"dn": "التلات 29 ديسمبر",
+"dn": "الاتنين 4 يناير",
 "kind": "work",
 "gate": false,
 "topic": "bcrypt + Auth",
-"title": "التلات 29 ديسمبر · bcrypt + Auth",
+"title": "الاتنين 4 يناير · bcrypt + Auth",
 "lesson": "Express.js (3): Hash & bcrypt",
 "build": "ShipOps API: register وlogin",
 "tasks": [
@@ -3566,13 +3566,13 @@
 },
 {
 "i": 32,
-"date": "2026-12-30",
+"date": "2027-01-05",
 "w": 5,
-"dn": "الأربع 30 ديسمبر",
+"dn": "التلات 5 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Validation + Errors",
-"title": "الأربع 30 ديسمبر · Validation + Errors",
+"title": "التلات 5 يناير · Validation + Errors",
 "lesson": "Validation وError handling",
 "build": "ShipOps API: Zod + errors",
 "tasks": [
@@ -3655,13 +3655,13 @@
 },
 {
 "i": 33,
-"date": "2026-12-31",
+"date": "2027-01-06",
 "w": 5,
-"dn": "الخميس 31 ديسمبر",
+"dn": "الأربع 6 يناير",
 "kind": "work",
 "gate": false,
 "topic": "JWT + Roles",
-"title": "الخميس 31 ديسمبر · JWT + Roles",
+"title": "الأربع 6 يناير · JWT + Roles",
 "lesson": "JWT والصلاحيات",
 "build": "ShipOps API: الأدوار",
 "tasks": [
@@ -3740,67 +3740,13 @@
 },
 {
 "i": 34,
-"date": "2027-01-01",
+"date": "2027-01-07",
 "w": 5,
-"dn": "الجمعة 1 يناير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 5",
-"title": "الجمعة 1 يناير · مراجعة الأسبوع 5",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "ارسم بإيدك: request بيعدي بإيه في Express (middleware ← validation ← auth ← route ← DB ← response).",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 35,
-"date": "2027-01-02",
-"w": 5,
-"dn": "السبت 2 يناير",
+"dn": "الخميس 7 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Transactions",
-"title": "السبت 2 يناير · Transactions",
+"title": "الخميس 7 يناير · Transactions",
 "lesson": "Transactions وIdempotency",
 "build": "ShipOps API: events",
 "tasks": [
@@ -3878,14 +3824,68 @@
 ]
 },
 {
+"i": 35,
+"date": "2027-01-08",
+"w": 5,
+"dn": "الجمعة 8 يناير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 5",
+"title": "الجمعة 8 يناير · مراجعة الأسبوع 5",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "ارسم بإيدك: request بيعدي بإيه في Express (middleware ← validation ← auth ← route ← DB ← response).",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 36,
-"date": "2027-01-03",
+"date": "2027-01-09",
 "w": 6,
-"dn": "الأحد 3 يناير",
+"dn": "السبت 9 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Testing",
-"title": "الأحد 3 يناير · Testing",
+"title": "السبت 9 يناير · Testing",
 "lesson": "Testing",
 "build": "ShipOps API: tests",
 "tasks": [
@@ -3968,13 +3968,13 @@
 },
 {
 "i": 37,
-"date": "2027-01-04",
+"date": "2027-01-10",
 "w": 6,
-"dn": "الاتنين 4 يناير",
+"dn": "الأحد 10 يناير",
 "kind": "work",
 "gate": false,
 "topic": "TypeScript (1)",
-"title": "الاتنين 4 يناير · TypeScript (1)",
+"title": "الأحد 10 يناير · TypeScript (1)",
 "lesson": "TypeScript (1): الأساسيات",
 "build": "ShipOps: types",
 "tasks": [
@@ -4053,13 +4053,13 @@
 },
 {
 "i": 38,
-"date": "2027-01-05",
+"date": "2027-01-11",
 "w": 6,
-"dn": "التلات 5 يناير",
+"dn": "الاتنين 11 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Express + TypeScript",
-"title": "التلات 5 يناير · Express + TypeScript",
+"title": "الاتنين 11 يناير · Express + TypeScript",
 "lesson": "TypeScript (3): Express & TypeScript",
 "build": "ShipOps API: لـ TypeScript",
 "tasks": [
@@ -4134,13 +4134,13 @@
 },
 {
 "i": 39,
-"date": "2027-01-06",
+"date": "2027-01-12",
 "w": 6,
-"dn": "الأربع 6 يناير",
+"dn": "التلات 12 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Security",
-"title": "الأربع 6 يناير · Security",
+"title": "التلات 12 يناير · Security",
 "lesson": "أمان الـAPI",
 "build": "ShipOps API: أمان",
 "tasks": [
@@ -4219,13 +4219,13 @@
 },
 {
 "i": 40,
-"date": "2027-01-07",
+"date": "2027-01-13",
 "w": 6,
-"dn": "الخميس 7 يناير",
+"dn": "الأربع 13 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Drizzle + Indexes",
-"title": "الخميس 7 يناير · Drizzle + Indexes",
+"title": "الأربع 13 يناير · Drizzle + Indexes",
 "lesson": "ORM وMigrations",
 "build": "ShipOps API: Drizzle",
 "tasks": [
@@ -4300,67 +4300,13 @@
 },
 {
 "i": 41,
-"date": "2027-01-08",
+"date": "2027-01-14",
 "w": 6,
-"dn": "الجمعة 8 يناير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 6",
-"title": "الجمعة 8 يناير · مراجعة الأسبوع 6",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "من غير AI: endpoint صغير بـ Express + TypeScript + Zod + test واحد، في 45 دقيقة.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 42,
-"date": "2027-01-09",
-"w": 6,
-"dn": "السبت 9 يناير",
+"dn": "الخميس 14 يناير",
 "kind": "work",
 "gate": true,
 "topic": "🚪 بوابة الباك إند",
-"title": "السبت 9 يناير · 🚪 بوابة الباك إند",
+"title": "الخميس 14 يناير · 🚪 بوابة الباك إند",
 "lesson": "البرمجة بالـAI صح: Spec Kit وAGENTS.md",
 "build": "🚪 بوابة الباك إند (ساعتين من غير AI)",
 "tasks": [
@@ -4434,14 +4380,68 @@
 ]
 },
 {
+"i": 42,
+"date": "2027-01-15",
+"w": 6,
+"dn": "الجمعة 15 يناير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 6",
+"title": "الجمعة 15 يناير · مراجعة الأسبوع 6",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "من غير AI: endpoint صغير بـ Express + TypeScript + Zod + test واحد، في 45 دقيقة.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 43,
-"date": "2027-01-10",
+"date": "2027-01-16",
 "w": 7,
-"dn": "الأحد 10 يناير",
+"dn": "السبت 16 يناير",
 "kind": "work",
 "gate": false,
 "topic": "UI Design",
-"title": "الأحد 10 يناير · UI Design",
+"title": "السبت 16 يناير · UI Design",
 "lesson": "User Interface Design",
 "build": "ShipOps: wireframe",
 "tasks": [
@@ -4516,13 +4516,13 @@
 },
 {
 "i": 44,
-"date": "2027-01-11",
+"date": "2027-01-17",
 "w": 7,
-"dn": "الاتنين 11 يناير",
+"dn": "الأحد 17 يناير",
 "kind": "work",
 "gate": false,
 "topic": "React: Components",
-"title": "الاتنين 11 يناير · React: Components",
+"title": "الأحد 17 يناير · React: Components",
 "lesson": "React Fundamentals (1)",
 "build": "ShipOps Web: أول components",
 "tasks": [
@@ -4605,13 +4605,13 @@
 },
 {
 "i": 45,
-"date": "2027-01-12",
+"date": "2027-01-18",
 "w": 7,
-"dn": "التلات 12 يناير",
+"dn": "الاتنين 18 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Props",
-"title": "التلات 12 يناير · Props",
+"title": "الاتنين 18 يناير · Props",
 "lesson": "React Fundamentals (2): Props",
 "build": "ShipOps Web: props",
 "tasks": [
@@ -4686,13 +4686,13 @@
 },
 {
 "i": 46,
-"date": "2027-01-13",
+"date": "2027-01-19",
 "w": 7,
-"dn": "الأربع 13 يناير",
+"dn": "التلات 19 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Lists + Keys",
-"title": "الأربع 13 يناير · Lists + Keys",
+"title": "التلات 19 يناير · Lists + Keys",
 "lesson": "React Fundamentals (3)",
 "build": "ShipOps Web: badges",
 "tasks": [
@@ -4763,13 +4763,13 @@
 },
 {
 "i": 47,
-"date": "2027-01-14",
+"date": "2027-01-20",
 "w": 7,
-"dn": "الخميس 14 يناير",
+"dn": "الأربع 20 يناير",
 "kind": "work",
 "gate": false,
 "topic": "useState",
-"title": "الخميس 14 يناير · useState",
+"title": "الأربع 20 يناير · useState",
 "lesson": "React Fundamentals (4): State",
 "build": "ShipOps Web: فلاتر",
 "tasks": [
@@ -4848,67 +4848,13 @@
 },
 {
 "i": 48,
-"date": "2027-01-15",
+"date": "2027-01-21",
 "w": 7,
-"dn": "الجمعة 15 يناير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 7",
-"title": "الجمعة 15 يناير · مراجعة الأسبوع 7",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "من غير AI: component فيه لستة وstate لفلتر، في 30 دقيقة.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 49,
-"date": "2027-01-16",
-"w": 7,
-"dn": "السبت 16 يناير",
+"dn": "الخميس 21 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Forms",
-"title": "السبت 16 يناير · Forms",
+"title": "الخميس 21 يناير · Forms",
 "lesson": "React Fundamentals (5): Forms",
 "build": "ShipOps Web: فورم",
 "tasks": [
@@ -4978,14 +4924,68 @@
 ]
 },
 {
+"i": 49,
+"date": "2027-01-22",
+"w": 7,
+"dn": "الجمعة 22 يناير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 7",
+"title": "الجمعة 22 يناير · مراجعة الأسبوع 7",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "من غير AI: component فيه لستة وstate لفلتر، في 30 دقيقة.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 50,
-"date": "2027-01-17",
+"date": "2027-01-23",
 "w": 8,
-"dn": "الأحد 17 يناير",
+"dn": "السبت 23 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Chef Claude",
-"title": "الأحد 17 يناير · Chef Claude",
+"title": "السبت 23 يناير · Chef Claude",
 "lesson": "React Fundamentals (6): Chef Claude",
 "build": "ShipOps Web: تحديث الحالة",
 "tasks": [
@@ -5056,13 +5056,13 @@
 },
 {
 "i": 51,
-"date": "2027-01-18",
+"date": "2027-01-24",
 "w": 8,
-"dn": "الاتنين 18 يناير",
+"dn": "الأحد 24 يناير",
 "kind": "work",
 "gate": false,
 "topic": "useEffect + fetch",
-"title": "الاتنين 18 يناير · useEffect + fetch",
+"title": "الأحد 24 يناير · useEffect + fetch",
 "lesson": "React Fundamentals (7): useEffect",
 "build": "ShipOps Web: الـAPI بتاعك",
 "tasks": [
@@ -5145,13 +5145,13 @@
 },
 {
 "i": 52,
-"date": "2027-01-19",
+"date": "2027-01-25",
 "w": 8,
-"dn": "التلات 19 يناير",
+"dn": "الاتنين 25 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Login",
-"title": "التلات 19 يناير · Login",
+"title": "الاتنين 25 يناير · Login",
 "lesson": "React Fundamentals (8): Tenzies",
 "build": "ShipOps Web: login",
 "tasks": [
@@ -5222,13 +5222,13 @@
 },
 {
 "i": 53,
-"date": "2027-01-20",
+"date": "2027-01-26",
 "w": 8,
-"dn": "الأربع 20 يناير",
+"dn": "التلات 26 يناير",
 "kind": "work",
 "gate": false,
 "topic": "صفحة المندوب",
-"title": "الأربع 20 يناير · صفحة المندوب",
+"title": "التلات 26 يناير · صفحة المندوب",
 "lesson": "React Fundamentals (9): Assembly Endgame",
 "build": "ShipOps Web: المندوب",
 "tasks": [
@@ -5299,13 +5299,13 @@
 },
 {
 "i": 54,
-"date": "2027-01-21",
+"date": "2027-01-27",
 "w": 8,
-"dn": "الخميس 21 يناير",
+"dn": "الأربع 27 يناير",
 "kind": "work",
 "gate": false,
 "topic": "لوحة المشرف",
-"title": "الخميس 21 يناير · لوحة المشرف",
+"title": "الأربع 27 يناير · لوحة المشرف",
 "lesson": "React Fundamentals (10)",
 "build": "ShipOps Web: المشرف",
 "tasks": [
@@ -5392,67 +5392,13 @@
 },
 {
 "i": 55,
-"date": "2027-01-22",
+"date": "2027-01-28",
 "w": 8,
-"dn": "الجمعة 22 يناير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 8",
-"title": "الجمعة 22 يناير · مراجعة الأسبوع 8",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "اشرح بصوتك: useEffect بيشتغل إمتى، وإزاي بتمنع إنه يجيب الداتا مرتين.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 56,
-"date": "2027-01-23",
-"w": 8,
-"dn": "السبت 23 يناير",
+"dn": "الخميس 28 يناير",
 "kind": "work",
 "gate": false,
 "topic": "React Router",
-"title": "السبت 23 يناير · React Router",
+"title": "الخميس 28 يناير · React Router",
 "lesson": "Advanced React: React Router",
 "build": "ShipOps Web: routes",
 "tasks": [
@@ -5522,14 +5468,68 @@
 ]
 },
 {
+"i": 56,
+"date": "2027-01-29",
+"w": 8,
+"dn": "الجمعة 29 يناير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 8",
+"title": "الجمعة 29 يناير · مراجعة الأسبوع 8",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "اشرح بصوتك: useEffect بيشتغل إمتى، وإزاي بتمنع إنه يجيب الداتا مرتين.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 57,
-"date": "2027-01-24",
+"date": "2027-01-30",
 "w": 9,
-"dn": "الأحد 24 يناير",
+"dn": "السبت 30 يناير",
 "kind": "work",
 "gate": false,
 "topic": "TS + React",
-"title": "الأحد 24 يناير · TS + React",
+"title": "السبت 30 يناير · TS + React",
 "lesson": "TypeScript (2): TypeScript مع React",
 "build": "ShipOps Web: TypeScript",
 "tasks": [
@@ -5604,13 +5604,13 @@
 },
 {
 "i": 58,
-"date": "2027-01-25",
+"date": "2027-01-31",
 "w": 9,
-"dn": "الاتنين 25 يناير",
+"dn": "الأحد 31 يناير",
 "kind": "work",
 "gate": false,
 "topic": "Next.js (1)",
-"title": "الاتنين 25 يناير · Next.js (1)",
+"title": "الأحد 31 يناير · Next.js (1)",
 "lesson": "Next.js (1): الأساسيات",
 "build": "ShipOps Next: البداية",
 "tasks": [
@@ -5693,13 +5693,13 @@
 },
 {
 "i": 59,
-"date": "2027-01-26",
+"date": "2027-02-01",
 "w": 9,
-"dn": "التلات 26 يناير",
+"dn": "الاتنين 1 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Rendering",
-"title": "التلات 26 يناير · Rendering",
+"title": "الاتنين 1 فبراير · Rendering",
 "lesson": "Next.js (2): Rendering strategies",
 "build": "ShipOps Next: اللوحة",
 "tasks": [
@@ -5770,13 +5770,13 @@
 },
 {
 "i": 60,
-"date": "2027-01-27",
+"date": "2027-02-02",
 "w": 9,
-"dn": "الأربع 27 يناير",
+"dn": "التلات 2 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Data في Next",
-"title": "الأربع 27 يناير · Data في Next",
+"title": "التلات 2 فبراير · Data في Next",
 "lesson": "Next.js (3): الداتا",
 "build": "ShipOps Next: TanStack Query",
 "tasks": [
@@ -5855,13 +5855,13 @@
 },
 {
 "i": 61,
-"date": "2027-01-28",
+"date": "2027-02-03",
 "w": 9,
-"dn": "الخميس 28 يناير",
+"dn": "الأربع 3 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Search params",
-"title": "الخميس 28 يناير · Search params",
+"title": "الأربع 3 فبراير · Search params",
 "lesson": "Next.js (4): sort params",
 "build": "ShipOps Next: الفلاتر في الـURL",
 "tasks": [
@@ -5936,67 +5936,13 @@
 },
 {
 "i": 62,
-"date": "2027-01-29",
+"date": "2027-02-04",
 "w": 9,
-"dn": "الجمعة 29 يناير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 9",
-"title": "الجمعة 29 يناير · مراجعة الأسبوع 9",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "اشرح بصوتك: الفرق بين server وclient components، وإمتى تستخدم كل واحد.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (30 د)",
-"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 63,
-"date": "2027-01-30",
-"w": 9,
-"dn": "السبت 30 يناير",
+"dn": "الخميس 4 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Pagination",
-"title": "السبت 30 يناير · Pagination",
+"title": "الخميس 4 فبراير · Pagination",
 "lesson": "Next.js (5): Pagination",
 "build": "ShipOps: pagination",
 "tasks": [
@@ -6070,14 +6016,68 @@
 ]
 },
 {
+"i": 63,
+"date": "2027-02-05",
+"w": 9,
+"dn": "الجمعة 5 فبراير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 9",
+"title": "الجمعة 5 فبراير · مراجعة الأسبوع 9",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "اشرح بصوتك: الفرق بين server وclient components، وإمتى تستخدم كل واحد.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (30 د)",
+"d": "وظايف Full Stack أو Frontend أو Mobile مناسبة لخبرتك. CV مناسب + سطرين + follow-up.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 64,
-"date": "2027-01-31",
+"date": "2027-02-06",
 "w": 10,
-"dn": "الأحد 31 يناير",
+"dn": "السبت 6 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "تلميع الواجهة",
-"title": "الأحد 31 يناير · تلميع الواجهة",
+"title": "السبت 6 فبراير · تلميع الواجهة",
 "lesson": "Next.js (6)",
 "build": "ShipOps: تلميع",
 "tasks": [
@@ -6152,13 +6152,13 @@
 },
 {
 "i": 65,
-"date": "2027-02-01",
+"date": "2027-02-07",
 "w": 10,
-"dn": "الاتنين 1 فبراير",
+"dn": "الأحد 7 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Deployment",
-"title": "الاتنين 1 فبراير · Deployment",
+"title": "الأحد 7 فبراير · Deployment",
 "lesson": "النشر",
 "build": "ShipOps: انشر",
 "tasks": [
@@ -6241,13 +6241,13 @@
 },
 {
 "i": 66,
-"date": "2027-02-02",
+"date": "2027-02-08",
 "w": 10,
-"dn": "التلات 2 فبراير",
+"dn": "الاتنين 8 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "CI",
-"title": "التلات 2 فبراير · CI",
+"title": "الاتنين 8 فبراير · CI",
 "lesson": "GitHub Actions",
 "build": "ShipOps: CI",
 "tasks": [
@@ -6322,13 +6322,13 @@
 },
 {
 "i": 67,
-"date": "2027-02-03",
+"date": "2027-02-09",
 "w": 10,
-"dn": "الأربع 3 فبراير",
+"dn": "التلات 9 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "README + Demo",
-"title": "الأربع 3 فبراير · README + Demo",
+"title": "التلات 9 فبراير · README + Demo",
 "lesson": "إزاي تعرض مشروعك",
 "build": "ShipOps: README وفيديو",
 "tasks": [
@@ -6407,13 +6407,13 @@
 },
 {
 "i": 68,
-"date": "2027-02-04",
+"date": "2027-02-10",
 "w": 10,
-"dn": "الخميس 4 فبراير",
+"dn": "الأربع 10 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "CV + LinkedIn",
-"title": "الخميس 4 فبراير · CV + LinkedIn",
+"title": "الأربع 10 فبراير · CV + LinkedIn",
 "lesson": "Career: الـCV",
 "build": "CV وLinkedIn",
 "tasks": [
@@ -6492,67 +6492,13 @@
 },
 {
 "i": 69,
-"date": "2027-02-05",
+"date": "2027-02-11",
 "w": 10,
-"dn": "الجمعة 5 فبراير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 10",
-"title": "الجمعة 5 فبراير · مراجعة الأسبوع 10",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "اعرض ShipOps على حد كأنه انترفيو: 5 دقايق، من المشكلة لحد الكود.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 70,
-"date": "2027-02-06",
-"w": 10,
-"dn": "السبت 6 فبراير",
+"dn": "الخميس 11 فبراير",
 "kind": "work",
 "gate": true,
 "topic": "🚪 جاهز للتقديم",
-"title": "السبت 6 فبراير · 🚪 جاهز للتقديم",
+"title": "الخميس 11 فبراير · 🚪 جاهز للتقديم",
 "lesson": "Career: تحديات الانترفيو",
 "build": "🚪 بوابة جاهز للتقديم",
 "tasks": [
@@ -6622,14 +6568,68 @@
 ]
 },
 {
+"i": 70,
+"date": "2027-02-12",
+"w": 10,
+"dn": "الجمعة 12 فبراير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 10",
+"title": "الجمعة 12 فبراير · مراجعة الأسبوع 10",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "اعرض ShipOps على حد كأنه انترفيو: 5 دقايق، من المشكلة لحد الكود.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 71,
-"date": "2027-02-07",
+"date": "2027-02-13",
 "w": 11,
-"dn": "الأحد 7 فبراير",
+"dn": "السبت 13 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "أول طلب AI",
-"title": "الأحد 7 فبراير · أول طلب AI",
+"title": "السبت 13 فبراير · أول طلب AI",
 "lesson": "AI Engineering (1)",
 "build": "ShipOps AI: اشرح التأخير",
 "tasks": [
@@ -6712,13 +6712,13 @@
 },
 {
 "i": 72,
-"date": "2027-02-08",
+"date": "2027-02-14",
 "w": 11,
-"dn": "الاتنين 8 فبراير",
+"dn": "الأحد 14 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Prompting + Streaming",
-"title": "الاتنين 8 فبراير · Prompting + Streaming",
+"title": "الأحد 14 فبراير · Prompting + Streaming",
 "lesson": "AI Engineering (2)",
 "build": "ShipOps AI: streaming",
 "tasks": [
@@ -6797,13 +6797,13 @@
 },
 {
 "i": 73,
-"date": "2027-02-09",
+"date": "2027-02-15",
 "w": 11,
-"dn": "التلات 9 فبراير",
+"dn": "الاتنين 15 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Structured output",
-"title": "التلات 9 فبراير · Structured output",
+"title": "الاتنين 15 فبراير · Structured output",
 "lesson": "Structured Outputs",
 "build": "ShipOps AI: بحث ذكي",
 "tasks": [
@@ -6886,13 +6886,13 @@
 },
 {
 "i": 74,
-"date": "2027-02-10",
+"date": "2027-02-16",
 "w": 11,
-"dn": "الأربع 10 فبراير",
+"dn": "التلات 16 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Safety + Cost",
-"title": "الأربع 10 فبراير · Safety + Cost",
+"title": "التلات 16 فبراير · Safety + Cost",
 "lesson": "أمان وتكلفة الـAI",
 "build": "ShipOps AI: حماية",
 "tasks": [
@@ -6975,13 +6975,13 @@
 },
 {
 "i": 75,
-"date": "2027-02-11",
+"date": "2027-02-17",
 "w": 11,
-"dn": "الخميس 11 فبراير",
+"dn": "الأربع 17 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Context engineering",
-"title": "الخميس 11 فبراير · Context engineering",
+"title": "الأربع 17 فبراير · Context engineering",
 "lesson": "Context Engineering",
 "build": "ShipOps AI: الـcontext",
 "tasks": [
@@ -7052,67 +7052,13 @@
 },
 {
 "i": 76,
-"date": "2027-02-12",
+"date": "2027-02-18",
 "w": 11,
-"dn": "الجمعة 12 فبراير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 11",
-"title": "الجمعة 12 فبراير · مراجعة الأسبوع 11",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "اكتب من دماغك: request للموديل فيه system prompt وstructured output بـ Zod.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 77,
-"date": "2027-02-13",
-"w": 11,
-"dn": "السبت 13 فبراير",
+"dn": "الخميس 18 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "AI SDK + Chat",
-"title": "السبت 13 فبراير · AI SDK + Chat",
+"title": "الخميس 18 فبراير · AI SDK + Chat",
 "lesson": "Vercel AI SDK",
 "build": "ShipOps AI: شات",
 "tasks": [
@@ -7190,14 +7136,68 @@
 ]
 },
 {
+"i": 77,
+"date": "2027-02-19",
+"w": 11,
+"dn": "الجمعة 19 فبراير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 11",
+"title": "الجمعة 19 فبراير · مراجعة الأسبوع 11",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "اكتب من دماغك: request للموديل فيه system prompt وstructured output بـ Zod.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 78,
-"date": "2027-02-14",
+"date": "2027-02-20",
 "w": 12,
-"dn": "الأحد 14 فبراير",
+"dn": "السبت 20 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "ReAct agent",
-"title": "الأحد 14 فبراير · ReAct agent",
+"title": "السبت 20 فبراير · ReAct agent",
 "lesson": "AI Engineering (3): Agents",
 "build": "ShipOps Agent: أداة 1",
 "tasks": [
@@ -7280,13 +7280,13 @@
 },
 {
 "i": 79,
-"date": "2027-02-15",
+"date": "2027-02-21",
 "w": 12,
-"dn": "الاتنين 15 فبراير",
+"dn": "الأحد 21 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "The loop",
-"title": "الاتنين 15 فبراير · The loop",
+"title": "الأحد 21 فبراير · The loop",
 "lesson": "Agents: الـloop",
 "build": "ShipOps Agent: أداة 2",
 "tasks": [
@@ -7361,13 +7361,13 @@
 },
 {
 "i": 80,
-"date": "2027-02-16",
+"date": "2027-02-22",
 "w": 12,
-"dn": "التلات 16 فبراير",
+"dn": "الاتنين 22 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Tool safety",
-"title": "التلات 16 فبراير · Tool safety",
+"title": "الاتنين 22 فبراير · Tool safety",
 "lesson": "أدوات آمنة",
 "build": "ShipOps Agent: الصلاحيات",
 "tasks": [
@@ -7446,13 +7446,13 @@
 },
 {
 "i": 81,
-"date": "2027-02-17",
+"date": "2027-02-23",
 "w": 12,
-"dn": "الأربع 17 فبراير",
+"dn": "التلات 23 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Human-in-the-loop",
-"title": "الأربع 17 فبراير · Human-in-the-loop",
+"title": "التلات 23 فبراير · Human-in-the-loop",
 "lesson": "Human-in-the-loop",
 "build": "ShipOps Agent: أداة 3",
 "tasks": [
@@ -7527,13 +7527,13 @@
 },
 {
 "i": 82,
-"date": "2027-02-18",
+"date": "2027-02-24",
 "w": 12,
-"dn": "الخميس 18 فبراير",
+"dn": "الأربع 24 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Evals",
-"title": "الخميس 18 فبراير · Evals",
+"title": "الأربع 24 فبراير · Evals",
 "lesson": "Evals",
 "build": "ShipOps Agent: evals",
 "tasks": [
@@ -7608,67 +7608,13 @@
 },
 {
 "i": 83,
-"date": "2027-02-19",
+"date": "2027-02-25",
 "w": 12,
-"dn": "الجمعة 19 فبراير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 12",
-"title": "الجمعة 19 فبراير · مراجعة الأسبوع 12",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "ارسم الـagent loop بإيدك، واشرح: إمتى تستخدم agent وإمتى function عادية؟",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 84,
-"date": "2027-02-20",
-"w": 12,
-"dn": "السبت 20 فبراير",
+"dn": "الخميس 25 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "MCP",
-"title": "السبت 20 فبراير · MCP",
+"title": "الخميس 25 فبراير · MCP",
 "lesson": "Model Context Protocol",
 "build": "ShipOps: MCP server",
 "tasks": [
@@ -7742,14 +7688,68 @@
 ]
 },
 {
+"i": 84,
+"date": "2027-02-26",
+"w": 12,
+"dn": "الجمعة 26 فبراير",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 12",
+"title": "الجمعة 26 فبراير · مراجعة الأسبوع 12",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "ارسم الـagent loop بإيدك، واشرح: إمتى تستخدم agent وإمتى function عادية؟",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 85,
-"date": "2027-02-21",
+"date": "2027-02-27",
 "w": 13,
-"dn": "الأحد 21 فبراير",
+"dn": "السبت 27 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Docker",
-"title": "الأحد 21 فبراير · Docker",
+"title": "السبت 27 فبراير · Docker",
 "lesson": "Docker",
 "build": "ShipOps: Dockerfile",
 "tasks": [
@@ -7824,13 +7824,13 @@
 },
 {
 "i": 86,
-"date": "2027-02-22",
+"date": "2027-02-28",
 "w": 13,
-"dn": "الاتنين 22 فبراير",
+"dn": "الأحد 28 فبراير",
 "kind": "work",
 "gate": false,
 "topic": "Docker Compose",
-"title": "الاتنين 22 فبراير · Docker Compose",
+"title": "الأحد 28 فبراير · Docker Compose",
 "lesson": "Docker Compose",
 "build": "ShipOps: Compose",
 "tasks": [
@@ -7905,13 +7905,13 @@
 },
 {
 "i": 87,
-"date": "2027-02-23",
+"date": "2027-03-01",
 "w": 13,
-"dn": "التلات 23 فبراير",
+"dn": "الاتنين 1 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Monitoring",
-"title": "التلات 23 فبراير · Monitoring",
+"title": "الاتنين 1 مارس · Monitoring",
 "lesson": "Logs وMonitoring",
 "build": "ShipOps: logs",
 "tasks": [
@@ -7990,13 +7990,13 @@
 },
 {
 "i": 88,
-"date": "2027-02-24",
+"date": "2027-03-02",
 "w": 13,
-"dn": "الأربع 24 فبراير",
+"dn": "التلات 2 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Security review",
-"title": "الأربع 24 فبراير · Security review",
+"title": "التلات 2 مارس · Security review",
 "lesson": "مراجعة أمان",
 "build": "ShipOps: checklist أمان",
 "tasks": [
@@ -8071,13 +8071,13 @@
 },
 {
 "i": 89,
-"date": "2027-02-25",
+"date": "2027-03-03",
 "w": 13,
-"dn": "الخميس 25 فبراير",
+"dn": "الأربع 3 مارس",
 "kind": "work",
 "gate": false,
 "topic": "E2E tests",
-"title": "الخميس 25 فبراير · E2E tests",
+"title": "الأربع 3 مارس · E2E tests",
 "lesson": "Playwright",
 "build": "ShipOps: E2E",
 "tasks": [
@@ -8148,67 +8148,13 @@
 },
 {
 "i": 90,
-"date": "2027-02-26",
+"date": "2027-03-04",
 "w": 13,
-"dn": "الجمعة 26 فبراير",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 13",
-"title": "الجمعة 26 فبراير · مراجعة الأسبوع 13",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "من غير AI: Dockerfile لـ API بسيط، وشغّله.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 91,
-"date": "2027-02-27",
-"w": 13,
-"dn": "السبت 27 فبراير",
+"dn": "الخميس 4 مارس",
 "kind": "work",
 "gate": true,
 "topic": "🚪 ShipOps AI",
-"title": "السبت 27 فبراير · 🚪 ShipOps AI",
+"title": "الخميس 4 مارس · 🚪 ShipOps AI",
 "lesson": "اعرض شغلك",
 "build": "🚪 بوابة ShipOps AI",
 "tasks": [
@@ -8278,14 +8224,68 @@
 ]
 },
 {
+"i": 91,
+"date": "2027-03-05",
+"w": 13,
+"dn": "الجمعة 5 مارس",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 13",
+"title": "الجمعة 5 مارس · مراجعة الأسبوع 13",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "من غير AI: Dockerfile لـ API بسيط، وشغّله.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 92,
-"date": "2027-02-28",
+"date": "2027-03-06",
 "w": 14,
-"dn": "الأحد 28 فبراير",
+"dn": "السبت 6 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Compound components",
-"title": "الأحد 28 فبراير · Compound components",
+"title": "السبت 6 مارس · Compound components",
 "lesson": "Advanced React (1)",
 "build": "ShipOps: components",
 "tasks": [
@@ -8356,13 +8356,13 @@
 },
 {
 "i": 93,
-"date": "2027-03-01",
+"date": "2027-03-07",
 "w": 14,
-"dn": "الاتنين 1 مارس",
+"dn": "الأحد 7 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Context",
-"title": "الاتنين 1 مارس · Context",
+"title": "الأحد 7 مارس · Context",
 "lesson": "Advanced React (2)",
 "build": "ShipOps: Context",
 "tasks": [
@@ -8433,13 +8433,13 @@
 },
 {
 "i": 94,
-"date": "2027-03-02",
+"date": "2027-03-08",
 "w": 14,
-"dn": "التلات 2 مارس",
+"dn": "الاتنين 8 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Custom hooks",
-"title": "التلات 2 مارس · Custom hooks",
+"title": "الاتنين 8 مارس · Custom hooks",
 "lesson": "Advanced React (3)",
 "build": "ShipOps: hooks",
 "tasks": [
@@ -8514,13 +8514,13 @@
 },
 {
 "i": 95,
-"date": "2027-03-03",
+"date": "2027-03-09",
 "w": 14,
-"dn": "الأربع 3 مارس",
+"dn": "التلات 9 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Performance",
-"title": "الأربع 3 مارس · Performance",
+"title": "التلات 9 مارس · Performance",
 "lesson": "Advanced React (4)",
 "build": "ShipOps: الأداء",
 "tasks": [
@@ -8595,13 +8595,13 @@
 },
 {
 "i": 96,
-"date": "2027-03-04",
+"date": "2027-03-10",
 "w": 14,
-"dn": "الخميس 4 مارس",
+"dn": "الأربع 10 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Search params",
-"title": "الخميس 4 مارس · Search params",
+"title": "الأربع 10 مارس · Search params",
 "lesson": "Advanced React (7)",
 "build": "ShipOps: فلاتر تتشارك",
 "tasks": [
@@ -8672,67 +8672,13 @@
 },
 {
 "i": 97,
-"date": "2027-03-05",
+"date": "2027-03-11",
 "w": 14,
-"dn": "الجمعة 5 مارس",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 14",
-"title": "الجمعة 5 مارس · مراجعة الأسبوع 14",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "اشرح بصوتك: إمتى تستخدم Context، وإمتى state عادي، وإمتى server state.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 98,
-"date": "2027-03-06",
-"w": 14,
-"dn": "السبت 6 مارس",
+"dn": "الخميس 11 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Manhaj spec",
-"title": "السبت 6 مارس · Manhaj spec",
+"title": "الخميس 11 مارس · Manhaj spec",
 "lesson": "Requirements وSpec",
 "build": "Manhaj: الـspec",
 "tasks": [
@@ -8810,14 +8756,68 @@
 ]
 },
 {
+"i": 98,
+"date": "2027-03-12",
+"w": 14,
+"dn": "الجمعة 12 مارس",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 14",
+"title": "الجمعة 12 مارس · مراجعة الأسبوع 14",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "اشرح بصوتك: إمتى تستخدم Context، وإمتى state عادي، وإمتى server state.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 99,
-"date": "2027-03-07",
+"date": "2027-03-13",
 "w": 15,
-"dn": "الأحد 7 مارس",
+"dn": "السبت 13 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Embeddings",
-"title": "الأحد 7 مارس · Embeddings",
+"title": "السبت 13 مارس · Embeddings",
 "lesson": "Embeddings وVector DBs",
 "build": "Manhaj: embeddings",
 "tasks": [
@@ -8892,13 +8892,13 @@
 },
 {
 "i": 100,
-"date": "2027-03-08",
+"date": "2027-03-14",
 "w": 15,
-"dn": "الاتنين 8 مارس",
+"dn": "الأحد 14 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Chunking",
-"title": "الاتنين 8 مارس · Chunking",
+"title": "الأحد 14 مارس · Chunking",
 "lesson": "Chunking",
 "build": "Manhaj: رفع PDF",
 "tasks": [
@@ -8973,13 +8973,13 @@
 },
 {
 "i": 101,
-"date": "2027-03-09",
+"date": "2027-03-15",
 "w": 15,
-"dn": "التلات 9 مارس",
+"dn": "الاتنين 15 مارس",
 "kind": "work",
 "gate": false,
 "topic": "RAG",
-"title": "التلات 9 مارس · RAG",
+"title": "الاتنين 15 مارس · RAG",
 "lesson": "RAG",
 "build": "Manhaj: أول إجابة",
 "tasks": [
@@ -9058,13 +9058,13 @@
 },
 {
 "i": 102,
-"date": "2027-03-10",
+"date": "2027-03-16",
 "w": 15,
-"dn": "الأربع 10 مارس",
+"dn": "التلات 16 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Citations",
-"title": "الأربع 10 مارس · Citations",
+"title": "التلات 16 مارس · Citations",
 "lesson": "الإجابة بالمصدر",
 "build": "Manhaj: المصدر والرفض",
 "tasks": [
@@ -9135,13 +9135,13 @@
 },
 {
 "i": 103,
-"date": "2027-03-11",
+"date": "2027-03-17",
 "w": 15,
-"dn": "الخميس 11 مارس",
+"dn": "الأربع 17 مارس",
 "kind": "work",
 "gate": false,
 "topic": "RAG + AI SDK",
-"title": "الخميس 11 مارس · RAG + AI SDK",
+"title": "الأربع 17 مارس · RAG + AI SDK",
 "lesson": "Customer support agent",
 "build": "Manhaj: شات",
 "tasks": [
@@ -9212,67 +9212,13 @@
 },
 {
 "i": 104,
-"date": "2027-03-12",
+"date": "2027-03-18",
 "w": 15,
-"dn": "الجمعة 12 مارس",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 15",
-"title": "الجمعة 12 مارس · مراجعة الأسبوع 15",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "اشرح الـRAG pipeline بالرسم من غير ما تبص.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 105,
-"date": "2027-03-13",
-"w": 15,
-"dn": "السبت 13 مارس",
+"dn": "الخميس 18 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Hybrid search",
-"title": "السبت 13 مارس · Hybrid search",
+"title": "الخميس 18 مارس · Hybrid search",
 "lesson": "Agentic retrieval",
 "build": "Manhaj: hybrid search",
 "tasks": [
@@ -9346,14 +9292,68 @@
 ]
 },
 {
+"i": 105,
+"date": "2027-03-19",
+"w": 15,
+"dn": "الجمعة 19 مارس",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 15",
+"title": "الجمعة 19 مارس · مراجعة الأسبوع 15",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "اشرح الـRAG pipeline بالرسم من غير ما تبص.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 106,
-"date": "2027-03-14",
+"date": "2027-03-20",
 "w": 16,
-"dn": "الأحد 14 مارس",
+"dn": "السبت 20 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Eval design",
-"title": "الأحد 14 مارس · Eval design",
+"title": "السبت 20 مارس · Eval design",
 "lesson": "تصميم الـevals",
 "build": "Manhaj: 30 سؤال",
 "tasks": [
@@ -9428,13 +9428,13 @@
 },
 {
 "i": 107,
-"date": "2027-03-15",
+"date": "2027-03-21",
 "w": 16,
-"dn": "الاتنين 15 مارس",
+"dn": "الأحد 21 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Eval metrics",
-"title": "الاتنين 15 مارس · Eval metrics",
+"title": "الأحد 21 مارس · Eval metrics",
 "lesson": "Eval metrics",
 "build": "Manhaj: baseline",
 "tasks": [
@@ -9505,13 +9505,13 @@
 },
 {
 "i": 108,
-"date": "2027-03-16",
+"date": "2027-03-22",
 "w": 16,
-"dn": "التلات 16 مارس",
+"dn": "الاتنين 22 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Background jobs",
-"title": "التلات 16 مارس · Background jobs",
+"title": "الاتنين 22 مارس · Background jobs",
 "lesson": "Background jobs",
 "build": "Manhaj: في الخلفية",
 "tasks": [
@@ -9582,13 +9582,13 @@
 },
 {
 "i": 109,
-"date": "2027-03-17",
+"date": "2027-03-23",
 "w": 16,
-"dn": "الأربع 17 مارس",
+"dn": "التلات 23 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Upload security",
-"title": "الأربع 17 مارس · Upload security",
+"title": "التلات 23 مارس · Upload security",
 "lesson": "أمان الرفع والمستندات",
 "build": "Manhaj: حماية",
 "tasks": [
@@ -9667,13 +9667,13 @@
 },
 {
 "i": 110,
-"date": "2027-03-18",
+"date": "2027-03-24",
 "w": 16,
-"dn": "الخميس 18 مارس",
+"dn": "الأربع 24 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Tracing",
-"title": "الخميس 18 مارس · Tracing",
+"title": "الأربع 24 مارس · Tracing",
 "lesson": "Tracing والتكلفة",
 "build": "Manhaj: tracing",
 "tasks": [
@@ -9748,67 +9748,13 @@
 },
 {
 "i": 111,
-"date": "2027-03-19",
+"date": "2027-03-25",
 "w": 16,
-"dn": "الجمعة 19 مارس",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 16",
-"title": "الجمعة 19 مارس · مراجعة الأسبوع 16",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "اشرح بالأرقام: إيه اللي اتحسّن لما غيّرت حجم الـchunk؟",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 112,
-"date": "2027-03-20",
-"w": 16,
-"dn": "السبت 20 مارس",
+"dn": "الخميس 25 مارس",
 "kind": "work",
 "gate": true,
 "topic": "🚪 Manhaj",
-"title": "السبت 20 مارس · 🚪 Manhaj",
+"title": "الخميس 25 مارس · 🚪 Manhaj",
 "lesson": "اعرض المشروع",
 "build": "🚪 بوابة Manhaj",
 "tasks": [
@@ -9882,14 +9828,68 @@
 ]
 },
 {
+"i": 112,
+"date": "2027-03-26",
+"w": 16,
+"dn": "الجمعة 26 مارس",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 16",
+"title": "الجمعة 26 مارس · مراجعة الأسبوع 16",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "اشرح بالأرقام: إيه اللي اتحسّن لما غيّرت حجم الـchunk؟",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 113,
-"date": "2027-03-21",
+"date": "2027-03-27",
 "w": 17,
-"dn": "الأحد 21 مارس",
+"dn": "السبت 27 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Scaling",
-"title": "الأحد 21 مارس · Scaling",
+"title": "السبت 27 مارس · Scaling",
 "lesson": "Scaling وLoad balancing",
 "build": "تصميم: ShipOps × 100",
 "tasks": [
@@ -9964,13 +9964,13 @@
 },
 {
 "i": 114,
-"date": "2027-03-22",
+"date": "2027-03-28",
 "w": 17,
-"dn": "الاتنين 22 مارس",
+"dn": "الأحد 28 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Caching",
-"title": "الاتنين 22 مارس · Caching",
+"title": "الأحد 28 مارس · Caching",
 "lesson": "Caching وCDN",
 "build": "تصميم: Manhaj لـ 10 آلاف طالب",
 "tasks": [
@@ -10041,13 +10041,13 @@
 },
 {
 "i": 115,
-"date": "2027-03-23",
+"date": "2027-03-29",
 "w": 17,
-"dn": "التلات 23 مارس",
+"dn": "الاتنين 29 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Queues",
-"title": "التلات 23 مارس · Queues",
+"title": "الاتنين 29 مارس · Queues",
 "lesson": "Queues",
 "build": "تصميم: notifications",
 "tasks": [
@@ -10118,13 +10118,13 @@
 },
 {
 "i": 116,
-"date": "2027-03-24",
+"date": "2027-03-30",
 "w": 17,
-"dn": "الأربع 24 مارس",
+"dn": "التلات 30 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Databases deep",
-"title": "الأربع 24 مارس · Databases deep",
+"title": "التلات 30 مارس · Databases deep",
 "lesson": "Indexes وTransactions",
 "build": "ShipOps: EXPLAIN",
 "tasks": [
@@ -10199,13 +10199,13 @@
 },
 {
 "i": 117,
-"date": "2027-03-25",
+"date": "2027-03-31",
 "w": 17,
-"dn": "الخميس 25 مارس",
+"dn": "الأربع 31 مارس",
 "kind": "work",
 "gate": false,
 "topic": "Classic design",
-"title": "الخميس 25 مارس · Classic design",
+"title": "الأربع 31 مارس · Classic design",
 "lesson": "تصميم شائع",
 "build": "تصميم: URL shortener",
 "tasks": [
@@ -10276,67 +10276,13 @@
 },
 {
 "i": 118,
-"date": "2027-03-26",
+"date": "2027-04-01",
 "w": 17,
-"dn": "الجمعة 26 مارس",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 17",
-"title": "الجمعة 26 مارس · مراجعة الأسبوع 17",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "صمّم نظام على ورقة في 30 دقيقة، واشرحه بالإنجليزي.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 119,
-"date": "2027-03-27",
-"w": 17,
-"dn": "السبت 27 مارس",
+"dn": "الخميس 1 أبريل",
 "kind": "work",
 "gate": false,
 "topic": "Design docs",
-"title": "السبت 27 مارس · Design docs",
+"title": "الخميس 1 أبريل · Design docs",
 "lesson": "اكتب التصميمات",
 "build": "design docs",
 "tasks": [
@@ -10406,14 +10352,68 @@
 ]
 },
 {
+"i": 119,
+"date": "2027-04-02",
+"w": 17,
+"dn": "الجمعة 2 أبريل",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 17",
+"title": "الجمعة 2 أبريل · مراجعة الأسبوع 17",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "صمّم نظام على ورقة في 30 دقيقة، واشرحه بالإنجليزي.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
+]
+]
+}
+]
+},
+{
 "i": 120,
-"date": "2027-03-28",
+"date": "2027-04-03",
 "w": 18,
-"dn": "الأحد 28 مارس",
+"dn": "السبت 3 أبريل",
 "kind": "work",
 "gate": false,
 "topic": "JS/React interview",
-"title": "الأحد 28 مارس · JS/React interview",
+"title": "السبت 3 أبريل · JS/React interview",
 "lesson": "Career: React Interview Questions",
 "build": "انترفيو: JS/React",
 "tasks": [
@@ -10488,13 +10488,13 @@
 },
 {
 "i": 121,
-"date": "2027-03-29",
+"date": "2027-04-04",
 "w": 18,
-"dn": "الاتنين 29 مارس",
+"dn": "الأحد 4 أبريل",
 "kind": "work",
 "gate": false,
 "topic": "Backend interview",
-"title": "الاتنين 29 مارس · Backend interview",
+"title": "الأحد 4 أبريل · Backend interview",
 "lesson": "مراجعة Backend وSQL",
 "build": "انترفيو: Backend",
 "tasks": [
@@ -10569,13 +10569,13 @@
 },
 {
 "i": 122,
-"date": "2027-03-30",
+"date": "2027-04-05",
 "w": 18,
-"dn": "التلات 30 مارس",
+"dn": "الاتنين 5 أبريل",
 "kind": "work",
 "gate": false,
 "topic": "AI interview",
-"title": "التلات 30 مارس · AI interview",
+"title": "الاتنين 5 أبريل · AI interview",
 "lesson": "مراجعة AI Engineering",
 "build": "انترفيو: AI",
 "tasks": [
@@ -10646,13 +10646,13 @@
 },
 {
 "i": 123,
-"date": "2027-03-31",
+"date": "2027-04-06",
 "w": 18,
-"dn": "الأربع 31 مارس",
+"dn": "التلات 6 أبريل",
 "kind": "work",
 "gate": false,
 "topic": "Behavioral",
-"title": "الأربع 31 مارس · Behavioral",
+"title": "التلات 6 أبريل · Behavioral",
 "lesson": "Behavioral: STAR",
 "build": "قصص STAR",
 "tasks": [
@@ -10719,13 +10719,13 @@
 },
 {
 "i": 124,
-"date": "2027-04-01",
+"date": "2027-04-07",
 "w": 18,
-"dn": "الخميس 1 أبريل",
+"dn": "الأربع 7 أبريل",
 "kind": "work",
 "gate": false,
 "topic": "Mock interview",
-"title": "الخميس 1 أبريل · Mock interview",
+"title": "الأربع 7 أبريل · Mock interview",
 "lesson": "Mock interview",
 "build": "mock interview",
 "tasks": [
@@ -10792,67 +10792,13 @@
 },
 {
 "i": 125,
-"date": "2027-04-02",
+"date": "2027-04-08",
 "w": 18,
-"dn": "الجمعة 2 أبريل",
-"kind": "light",
-"gate": false,
-"topic": "مراجعة الأسبوع 18",
-"title": "الجمعة 2 أبريل · مراجعة الأسبوع 18",
-"tasks": [
-{
-"ic": "🔄",
-"k": "review",
-"t": "مراجعة الأسبوع (30 د)",
-"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
-"l": [
-[
-"Weekly Reviews",
-"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
-],
-[
-"ملاحظاتي",
-"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
-]
-]
-},
-{
-"ic": "🧪",
-"k": "test",
-"t": "اختبار الأسبوع من غير AI (45 د)",
-"d": "mock interview كامل: 45 د coding + 15 د behavioral.",
-"l": []
-},
-{
-"ic": "📚",
-"k": "catch",
-"t": "كمّل اللي فاضل (ساعة)",
-"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
-"l": []
-},
-{
-"ic": "📨",
-"k": "apply",
-"t": "التقديم (ساعة)",
-"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
-"l": [
-[
-"موقع الوظايف",
-"https://tinyurl.com/omar-jobs-cairo"
-]
-]
-}
-]
-},
-{
-"i": 126,
-"date": "2027-04-03",
-"w": 18,
-"dn": "السبت 3 أبريل",
+"dn": "الخميس 8 أبريل",
 "kind": "work",
 "gate": true,
 "topic": "🏁 النهاية",
-"title": "السبت 3 أبريل · 🏁 النهاية",
+"title": "الخميس 8 أبريل · 🏁 النهاية",
 "lesson": "الخطوة الجاية",
 "build": "🏁 خطة الـ4 أسابيع الجاية",
 "tasks": [
@@ -10912,6 +10858,60 @@
 [
 "سجل الإنجازات",
 "https://app.notion.com/p/4233700285918110a4cdf59e87c64da7"
+]
+]
+}
+]
+},
+{
+"i": 126,
+"date": "2027-04-09",
+"w": 18,
+"dn": "الجمعة 9 أبريل",
+"kind": "light",
+"gate": false,
+"topic": "مراجعة الأسبوع 18",
+"title": "الجمعة 9 أبريل · مراجعة الأسبوع 18",
+"tasks": [
+{
+"ic": "🔄",
+"k": "review",
+"t": "مراجعة الأسبوع (30 د)",
+"d": "4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟ وراجع ملاحظاتي.",
+"l": [
+[
+"Weekly Reviews",
+"https://app.notion.com/p/59a7abc01bb541de8ba6503b5d95879f"
+],
+[
+"ملاحظاتي",
+"https://app.notion.com/p/4273700285918112abd7d564b0d9b879"
+]
+]
+},
+{
+"ic": "🧪",
+"k": "test",
+"t": "اختبار الأسبوع من غير AI (45 د)",
+"d": "mock interview كامل: 45 د coding + 15 د behavioral.",
+"l": []
+},
+{
+"ic": "📚",
+"k": "catch",
+"t": "كمّل اللي فاضل (ساعة)",
+"d": "أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.",
+"l": []
+},
+{
+"ic": "📨",
+"k": "apply",
+"t": "التقديم (ساعة)",
+"d": "5 طلبات جودة + لينك ShipOps + follow-up + referral. وضيف شركات remote برا.",
+"l": [
+[
+"موقع الوظايف",
+"https://tinyurl.com/omar-jobs-cairo"
 ]
 ]
 }

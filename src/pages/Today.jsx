@@ -23,7 +23,7 @@ export default function Today() {
       </div>
       <div className="grid2" style={{ alignItems: 'start' }}>
         <div style={{ display: 'grid', gap: 8 }}>
-          <h3>يوم عادي (الأحد للخميس + السبت)</h3>
+          <h3>يوم عادي (السبت للخميس)</h3>
           <ol className="sched">
             {SCHED.map(([c, t, b, d]) => (
               <li key={b} style={{ '--c': c }}><span className="t">{t}</span><span className="k" /><div><b>{b}</b><span className="d">{d}</span></div></li>

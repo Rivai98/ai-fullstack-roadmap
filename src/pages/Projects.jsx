@@ -40,7 +40,7 @@ export default function Projects() {
               <div key={lab} className="srow" style={{ '--i': i }}><span className="slab"><i>{IC[lab]}</i>{lab}</span>
                 <span className="stech" dir="ltr">{techs.map((t, k) => <Fragment key={t}>{k > 0 && <em />}<span>{t}</span></Fragment>)}</span></div>
             ))}</div>
-            <footer className="pc-gate"><div className="g-top"><span className="dia" /><b>{p.opt ? 'اختياري' : p.gate.gate}</b><span className="g-date">{p.opt ? 'بعد 3 أبريل' : fmtD(p.gate.end)}</span></div>
+            <footer className="pc-gate"><div className="g-top"><span className="dia" /><b>{p.opt ? 'اختياري' : p.gate.gate}</b><span className="g-date">{p.opt ? 'بعد 9 أبريل' : fmtD(p.gate.end)}</span></div>
               <ul>{p.items.map((t) => <li key={t}>{t}</li>)}</ul></footer>
           </article>
         ))}
