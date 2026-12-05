@@ -2,6 +2,7 @@
 # Builds src/data/plan.json for the 26-week plan (24 content weeks + 2 buffer weeks).
 # Week = Saturday (deep day) → Thursday (work days) → Friday (light review day).
 import json, datetime as dt
+from steps import task_steps
 from src import *
 from weeks26 import WEEKS
 import dsa as DSA18
@@ -74,6 +75,7 @@ for w in WEEKS:
              dict(ic='🗣️',k='english',t='English (30 د)',d=ENG_FRI,l=[['HelloTalk','https://www.hellotalk.com/'],['Tandem','https://www.tandem.net/']]),
              dict(ic='📨',k='apply',t='التقديم (30 د)',d='follow-up على طلبات الأسبوع، وطلب جودة واحد.' + (' واكتب بوست LinkedIn الأسبوعي: حاجة اتعلمتها أو بنيتها الأسبوع ده.' if n >= 12 else ''),l=[['موقع الوظايف',JOBS]]),
             ]
+            for t in tasks: task_steps(t)
             days.append(dict(base, kind='light', gate=False, topic=f'مراجعة الأسبوع {n}', title=f'{base["dn"]} · مراجعة الأسبوع {n}', tasks=tasks))
             continue
         deep = date.weekday() == 5  # Saturday: long day
@@ -101,6 +103,8 @@ for w in WEEKS:
           dict(ic='📨',k='apply',t=apply_t,d=apply_d + (' والنهارده بوابة: اكتب بوست LinkedIn عن اللي خلّصته بلينك وصورة.' if gate else ''),l=[['موقع الوظايف',JOBS]]),
           dict(ic='✍️',k='log',t='التسجيل (15 د)',d='ملاحظة في ملاحظاتي + commit + سطر في سجل الإنجازات.',l=[['ملاحظاتي',NOTES],['سجل الإنجازات',BRAG]]),
         ]
+        task_steps(tasks[0], src, buf)
+        for t in tasks[1:]: task_steps(t)
         days.append(dict(base, kind='work', gate=gate, deep=deep, topic=x['topic'], title=f'{base["dn"]} · {x["topic"]}', lesson=x['ltitle'], build=x['btitle'], tasks=tasks))
     wd = [d for d in days if d['w'] == n]
     gd = [d['date'] for d in wd if d['gate']]

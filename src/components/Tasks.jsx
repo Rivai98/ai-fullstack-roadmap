@@ -4,6 +4,52 @@ import { celebrate } from '../lib/fx'
 import Bdi from './Bdi.jsx'
 import { SecTitle } from './Layout.jsx'
 
+function Links({ l }) {
+  if (!l || !l.length) return null
+  return <span className="sl">{l.map(([lb, url]) => <a key={url + lb} className="tl" href={url} target="_blank" rel="noopener"><Bdi>{lb}</Bdi> ↗</a>)}</span>
+}
+
+function Item({ st }) {
+  const open = st.l && st.l.length === 1 && st.l[0][0] === 'افتح'
+  return (
+    <>
+      {open
+        ? <a className="stt sa" href={st.l[0][1]} target="_blank" rel="noopener"><Bdi>{st.t}</Bdi> ↗</a>
+        : <span className="stt"><Bdi>{st.t}</Bdi></span>}
+      {st.n && <span className="stn"><Bdi>{st.n}</Bdi></span>}
+      {!open && <Links l={st.l} />}
+    </>
+  )
+}
+
+function Steps({ steps, alt }) {
+  if (!steps || !steps.length) return null
+  const one = steps.length === 1 && !alt
+  return (
+    <div className="tsteps">
+      {one ? (
+        <div className="st one"><span className="stt"><Bdi>{steps[0].t}</Bdi></span><Links l={steps[0].l} /></div>
+      ) : (
+        <ol>{steps.map((st, j) => (
+          <li key={j} className="st">
+            <Item st={st} />
+          </li>
+        ))}</ol>
+      )}
+      {alt && alt.length > 0 && (
+        <div className="alt">
+          <span className="alth">لو حابب تسمعه من حد تاني (اختياري):</span>
+          <ul>{alt.map((st, j) => (
+            <li key={j} className="st">
+              <Item st={st} />
+            </li>
+          ))}</ul>
+        </div>
+      )}
+    </div>
+  )
+}
+
 function Heat({ sel, setSel }) {
   const { dayDone, now } = useStore()
   let full = 0, td = 0, ta = 0
@@ -64,13 +110,13 @@ export default function Tasks({ sel, setSel }) {
         {D.tasks.map((x, k) => {
           const id = `d${i}_${k}`, on = !!S[id]
           return (
-            <li key={id}>
-              <label className={on ? 'on' : ''} style={{ '--c': KC[x.k] || 'var(--accent)', '--i': k }}>
+            <li key={id} className={'task' + (on ? ' on' : '')} style={{ '--c': KC[x.k] || 'var(--accent)', '--i': k }}>
+              <label>
                 <input type="checkbox" id={id} checked={on} onChange={(e) => toggle(id, e.target.checked)} />
                 <span className="ti">{x.ic}</span>
-                <span className="tt"><b><Bdi>{x.t}</Bdi></b><span><Bdi>{x.d}</Bdi></span></span>
-                <span className="tls">{x.l.map(([lb, url]) => <a key={url + lb} className="tl" href={url} target="_blank" rel="noopener"><Bdi>{lb}</Bdi> ↗</a>)}</span>
+                <b className="tn"><Bdi>{x.t}</Bdi></b>
               </label>
+              <Steps steps={x.s} alt={x.alt} />
             </li>
           )
         })}

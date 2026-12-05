@@ -256,18 +256,30 @@ h2.sec::after{content:"";display:block;height:3px;width:56px;margin-top:10px;bor
 .dayhead .dbar{width:120px;height:8px;border-radius:8px;background:var(--line);overflow:hidden}
 .dayhead .dbar i{display:block;height:100%;background:var(--accent);transition:width .5s cubic-bezier(.2,.8,.2,1)}
 .tasks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.tasks label{display:grid;grid-template-columns:22px 34px 1fr;align-items:center;gap:8px 10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;cursor:pointer;transition:background .25s,border-color .25s,transform .2s;animation:pop .4s both;animation-delay:calc(var(--i)*50ms)}
-.tasks label:hover{transform:translateX(-2px)}
+.tasks li.task{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:10px;transition:background .25s,border-color .25s;animation:pop .4s both;animation-delay:calc(var(--i)*50ms)}
+.tasks li.task.on{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.tasks label{display:grid;grid-template-columns:22px 34px 1fr;align-items:center;gap:10px;cursor:pointer}
 .tasks input{width:20px;height:20px;accent-color:var(--accent);margin:0}
 .tasks .ti{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:17px;background:color-mix(in srgb,var(--c) 15%,transparent)}
-.tasks .tt{display:grid;gap:2px}
-.tasks .tt b{font-size:15px}
-.tasks .tt span{font-size:13.5px;color:var(--muted)}
-.tasks .tls:empty{display:none}
-.tasks .tls{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-start;grid-column:3/-1;grid-row:2}
-.tasks a.tl{font-size:12.5px;font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap;padding:5px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
-.tasks label.on{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
-.tasks label.on .tt b{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--ink) 40%,transparent)}
+.tasks .tn{font-size:15.5px}
+.tasks li.task.on .tn{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--ink) 40%,transparent)}
+.tsteps{padding-inline-start:76px;display:grid;gap:8px;font-size:14px;line-height:1.7}
+.tsteps ol,.tsteps ul{margin:0;padding-inline-start:22px;display:grid;gap:6px}
+.tsteps ol li::marker{color:var(--c);font-weight:800}
+.tsteps ul li::marker{color:var(--muted)}
+.tsteps .st{display:list-item}
+.tsteps .st.one{display:block}
+.tsteps .stt{color:var(--ink)}
+.tsteps a.sa{color:var(--accent);font-weight:700;text-decoration:none}
+.tsteps a.sa:hover{text-decoration:underline}
+.tsteps .alt a.sa{color:var(--accent)}
+.tsteps .stn{display:block;font-size:13px;color:var(--muted)}
+.tsteps .sl{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tsteps .alt{border-top:1px dashed var(--line);padding-top:8px;display:grid;gap:4px}
+.tsteps .alth{font-size:13px;font-weight:700;color:var(--muted)}
+.tsteps .alt .stt{color:var(--muted)}
+.tasks a.tl{font-size:12.5px;font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap;padding:4px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+@media (max-width:640px){.tsteps{padding-inline-start:0}}
 .alldone{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,var(--accent-soft),color-mix(in srgb,var(--p2) 12%,transparent));animation:pop .5s both}
 .alldone b{font-family:var(--display);font-size:16px}
 .alldone .btn{margin-inline-start:auto;font-weight:700}
@@ -482,7 +494,7 @@ html,body{overflow-x:clip}
 @keyframes curp{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--gate) 70%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
 .tasks label input:checked{animation:tick .35s cubic-bezier(.2,1.6,.4,1)}
 @keyframes tick{40%{transform:scale(1.35)}}
-.tasks label.on .tt b{transition:color .3s}
+.tasks .tn{transition:color .3s}
 .celebrate{position:fixed;inset:0;pointer-events:none;z-index:70;display:grid;place-items:center}
 .celebrate b{font-family:var(--display);font-size:clamp(28px,6vw,54px);color:var(--accent);text-shadow:0 6px 30px color-mix(in srgb,var(--accent) 40%,transparent);animation:cel 1.8s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes cel{0%{transform:scale(.4);opacity:0}25%{transform:scale(1.08);opacity:1}70%{transform:scale(1);opacity:1}100%{transform:translateY(-30px);opacity:0}}
