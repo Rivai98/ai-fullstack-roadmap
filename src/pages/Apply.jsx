@@ -5,9 +5,9 @@ import Bdi from '../components/Bdi.jsx'
 import { SecTitle } from '../components/Layout.jsx'
 
 const STEPS = [
-  ['من النهارده لأسبوع 12', '2 طلب جودة كل يوم (حوالي 12 في الأسبوع)', 'وظايف Full Stack أو Frontend أو React Native مناسبة لخبرتك في زون نت. CV مناسب + سطرين للشركة + follow-up بعد 7 أيام. الأولوية: مصر، وبعدها الخليج.', 1, 12],
-  ['من أسبوع 13', '3 طلبات جودة كل يوم (حوالي 18 في الأسبوع)', 'ShipOps منشور: لينكه في كل طلب + referral + بوست LinkedIn كل أسبوع. وضيف وظايف remote (LinkedIn وWellfound وRemoteOK).', 13, 21],
-  ['من أسبوع 22', 'نفس العدد + Manhaj', 'مشروعين منشورين. ركّز على وظايف AI Full Stack في الخليج وremote عالمي، وmock interviews بالإنجليزي.', 22, 26],
+  ['من النهارده لأسبوع 12', 'خفيف: 2 طلب جودة كل يوم (حوالي 12 في الأسبوع)', 'وظايف Full Stack أو Frontend (React) مناسبة لخبرتك في زون نت. لو فيها React Native جنب الويب عادي، بس مش وظايف موبايل بس. CV مناسب + سطرين + follow-up بعد 7 أيام. الأولوية: مصر، وبعدها الخليج.', 1, 12],
+  ['من أسبوع 13', 'الجد: 3 طلبات جودة كل يوم (حوالي 18 في الأسبوع)', 'ShipOps منشور: لينكه في كل طلب + referral. بوست LinkedIn كل أسبوع، وبوست عند كل بوابة.', 13, 17],
+  ['من أسبوع 18', 'الجد + AI وremote', 'ShipOps AI منشور: ضيف وظايف AI Full Stack وremote عالمي (LinkedIn وWellfound وRemoteOK)، ومن أسبوع 22 لينك Manhaj كمان.', 18, 26],
 ]
 
 export default function Apply() {

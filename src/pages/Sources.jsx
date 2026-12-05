@@ -17,6 +17,7 @@ const LIB = [
   ['Docker + Redis + BullMQ docs', 'https://docs.docker.com/get-started/', 'عمق الباك إند', 'Dockerfile وCompose، والكاش بـ Redis، والـqueues بـ retries.'],
   ['System Design Primer', 'https://github.com/donnemartin/system-design-primer', 'أسبوعين System Design', 'Scaling وCaching وQueues وReplication، وأسئلة شائعة.'],
   ['YouGlish', 'https://youglish.com/', 'English', 'نطق الكلمات التقنية من فيديوهات حقيقية.'],
+  ['HelloTalk وTandem', 'https://www.hellotalk.com/', 'English مع ناس', 'تبادل لغات ببلاش: محادثة كل جمعة مع حد بيتعلم عربي. أو tutor لو حابب.'],
   ['LeetCode وCodeforces وNeetCode', 'https://neetcode.io/roadmap', 'تمرين إضافي', 'مسألة على نفس موضوع اليوم لو فاضل وقت. مش لازم تمشي بالترتيب.'],
   ['roadmap.sh', 'https://roadmap.sh/full-stack', 'خريطة', 'نقط التفتيش (Static ← Interactivity ← CRUD ← Deployment ← CI/CD) ومواضيع الـAI Engineer.'],
 ]

@@ -34,13 +34,14 @@ for k in range(144):
         slots.append(steps[si]); si += 1
 assert si == 108
 
-ENG = ['اقرا مقال تقني قصير بصوت عالي، واكتب ملخصه في 5 سطور بالإنجليزي.',
-       'اشرح درس النهارده بالإنجليزي في دقيقتين وسجّل نفسك. اسمع التسجيل وصلّح 3 حاجات.',
-       'جاوب سؤال انترفيو واحد بصوتك بالإنجليزي (مثلاً: Tell me about yourself، أو اشرح ShipOps).',
-       'اكتب الـcommit messages والـREADME بتاع النهارده بالإنجليزي، وشوف نطق 5 كلمات تقنية في YouGlish.',
-       'اتفرج على فيديو تقني 10 دقايق بالإنجليزي من غير ترجمة، ولخّصه بصوتك.',
-       'اشرح اللي بنيته الأسبوع ده بالإنجليزي في 3 دقايق، كأنه انترفيو.']
-ENG_INT = 'جاوب سؤالين انترفيو بالإنجليزي بصوتك وسجّل نفسك، وصلّح الإجابة الأضعف.'
+ENG = ['محادثة صوتية 15 د مع AI (ChatGPT أو Claude): خليه يعملك انترفيو قصير ويصحّح غلطك. وبعدها سجّل نفسك 5 دقايق بتلخّص الأسبوع اللي فات.',
+       'اشرح درس النهارده بالإنجليزي في دقيقتين وسجّل نفسك، وبعدها 15 د محادثة صوتية مع AI عن نفس الموضوع.',
+       'جاوب سؤال انترفيو واحد بصوتك (Tell me about yourself، أو اشرح ShipOps) وسجّل نفسك، وبعدها 15 د محادثة صوتية مع AI.',
+       'اكتب الـcommit messages والـREADME بتاع النهارده بالإنجليزي، وشوف نطق 5 كلمات تقنية في YouGlish وقولها بصوت عالي.',
+       'محادثة صوتية 15 د مع AI عن اللي بنيته النهارده، واطلب منه يصحّح النطق والجمل. وسجّل نفسك دقيقتين.',
+       'اشرح اللي بنيته الأسبوع ده بالإنجليزي في 3 دقايق كأنه انترفيو، وسجّل نفسك واسمع التسجيل.']
+ENG_INT = 'جاوب 3 أسئلة انترفيو بالإنجليزي بصوتك وسجّل نفسك، و15 د محادثة صوتية مع AI يسألك أسئلة متابعة، وصلّح الإجابة الأضعف.'
+ENG_FRI = 'محادثة مع إنسان 30 د: HelloTalk أو Tandem أو tutor. لو ما لقيتش حد، محادثة صوتية مع AI وسجّل نفسك.'
 PRIO = 'الأولوية: مصر، وبعدها الخليج، وبعدها remote عالمي.'
 
 days, weeks, ci = [], [], 0
@@ -51,11 +52,16 @@ for w in WEEKS:
     if not buf: ci += 1
     dsa_topic = ('مراجعة: مسايل قديمة' if buf else ' ← '.join(dict.fromkeys(t for t, _ in wslots)))
     probs = [list(x[3]) for _, x in wslots if x[3]]
-    late = n >= 13
-    if late:
-        apply_t, apply_d = 'التقديم (45 د)', '3 طلبات جودة + follow-up للطلبات القديمة. لينك ShipOps' + (' وManhaj' if n >= 22 else '') + ' في كل طلب. ' + PRIO
+    ROLES = 'وظايف Full Stack أو Frontend (React). لو فيها React Native جنب الويب عادي، بس مش وظايف موبايل بس.'
+    if n >= 23:
+        apply_t, apply_d = 'التقديم (30 د)', '2 طلب جودة + follow-up. ' + ROLES + ' ووظايف AI Full Stack وremote. لينك ShipOps وManhaj في كل طلب. ' + PRIO
+    elif n >= 18:
+        apply_t, apply_d = 'التقديم (45 د)', '3 طلبات جودة + follow-up. ' + ROLES + ' ومن الأسبوع ده كمان وظايف AI Full Stack وremote. لينك ShipOps' + (' وManhaj' if n >= 22 else '') + ' في كل طلب. ' + PRIO
+    elif n >= 13:
+        apply_t, apply_d = 'التقديم (45 د)', 'التقديم الجد: 3 طلبات جودة + follow-up. ' + ROLES + ' لينك ShipOps في كل طلب. ' + PRIO
     else:
-        apply_t, apply_d = 'التقديم (30 د)', '2 طلب جودة: وظيفة Full Stack أو Frontend أو React Native مناسبة لخبرتك، وCV مناسب، وسطرين مخصوصين. ' + PRIO
+        apply_t, apply_d = 'التقديم (30 د)', '2 طلب جودة: ' + ROLES + ' CV مناسب وسطرين مخصوصين. ' + PRIO
+    eng_t = 'English (45 د)' if n >= 23 else 'English (30 د)'
     wi = 0
     for k in range(7):
         date = ws + dt.timedelta(days=k); i = (date - START).days + 1
@@ -65,8 +71,8 @@ for w in WEEKS:
              dict(ic='🔄',k='review',t='مراجعة الأسبوع (30 د)',d='4 أسئلة في Weekly Reviews: إيه اشتغل؟ قدّمت على كام؟ إيه وقّفني؟ إيه التعديل الجاي؟',l=[['Weekly Reviews',REVIEWS],['ملاحظاتي',NOTES]]),
              dict(ic='🧪',k='test',t='اختبار الأسبوع من غير AI (45 د)',d=w['test'],l=[]),
              dict(ic='📚',k='catch',t='كمّل اللي فاضل (ساعة)',d='أي مهمة فاضلة من الأسبوع. مفيش؟ اسمع أصعب درس من مصدر بديل.',l=[]),
-             dict(ic='🗣️',k='english',t='English (30 د)',d='اتكلم 5 دقايق عن أسبوعك بالإنجليزي وسجّل نفسك، أو mock قصير مع حد.',l=[['YouGlish',YOUGLISH]]),
-             dict(ic='📨',k='apply',t='التقديم (30 د)',d='follow-up على طلبات الأسبوع، وطلب جودة واحد.',l=[['موقع الوظايف',JOBS]]),
+             dict(ic='🗣️',k='english',t='English (30 د)',d=ENG_FRI,l=[['HelloTalk','https://www.hellotalk.com/'],['Tandem','https://www.tandem.net/']]),
+             dict(ic='📨',k='apply',t='التقديم (30 د)',d='follow-up على طلبات الأسبوع، وطلب جودة واحد.' + (' واكتب بوست LinkedIn الأسبوعي: حاجة اتعلمتها أو بنيتها الأسبوع ده.' if n >= 12 else ''),l=[['موقع الوظايف',JOBS]]),
             ]
             days.append(dict(base, kind='light', gate=False, topic=f'مراجعة الأسبوع {n}', title=f'{base["dn"]} · مراجعة الأسبوع {n}', tasks=tasks))
             continue
@@ -91,8 +97,8 @@ for w in WEEKS:
           dict(ic='📘',k='learn',t=(f'الدرس: راجع أصعب درس (ساعة ونص)' if buf else f'الدرس: {x["ltitle"]} (ساعة ونص)'),d=ld,l=[[a[0],a[1]] for a in src]),
           dict(ic='🚪' if gate else '🛠️',k='build',t=btitle+(' (3 ساعات)' if deep else ' (ساعة ونص)'),d=x['bdesc'],l=[]),
           dsa_task,
-          dict(ic='🗣️',k='english',t='English (30 د)',d=eng,l=[['YouGlish',YOUGLISH]]),
-          dict(ic='📨',k='apply',t=apply_t,d=apply_d,l=[['موقع الوظايف',JOBS]]),
+          dict(ic='🗣️',k='english',t=eng_t,d=eng,l=[['YouGlish',YOUGLISH]]),
+          dict(ic='📨',k='apply',t=apply_t,d=apply_d + (' والنهارده بوابة: اكتب بوست LinkedIn عن اللي خلّصته بلينك وصورة.' if gate else ''),l=[['موقع الوظايف',JOBS]]),
           dict(ic='✍️',k='log',t='التسجيل (15 د)',d='ملاحظة في ملاحظاتي + commit + سطر في سجل الإنجازات.',l=[['ملاحظاتي',NOTES],['سجل الإنجازات',BRAG]]),
         ]
         days.append(dict(base, kind='work', gate=gate, deep=deep, topic=x['topic'], title=f'{base["dn"]} · {x["topic"]}', lesson=x['ltitle'], build=x['btitle'], tasks=tasks))
