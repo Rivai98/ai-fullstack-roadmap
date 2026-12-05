@@ -43,4 +43,4 @@ export function getNow() {
 }
 
 // Colors for task kinds (same as the old site)
-export const KC = { learn: 'var(--buf)', build: 'var(--p1)', dsa: 'var(--p2)', apply: 'var(--gate)', log: 'var(--accent)', review: 'var(--p2)', test: 'var(--int)', catch: 'var(--prep)' }
+export const KC = { english: 'var(--int)', learn: 'var(--buf)', build: 'var(--p1)', dsa: 'var(--p2)', apply: 'var(--gate)', log: 'var(--accent)', review: 'var(--p2)', test: 'var(--int)', catch: 'var(--prep)' }

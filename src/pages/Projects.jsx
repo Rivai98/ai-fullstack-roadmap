@@ -6,11 +6,11 @@ import { SecTitle } from '../components/Layout.jsx'
 const g = (t) => W.find((w) => w.gate === t)
 const IC = { Frontend: '🖥️', Backend: '⚙️', Database: '🗄️', AI: '🤖', Infra: '🚀' }
 const PR = [
-  { n: 'ShipOps AI', ic: '🚚', w: 'أسابيع 1–14', c: 'var(--p1)', gate: g('بوابة ShipOps AI'),
+  { n: 'ShipOps AI', ic: '🚚', w: 'أسابيع 1–17', c: 'var(--p1)', gate: g('بوابة ShipOps AI'),
     idea: 'شركة شحن تجريبية: المندوب بيحدّث الشحنة من موبايله، والمشرف بيسأل AI Agent ليه الشحنة اتأخرت ويوزّع الشغل. بيبدأ صفحة JavaScript بسيطة ويكبر لحد product كامل.',
     L: [['Frontend', ['JavaScript', 'React', 'Next.js', 'Tailwind']], ['Backend', ['Node', 'Express', 'TypeScript', 'Auth']], ['Database', ['PostgreSQL', 'Drizzle']], ['AI', ['AI SDK', 'Agent', 'MCP', 'Evals']], ['Infra', ['Docker', 'GitHub Actions', 'Render + Vercel']]],
     items: ['لينك شغال', 'فيديو دقيقتين', 'README بالمعمارية والـevals'] },
-  { n: 'Manhaj RAG', ic: '📚', w: 'أسابيع 14–16', c: 'var(--p2)', gate: g('بوابة Manhaj'),
+  { n: 'Manhaj RAG', ic: '📚', w: 'أسابيع 19–21 (FastAPI + RAG)', c: 'var(--p2)', gate: g('بوابة Manhaj'),
     idea: 'مساعد عربي/إنجليزي بيجاوب من المناهج بالمصدر، ومعاه evals بأرقام حقيقية.',
     L: [['Frontend', ['Next.js', 'Streaming chat']], ['Backend', ['TypeScript', 'Background jobs']], ['Database', ['PostgreSQL', 'pgvector']], ['AI', ['Embeddings', 'Hybrid search', 'Evals']], ['Infra', ['Tracing', 'CI']]],
     items: ['لينك شغال', 'Eval report', 'فيديو ديمو'] },
@@ -29,7 +29,7 @@ export default function Projects() {
     <section id="projects-sec" data-nav="المشاريع" className="card" style={{ display: 'grid', gap: 16 }}>
       <div style={{ display: 'grid', gap: 4 }}>
         <SecTitle n={4}>المشاريع</SecTitle>
-        <p className="muted" style={{ fontSize: 14 }}>مشروعين أساسيين عميقين أحسن من كتير سطحيين: ShipOps بيكبر معاك من أسبوع 1 لأسبوع 14، وManhaj من أسبوع 14 لأسبوع 16. وفيه مشروعين اختياريين بعد ما الخطة تخلص: Job Copilot وسيستم القطر، لو لسه ما اشتغلتش أو حابب تقوّي الـCV أكتر.</p>
+        <p className="muted" style={{ fontSize: 14 }}>مشروعين أساسيين عميقين أحسن من كتير سطحيين: ShipOps بيكبر معاك من أسبوع 1 لأسبوع 17، وManhaj من أسبوع 19 لأسبوع 21 (Python + FastAPI + RAG). وفيه مشروعين اختياريين بعد ما الخطة تخلص: Job Copilot وسيستم القطر، لو لسه ما اشتغلتش أو حابب تقوّي الـCV أكتر.</p>
       </div>
       <div className="projgrid four">
         {PR.map((p) => (

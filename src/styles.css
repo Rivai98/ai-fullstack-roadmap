@@ -492,11 +492,11 @@ html,body{overflow-x:clip}
 @keyframes float{50%{transform:translateY(-4px)}}
 @media (prefers-reduced-motion: reduce){.hero::before,.hero::after,.now::before{display:none}.stg{opacity:1;transform:none}}
 
-.track{grid-template-columns:repeat(18,minmax(64px,1fr));min-width:1180px}
-.bands{grid-template-columns:repeat(18,minmax(64px,1fr));min-width:1180px}
-.heat{grid-template-columns:repeat(18,1fr);gap:4px}
+.track{grid-template-columns:repeat(26,minmax(64px,1fr));min-width:1700px}
+.bands{grid-template-columns:repeat(26,minmax(64px,1fr));min-width:1700px}
+.heat{grid-template-columns:repeat(26,1fr);gap:3px}
 .dsa{grid-template-columns:repeat(6,1fr)}
-@media (max-width:760px){.heat{overflow-x:auto;grid-template-columns:repeat(18,minmax(18px,1fr))}.dsa{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.heat{overflow-x:auto;grid-template-columns:repeat(26,minmax(18px,1fr))}.dsa{grid-template-columns:repeat(2,1fr)}}
 a.btn{text-decoration:none;color:var(--ink,inherit);display:inline-flex;align-items:center}
 a.btn.primary{color:var(--surface)}
 a.chip{text-decoration:none;color:inherit}

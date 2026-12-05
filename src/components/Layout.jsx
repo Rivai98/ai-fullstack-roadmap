@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
-import { JOBS_URL } from '../lib/plan'
+import { JOBS_URL, NW } from '../lib/plan'
 import { useStore } from '../lib/store.jsx'
 import { globalFx, pageMotion } from '../lib/fx'
 
@@ -60,7 +60,7 @@ export default function Layout({ children }) {
       <div className="progress" aria-hidden="true"><i ref={prog} /></div>
       <nav className="topnav" aria-label="صفحات الموقع">
         <div className="nav-in">
-          <span className="brand">AI Full-Stack | 18 أسبوع</span>
+          <span className="brand">AI Full-Stack | {NW} أسبوع</span>
           <div className="pills" ref={pills}>
             <span className="ind" ref={ind} />
             {NAV.map((l) => <NavLink key={l.to} to={l.to} className={() => (isOn(l) ? 'on' : '')}>{l.label}</NavLink>)}
