@@ -17,8 +17,8 @@ export default function Rules() {
         <SecTitle n={8}>البوابات</SecTitle>
         <div className="rules">
           {gates.map((g) => {
-            const t = DAYS.find((x) => x.date === g.end)?.tasks.find((x) => x.k === 'build')
-            return <div key={g.n} className="rule"><span className="when">{g.gate}<br /><small className="muted">{fmtD(g.end)}</small></span><span><Bdi>{t ? t.d : ''}</Bdi></span></div>
+            const t = DAYS.find((x) => x.date === g.gdate)?.tasks.find((x) => x.k === 'build')
+            return <div key={g.n} className="rule"><span className="when">{g.gate}<br /><small className="muted">{fmtD(g.gdate)}</small></span><span><Bdi>{t ? t.d : ''}</Bdi></span></div>
           })}
         </div>
       </div>

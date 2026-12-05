@@ -42,9 +42,9 @@ function Now() {
       <div className="stats">
         <div className="stat"><b className="num">{dayIdx}</b><span>اليوم من {TOTAL}</span></div>
         <div className="stat"><b className="num">{Math.max(0, TOTAL - dayIdx)}</b><span>يوم فاضل</span></div>
-        <div className="stat"><b className="num">{daysUntil(ng.end)}</b><span>يوم لـ{ng.gate}</span></div>
+        <div className="stat"><b className="num">{daysUntil(ng.gdate)}</b><span>يوم لـ{ng.gate}</span></div>
       </div>
-      <div className="pill gate" style={{ justifySelf: 'start' }}>{ng.gate}: {fmtD(ng.end)}</div>
+      <div className="pill gate" style={{ justifySelf: 'start' }}>{ng.gate}: {fmtD(ng.gdate)}</div>
     </div>
   )
 }

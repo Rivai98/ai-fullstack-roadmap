@@ -46,6 +46,9 @@ for w in WEEKS:
           dict(ic='✍️',k='log',t='التسجيل (20 د)',d='ملاحظة في ملاحظاتي + commit + سطر في سجل الإنجازات.',l=[['ملاحظاتي',NOTES],['سجل الإنجازات',BRAG]]),
         ]
         days.append(dict(base, kind='work', gate=gate, topic=x['topic'], title=f'{base["dn"]} · {x["topic"]}', lesson=x['ltitle'], build=x['btitle'], tasks=tasks))
+for wk in weeks:
+    gd=[d['date'] for d in days if d['w']==wk['n'] and d['gate']]
+    wk['gdate']=gd[0] if gd else wk['end']  # the gate day itself (Thursday), not the week end
 plan=dict(start=START.isoformat(), end=days[-1]['date'], total=len(days), phases=PH, weeks=weeks, days=days)
 json.dump(plan, open('../src/data/plan.json','w',encoding='utf8'), ensure_ascii=False, indent=0)
 print(len(days), days[0]['title'], '|', days[-1]['title'])

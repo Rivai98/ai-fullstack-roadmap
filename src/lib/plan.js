@@ -38,7 +38,7 @@ export function getNow() {
   const dayIdx = Math.max(0, Math.min(TOTAL, rawIdx))
   const cur = rawIdx < 1 ? 0 : rawIdx > TOTAL ? NW + 1 : Math.ceil(rawIdx / 7)
   const daysUntil = (iso) => Math.max(0, Math.round((utc(iso) - today) / DAY))
-  const nextGate = gates.find((g) => utc(g.end) >= today) || gates[gates.length - 1]
+  const nextGate = gates.find((g) => utc(g.gdate) >= today) || gates[gates.length - 1]
   return { todayStr, rawIdx, dayIdx, cur, daysUntil, nextGate, curWeek: Math.min(Math.max(cur, 1), NW), firstDay: Math.max(1, Math.min(TOTAL, dayIdx || 1)) }
 }
 

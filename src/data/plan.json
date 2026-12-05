@@ -78,7 +78,8 @@
 "Find Winner on a Tic Tac Toe Game",
 "https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/"
 ]
-]
+],
+"gdate": "2026-12-11"
 },
 {
 "n": 2,
@@ -133,7 +134,8 @@
 "Reverse String",
 "https://leetcode.com/problems/reverse-string/"
 ]
-]
+],
+"gdate": "2026-12-18"
 },
 {
 "n": 3,
@@ -188,7 +190,8 @@
 "Beautiful Matrix (Codeforces)",
 "https://codeforces.com/problemset/problem/263/A"
 ]
-]
+],
+"gdate": "2026-12-24"
 },
 {
 "n": 4,
@@ -245,7 +248,8 @@
 "Top K Frequent Elements",
 "https://leetcode.com/problems/top-k-frequent-elements/"
 ]
-]
+],
+"gdate": "2027-01-01"
 },
 {
 "n": 5,
@@ -303,7 +307,8 @@
 "Anton and Danik (Codeforces)",
 "https://codeforces.com/problemset/problem/734/A"
 ]
-]
+],
+"gdate": "2027-01-08"
 },
 {
 "n": 6,
@@ -362,7 +367,8 @@
 "Implement Stack using Queues",
 "https://leetcode.com/problems/implement-stack-using-queues/"
 ]
-]
+],
+"gdate": "2027-01-14"
 },
 {
 "n": 7,
@@ -413,7 +419,8 @@
 "Design Linked List",
 "https://leetcode.com/problems/design-linked-list/"
 ]
-]
+],
+"gdate": "2027-01-22"
 },
 {
 "n": 8,
@@ -462,7 +469,8 @@
 "Merge Sorted Array",
 "https://leetcode.com/problems/merge-sorted-array/"
 ]
-]
+],
+"gdate": "2027-01-29"
 },
 {
 "n": 9,
@@ -517,7 +525,8 @@
 "Merge Two Sorted Lists",
 "https://leetcode.com/problems/merge-two-sorted-lists/"
 ]
-]
+],
+"gdate": "2027-02-05"
 },
 {
 "n": 10,
@@ -573,7 +582,8 @@
 "Reorder List",
 "https://leetcode.com/problems/reorder-list/"
 ]
-]
+],
+"gdate": "2027-02-11"
 },
 {
 "n": 11,
@@ -629,7 +639,8 @@
 "Design Circular Deque",
 "https://leetcode.com/problems/design-circular-deque/"
 ]
-]
+],
+"gdate": "2027-02-19"
 },
 {
 "n": 12,
@@ -686,7 +697,8 @@
 "Diameter of Binary Tree",
 "https://leetcode.com/problems/diameter-of-binary-tree/"
 ]
-]
+],
+"gdate": "2027-02-26"
 },
 {
 "n": 13,
@@ -741,7 +753,8 @@
 "Kth Largest Element in an Array",
 "https://leetcode.com/problems/kth-largest-element-in-an-array/"
 ]
-]
+],
+"gdate": "2027-03-04"
 },
 {
 "n": 14,
@@ -794,7 +807,8 @@
 "Longest Consecutive Sequence",
 "https://leetcode.com/problems/longest-consecutive-sequence/"
 ]
-]
+],
+"gdate": "2027-03-12"
 },
 {
 "n": 15,
@@ -849,7 +863,8 @@
 "Find Right Interval",
 "https://leetcode.com/problems/find-right-interval/"
 ]
-]
+],
+"gdate": "2027-03-19"
 },
 {
 "n": 16,
@@ -904,7 +919,8 @@
 "Max Area of Island",
 "https://leetcode.com/problems/max-area-of-island/"
 ]
-]
+],
+"gdate": "2027-03-25"
 },
 {
 "n": 17,
@@ -958,7 +974,8 @@
 "Permutations",
 "https://leetcode.com/problems/permutations/"
 ]
-]
+],
+"gdate": "2027-04-02"
 },
 {
 "n": 18,
@@ -1013,7 +1030,8 @@
 "Merge k Sorted Lists",
 "https://leetcode.com/problems/merge-k-sorted-lists/"
 ]
-]
+],
+"gdate": "2027-04-08"
 }
 ],
 "days": [
