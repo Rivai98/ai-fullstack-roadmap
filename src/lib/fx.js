@@ -55,7 +55,7 @@ export function countUp(root) {
 }
 
 const GLOW = '.card,.pc,.step,.v,.rule,.dsa > div,.method > div'
-const KIDS = '.pc,.step,.v,.rule,.dsa > div,.method > div,.sched > li,table.comp tbody tr,.tasks > li,.checks > li,.chips .chip'
+const KIDS = '.pc,.step,.v,.rule,.dsa > div,.method > div,.sched > li,table.comp tbody tr,.tasks > li,.checks > li,.chips .chip,.fl-tpl,.fl-st'
 
 // Per-page: spotlight class, section reveal, staggered children. Returns cleanup.
 export function pageMotion(root) {

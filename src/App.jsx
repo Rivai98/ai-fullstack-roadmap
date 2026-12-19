@@ -9,6 +9,7 @@ import Sources from './pages/Sources.jsx'
 import Apply from './pages/Apply.jsx'
 import Dsa from './pages/Dsa.jsx'
 import Rules from './pages/Rules.jsx'
+import Freelance from './pages/Freelance.jsx'
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
           <Route path="/apply" element={<Apply />} />
           <Route path="/dsa" element={<Dsa />} />
           <Route path="/rules" element={<Rules />} />
+          <Route path="/freelance" element={<Freelance />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>

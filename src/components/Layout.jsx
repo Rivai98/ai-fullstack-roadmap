@@ -13,6 +13,7 @@ export const NAV = [
   { to: '/apply', label: 'التقديم' },
   { to: '/dsa', label: 'DSA' },
   { to: '/rules', label: 'القواعد' },
+  { to: '/freelance', label: 'الفريلانس' },
 ]
 
 export default function Layout({ children }) {
