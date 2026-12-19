@@ -579,3 +579,48 @@ a.chip{text-decoration:none;color:inherit}
 @media (prefers-reduced-motion:reduce){
   .fl-orbit,.fl-orbit span,.fl-st.live .fl-dot{animation:none}
 }
+
+/* Freelance: services by date */
+.fl-cat{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+.fl-grp{display:grid;gap:10px;align-content:start;padding:14px 16px;border-radius:14px;border:1px solid var(--line);border-top:4px solid var(--c);background:var(--surface)}
+.fl-grp-h{display:flex;align-items:center;gap:10px}
+.fl-grp-h b{font-family:var(--display);font-size:15px;color:var(--c)}
+.fl-gic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:18px;background:color-mix(in srgb,var(--c) 14%,transparent)}
+.fl-grp ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.fl-grp li{display:grid;gap:3px;padding:10px 12px;border-radius:10px;background:var(--bg);border:1px solid transparent;transition:border-color .25s,transform .25s}
+.fl-grp li:hover{transform:translateX(-2px);border-color:color-mix(in srgb,var(--c) 40%,transparent)}
+.fl-grp li.open{background:var(--accent-soft)}
+.fl-sv{font-weight:700;font-size:14.5px}
+.fl-pf{font-size:12.5px;color:var(--muted)}
+.fl-chip{justify-self:start;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--line);color:var(--muted)}
+.fl-chip.on{background:var(--accent);color:var(--surface)}
+
+/* Freelance: AI agent flow */
+.fl-flow{display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative;padding:8px 0}
+.fl-node{position:relative;display:grid;justify-items:center;text-align:center;gap:4px;padding:0 6px;animation:pop .5s both;animation-delay:calc(var(--i)*120ms)}
+.fl-node::after{content:"";position:absolute;top:26px;inset-inline-start:calc(50% + 30px);width:calc(100% - 60px);height:3px;border-radius:3px;background:repeating-linear-gradient(90deg,var(--accent) 0 8px,transparent 8px 16px);background-size:32px 3px;animation:flwire 1s linear infinite;opacity:.8}
+.fl-node:last-child::after{display:none}
+@keyframes flwire{to{background-position:-32px 0}}
+.fl-nic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:24px;background:var(--surface);border:2px solid var(--accent);box-shadow:0 6px 18px color-mix(in srgb,var(--accent) 18%,transparent);animation:bob 3s ease-in-out infinite;animation-delay:calc(var(--i)*.25s)}
+.fl-node:nth-child(4) .fl-nic{border-color:var(--p3)}
+.fl-node:nth-child(5) .fl-nic{border-color:var(--p2)}
+.fl-node:last-child .fl-nic{border-color:var(--gate)}
+.fl-node b{font-size:13.5px}
+.fl-node small{font-size:12px;color:var(--muted);line-height:1.5}
+.fl-agrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.fl-at{display:grid;gap:4px;padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);transition:transform .25s,border-color .25s}
+.fl-at:hover{transform:translateY(-3px);border-color:var(--accent)}
+.fl-at span{font-size:22px}
+.fl-at b{font-family:var(--display);font-size:15px}
+.fl-at small{font-size:13px;color:var(--muted);line-height:1.6}
+.fl-build{margin:0;padding-inline-start:22px;display:grid;gap:8px;font-size:14px;line-height:1.7}
+.fl-build li::marker{color:var(--p3);font-weight:800}
+.fl-build li.past{opacity:.6}
+.fl-sell{margin:0;padding-inline-start:20px;display:grid;gap:6px;font-size:14px;line-height:1.7}
+.fl-sell li::marker{color:var(--accent)}
+@media (max-width:760px){
+  .fl-flow{grid-template-columns:1fr 1fr 1fr;row-gap:18px}
+  .fl-node::after{display:none}
+  .fl-agrid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){.fl-node::after,.fl-nic{animation:none}}

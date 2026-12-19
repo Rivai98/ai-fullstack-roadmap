@@ -58,6 +58,7 @@ const STAGES = [
     show: 'ShipOps AI: الـagent والـevals في الفيديو',
     steps: [
       'خدمة: إضافة شات AI جوه موقع أو تطبيق موجود.',
+      'خدمة: AI Agent للبيزنس بأدوات، زي حجز ميعاد أو متابعة طلب (تفاصيله في قسم AI Agent تحت).',
       'خدمة: تلخيص أو استخراج بيانات من نصوص بـ structured output.',
       'وضّح للعميل التكلفة الشهرية للـAI API قبل ما تبدأ.',
     ],
@@ -68,6 +69,7 @@ const STAGES = [
     show: 'Manhaj: لينك + eval report بالأرقام',
     steps: [
       'خدمة: مساعد بيجاوب من ملفات الشركة (PDF) بالمصدر، بالعربي والإنجليزي.',
+      'اعمل demo لـ AI Agent كامل على عيادة وهمية، وحطه أول حاجة في معرض أعمالك.',
       'الأسبوع 22 احتياطي: ممكن تدي الفريلانس فيه لحد 10 ساعات.',
       'بعد 4 يونيو: لو لسه ما اشتغلتش، زوّد وقت الفريلانس.',
     ],
@@ -111,6 +113,81 @@ const SERVICES = [
   'هصلّح مشكلة في تطبيق Flutter',
   'هربط تطبيقك بـ Firebase: تسجيل دخول أو إشعارات',
 ]
+
+
+// Services by date. from = first day you can sell it (a gate day or the day the skill is done in the plan).
+const CATALOG = [
+  { ic: '📱', c: 'var(--p2)', when: 'متاحة دلوقتي', items: [
+    ['رفع تطبيق Flutter أو React Native على Google Play', '2026-12-05', 'إنك بترفع تطبيقات زون نت'],
+    ['تصليح bug أو إضافة شاشة في تطبيق Flutter', '2026-12-05', 'Flutter من AMIT'],
+    ['ربط Firebase: تسجيل دخول أو إشعارات', '2026-12-05', 'Firebase من AMIT'],
+    ['صفحة هبوط responsive بـ HTML وCSS وJavaScript', '2026-12-15', 'ShipOps v0.2 منشور'],
+  ] },
+  { ic: '🟨', c: 'var(--gate)', when: 'بعد بوابة الرجوع · 24 ديسمبر', items: [
+    ['تصليح bugs في JavaScript', '2026-12-24', 'بوابة الرجوع'],
+    ['تحويل مشروع JavaScript صغير لـ TypeScript', '2027-01-01', 'أسبوع TypeScript بعمق'],
+  ] },
+  { ic: '🖥️', c: 'var(--p1)', when: 'بعد بوابة الباك إند · 28 يناير', items: [
+    ['REST API بـ Node.js وExpress وPostgres', '2027-01-28', 'ShipOps API منشور'],
+    ['تسجيل دخول وصلاحيات (JWT) لـ API موجود', '2027-01-28', 'ShipOps API'],
+    ['Docker لمشروع Node', '2027-01-28', 'Dockerfile وCompose في ShipOps'],
+  ] },
+  { ic: '⚛️', c: 'var(--accent)', when: 'بعد بوابة جاهز للتقديم · 25 فبراير', items: [
+    ['لوحة تحكم بـ React أو Next.js', '2027-02-25', 'ShipOps كامل'],
+    ['تطبيق ويب كامل: تسجيل دخول + قاعدة بيانات + CRUD', '2027-02-25', 'ShipOps كامل'],
+    ['نشر موقع على Vercel مع CI', '2027-02-25', 'ShipOps CI'],
+  ] },
+  { ic: '🤖', c: 'var(--p3)', when: 'بعد بوابة ShipOps AI · 1 أبريل', items: [
+    ['شات AI جوه موقع بيرد على أسئلة ثابتة', '2027-04-01', 'شات ShipOps AI'],
+    ['AI Agent للبيزنس بأدوات: حجز أو متابعة طلب، بتأكيد إنسان', '2027-04-01', 'ShipOps Agent'],
+    ['استخراج بيانات من نصوص (structured output)', '2027-04-01', 'بحث ShipOps الذكي'],
+    ['MCP server لأداة شركة', '2027-04-01', 'ShipOps MCP'],
+  ] },
+  { ic: '📚', c: 'var(--buf)', when: 'بعد بوابة Manhaj · 29 أبريل', items: [
+    ['AI Agent بيجاوب من ملفات الشركة بالمصدر (RAG)', '2027-04-29', 'Manhaj منشور'],
+    ['تقييم بوت موجود بالأرقام (evals)', '2027-04-29', 'eval report بتاع Manhaj'],
+  ] },
+]
+
+const FLOW = [
+  ['👤', 'زائر الموقع', 'بيكتب سؤال'],
+  ['💬', 'شات في الموقع', 'widget صغير'],
+  ['🛡️', 'الـAPI بتاعك', 'حماية وحدود وتكلفة'],
+  ['🧠', 'الـLLM', 'بيفهم ويقرر'],
+  ['🧰', 'الأدوات والمعرفة', 'حجز · طلبات · ملفات الشركة'],
+  ['🙋', 'إنسان', 'لو مش متأكد أو فيه فلوس'],
+]
+
+const AGENT_TYPES = [
+  ['🦷', 'عيادة أو مركز', 'يرد على الأسئلة ويحجز ميعاد بعد ما المريض يأكد.'],
+  ['🛒', 'متجر', 'يتابع حالة الطلب ويرد على أسئلة المنتجات والشحن.'],
+  ['🏢', 'شركة', 'يجاوب الموظفين أو العملاء من ملفات الشركة بالمصدر.'],
+  ['📇', 'مبيعات', 'يجمع بيانات العميل المهتم ويبعتها لفريق المبيعات.'],
+]
+
+const AGENT_BUILD = [
+  ['2027-03-06', 'الأسبوع 14', 'أول طلب AI وstreaming وstructured output.'],
+  ['2027-03-13', 'الأسبوع 15', 'Agent بأدوات، وتأكيد الإنسان قبل أي حاجة بتغيّر داتا.'],
+  ['2027-03-20', 'الأسبوع 16', 'MCP وأمان الأدوات.'],
+  ['2027-03-27', 'الأسبوع 17', 'Production: tracing وتكلفة وE2E، وبعدها بوابة ShipOps AI.'],
+  ['2027-04-17', 'الأسبوع 20', 'RAG: الـagent يجاوب من ملفات الشركة، وبعدها بوابة Manhaj.'],
+  ['2027-05-01', 'الأسبوع 22 (احتياطي)', 'اعمل demo لعيادة وهمية: أسئلة + حجز + RAG، وصوّره فيديو دقيقة.'],
+]
+
+const AGENT_SELL = [
+  'اعرض الـdemo بفيديو دقيقة على بيزنس وهمي، مش على أي حاجة من زون نت.',
+  'قسّم السعر: بناء مرة واحدة، وصيانة شهرية لو العميل عايز.',
+  'تكلفة الـAI API الشهرية على العميل، واكتبها له قبل ما تبدأ.',
+  'الـagent ما يدفعش ولا يمسح ولا يبعت حاجة باسم العميل من غير تأكيد إنسان.',
+  'لازم زرار "كلّم إنسان"، وحد أقصى للرسايل عشان التكلفة.',
+  'بيانات عملاء العميل ما تتحطش في أي مكان غير المتفق عليه.',
+]
+
+function fmt(iso) {
+  const M = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']
+  const [, m, d] = iso.split('-').map(Number)
+  return `${d} ${M[m - 1]}`
+}
 
 function useScrollLine(ref) {
   const [k, setK] = useState(0)
@@ -193,6 +270,61 @@ export default function Freelance() {
             )
           })}
         </ol>
+      </section>
+
+
+      <section id="fl-catalog" data-nav="الخدمات" className="card" style={{ display: 'grid', gap: 14 }}>
+        <h2>الخدمات: تقدّم إيه، وإمتى</h2>
+        <p className="muted" style={{ fontSize: 14 }}>كل خدمة ليها تاريخ تفتح فيه. الأخضر متاح النهارده، والباقي مكتوب جنبه فاضل كام يوم. التاريخ ده لو ماشي في الخطة في ميعادها، ولو اتأخرت في بوابة، الخدمات بتاعتها بتتأخر معاها.</p>
+        <div className="fl-cat">
+          {CATALOG.map((g, j) => (
+            <div key={j} className="fl-grp" style={{ '--c': g.c }}>
+              <div className="fl-grp-h"><span className="fl-gic">{g.ic}</span><b>{g.when}</b></div>
+              <ul>
+                {g.items.map(([name, from, proof]) => {
+                  const left = now.daysUntil(from), open = left === 0
+                  return (
+                    <li key={name} className={open ? 'open' : ''}>
+                      <span className="fl-sv"><Bdi>{name}</Bdi></span>
+                      <span className="fl-pf">تثبت بـ: <Bdi>{proof}</Bdi></span>
+                      <span className={'fl-chip' + (open ? ' on' : '')}>{open ? 'متاحة دلوقتي' : `بعد ${left} يوم · ${fmt(from)}`}</span>
+                    </li>
+                  )
+                })}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="fl-agent" data-nav="AI Agent" className="card" style={{ display: 'grid', gap: 16 }}>
+        <h2>AI Agent للبيزنس جوه المواقع</h2>
+        <p className="muted" style={{ fontSize: 14 }}>ده أغلى خدمة في الخطة. بتبدأ تبيعها بعد بوابة ShipOps AI (1 أبريل)، وتبقى أقوى بعد بوابة Manhaj (29 أبريل) لما الـagent يجاوب من ملفات الشركة.</p>
+        <div className="fl-flow" aria-label="إزاي الـagent بيشتغل">
+          {FLOW.map(([ic, t, d], i) => (
+            <div key={t} className="fl-node" style={{ '--i': i }}>
+              <span className="fl-nic">{ic}</span><b>{t}</b><small><Bdi>{d}</Bdi></small>
+            </div>
+          ))}
+        </div>
+        <div className="fl-agrid">
+          {AGENT_TYPES.map(([ic, t, d]) => <div key={t} className="fl-at"><span>{ic}</span><b>{t}</b><small>{d}</small></div>)}
+        </div>
+        <div className="grid2 plain">
+          <div style={{ display: 'grid', gap: 10, alignContent: 'start' }}>
+            <h3>إزاي تتعلم تبنيه (من الخطة نفسها)</h3>
+            <ol className="fl-build">
+              {AGENT_BUILD.map(([from, w, d]) => {
+                const left = now.daysUntil(from)
+                return <li key={w} className={left === 0 ? 'past' : ''}><b>{w}</b> <span className="muted">· {fmt(from)}</span><br /><Bdi>{d}</Bdi></li>
+              })}
+            </ol>
+          </div>
+          <div style={{ display: 'grid', gap: 10, alignContent: 'start' }}>
+            <h3>إزاي تبيعه</h3>
+            <ul className="fl-sell">{AGENT_SELL.map((x) => <li key={x}><Bdi>{x}</Bdi></li>)}</ul>
+          </div>
+        </div>
       </section>
 
       <section id="fl-level" data-nav="المستوى" className="grid2 plain">
