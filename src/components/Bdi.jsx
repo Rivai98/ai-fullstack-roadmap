@@ -4,7 +4,14 @@
 const W = "(?:[0-9]+ )*[0-9]*[A-Za-z][A-Za-z0-9+#.&;/'\\-]*"
 const P = "\\([A-Za-z0-9+#.&;/' \\-]+\\)"
 const RE = new RegExp(`(${W}(?:(?: |: | - | \\+ | & )(?:${W}|${P}|[0-9]+))*)`, 'g')
+// Sentence punctuation at the end of an English run belongs to the Arabic sentence, not to the run:
+// "... على App Store." must end with the period on the left, after the English words.
+const TAIL = /[.;:,!?]+$/
 export default function Bdi({ children }) {
   if (typeof children !== 'string') return children ?? null
-  return children.split(RE).map((p, i) => (i % 2 ? <bdi key={i}>{p}</bdi> : p))
+  return children.split(RE).map((p, i) => {
+    if (i % 2 === 0) return p
+    const t = (p.match(TAIL) || [''])[0]
+    return t ? [<bdi key={i}>{p.slice(0, p.length - t.length)}</bdi>, '\u200F' + t] : <bdi key={i}>{p}</bdi>
+  })
 }

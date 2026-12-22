@@ -10,10 +10,18 @@ export const NOTION_HUB = 'https://app.notion.com/p/3ed37002859180be8dcbf511a1d1
 export const JOBS_URL = 'https://tinyurl.com/omar-jobs-cairo'
 export const notionUrl = (i) => notion[String(i)]
 
+// Short phase names for the UI (one language per label, so nothing gets mixed up on screen)
+export const PH_NAME = { js: 'JavaScript', ts: 'TypeScript', react: 'React', fe: 'واجهة ShipOps', be: 'الباك إند', job: 'جاهز للتقديم', ai: 'AI', rag: 'Manhaj', int: 'الانترفيو' }
+// What each phase is for (Arabic) and what it takes from the course (English, shown on its own line)
+export const PH_DESC = { js: 'ترجّع إيدك على الأساسيات لحد ما تبني صفحة كاملة لوحدك.', ts: 'تكتب نفس الكود بأنواع واضحة ومن غير أخطاء.', react: 'تبني واجهات كاملة لحد تسجيل الدخول.', fe: 'أول نسخة من المشروع على سيرفر وهمي.', be: 'سيرفر حقيقي للمشروع مكان الوهمي.', job: 'المشروع جاهز يتعرض، والتقديم يبقى كل يوم.', ai: 'مساعد ذكي جوه المشروع.', rag: 'المشروع التاني: مساعد بيجاوب من الكتب.', int: 'تدريب على الانترفيو وتصميم الأنظمة.' }
+export const PH_FROM = { js: 'Essential JavaScript · Responsive Design · Accessible Development · APIs & Async JS', ts: 'TypeScript Fundamentals', react: 'UI Design · React Fundamentals · Testing · TypeScript in React · Advanced React', fe: 'Docs only: Vite · React Router · React Hook Form · Zod', be: 'Node.js · Databases · Express.js · TypeScript & Express', job: 'Next.js · Launching Your Career', ai: 'AI Engineering · Context Engineering · Agents · MCP · Deployment', rag: 'RAG and Vector Databases · Vercel AI SDK · Python and FastAPI docs', int: 'Interview Challenges · System Design Primer' }
 export const PHC = (k) => plan.phases[k][1]
-export const PHN = (k) => plan.phases[k][0]
+export const PHN = (k) => PH_NAME[k]
 export const wk = (n) => W[n - 1]
-export const PHL = plan.phaseList
+export const PHL = plan.phaseList.map((p) => ({ ...p, name: PH_NAME[p.k] }))
+// Phases a week touches, in order (short label under each week)
+export const weekPhases = (n) => [...new Set(DAYS.filter((d) => d.w === n && d.kind === 'work').map((d) => d.ph))]
+export const weekLabel = (n) => weekPhases(n).map((k) => PH_NAME[k]).join(' + ')
 export const phaseOf = (k) => PHL.find((p) => p.k === k)
 // Checkpoint days (one per phase), in order
 export const gates = PHL.map((p) => ({ ...p, gate: 'بوابة ' + p.name, gdate: p.est, day: DAYS[p.gateDay - 1] }))

@@ -1,0 +1,670 @@
+{
+"fs:0dh": [
+[
+"Angela Yu قسم 16",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12374106",
+"The Document Object Model (56 د)"
+],
+[
+"javascript.info: DOM",
+"https://javascript.info/document",
+""
+]
+],
+"fs:0e7": [
+[
+"Angela Yu قسم 18",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383928",
+"Advanced JavaScript and DOM Manipulation (94 د)"
+]
+],
+"fs:0et": [
+[
+"javascript.info: Array methods",
+"https://javascript.info/array-methods",
+""
+],
+[
+"Maximilian (Node) قسم 2",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/11561870",
+"Refresher: Arrays & Objects"
+]
+],
+"fs:0fp": [
+[
+"Angela Yu قسم 18",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383928",
+"Advanced JavaScript and DOM Manipulation"
+]
+],
+"fs:0gb": [
+[
+"Scrimba Fullstack",
+"https://scrimba.com/fullstack-path-c0fullstack/~0lf",
+"من «Introduction to Branching and Pull Requests»"
+],
+[
+"Angela Yu قسم 27",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386072",
+"Git, Github and Version Control (75 د)"
+]
+],
+"fs:0gu": [
+[
+"javascript.info: Modules",
+"https://javascript.info/modules-intro",
+""
+]
+],
+"fs:0ho": [
+[
+"Angela Yu قسم 15",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373892",
+"Intermediate Javascript (91 د)"
+]
+],
+"fs:07dy": [
+[
+"Angela Yu قسم 9",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368230",
+"Flexbox (84 د)"
+],
+[
+"Angela Yu قسم 10",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368434",
+"Grid (72 د)"
+],
+[
+"web.dev: Responsive basics",
+"https://web.dev/articles/responsive-web-design-basics",
+""
+]
+],
+"fs:0ji": [
+[
+"web.dev: Responsive basics",
+"https://web.dev/articles/responsive-web-design-basics",
+""
+]
+],
+"fs:0ka": [
+[
+"MDN: Media queries",
+"https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries",
+""
+]
+],
+"fs:05tk": [
+[
+"MDN: Accessibility",
+"https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility",
+""
+]
+],
+"fs:0lo": [
+[
+"Angela Yu قسم 28",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38912006",
+"Application Programming Interfaces (147 د)"
+]
+],
+"fs:0ma": [
+[
+"MDN: HTTP Overview",
+"https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+""
+],
+[
+"Maximilian (Node) قسم 3",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/11561882",
+"Understanding the Basics (92 د)"
+],
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/100",
+"HTTP, REST, status codes"
+]
+],
+"fs:0n0": [
+[
+"Maximilian (Node) قسم 26",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/12167076",
+"Understanding Async Await (13 د)"
+],
+[
+"Catalyst Frontend",
+"https://learning.catalystai.llc/learn/courses/frontend-mastery/lessons/492",
+"Callbacks → promises → async/await"
+]
+],
+"fs:0nl": [
+[
+"Maximilian (Node) قسم 2",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/12250734",
+"Async Code & Promises (11 د)"
+],
+[
+"javascript.info: Promises",
+"https://javascript.info/async",
+""
+]
+],
+"fs:0lf": [
+[
+"Angela Yu قسم 27",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386072",
+"Git, Github and Version Control"
+]
+],
+"fs:04lp": [
+[
+"Maximilian (Node) قسم 3",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/11561882",
+"Understanding the Basics (92 د)"
+],
+[
+"Angela Yu قسم 23",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384268",
+"Node.js (65 د)"
+]
+],
+"fs:03gq": [
+[
+"Maximilian (Node) قسم 4",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/11562040",
+"Improved Development Workflow and Debugging (48 د)"
+]
+],
+"fs:05is": [
+[
+"Maximilian (Node) قسم 3",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/11561890",
+"Understanding Requests"
+]
+],
+"fs:03b2": [
+[
+"Angela Yu قسم 32",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12385674",
+"SQL (37 د)"
+],
+[
+"SQLBolt",
+"https://sqlbolt.com",
+""
+],
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/113",
+"SQL Essentials"
+]
+],
+"fs:0znp": [
+[
+"Angela Yu قسم 33",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494144",
+"PostgreSQL (joins و relations)"
+],
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/175",
+"Docker"
+]
+],
+"fs:0ylq": [
+[
+"Maximilian (Node) قسم 5",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/11566244",
+"Working with Express.js (96 د)"
+],
+[
+"Angela Yu قسم 24",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384462",
+"Express.js with Node.js (120 د)"
+]
+],
+"fs:052t": [
+[
+"Maximilian (Node) قسم 25",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/12097852",
+"REST APIs - The Practical Application"
+]
+],
+"fs:02d4": [
+[
+"Angela Yu قسم 35",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780520",
+"Authentication and Security (176 د)"
+],
+[
+"Maximilian (Node) قسم 15",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/11954330",
+"Adding Authentication (68 د)"
+],
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/104",
+"Auth: session, JWT, passwords"
+]
+],
+"fs:03ha": [
+[
+"Maximilian (Node) قسم 30",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/13989836",
+"Testing Node.js Applications (104 د)"
+],
+[
+"Vitest",
+"https://vitest.dev/guide/",
+""
+],
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/171",
+"Types of testing"
+]
+],
+"fs:027m": [
+[
+"يحيى العربي React 19 قسم 3",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/54374795",
+"TypeScript Refresher (96 د)"
+],
+[
+"Maximilian (Node) قسم 33",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/20342093",
+"NodeJS & TypeScript (89 د)"
+],
+[
+"TS Handbook: Everyday Types",
+"https://www.typescriptlang.org/docs/handbook/2/everyday-types.html",
+""
+]
+],
+"fs:0mw": [
+[
+"Maximilian (Node) قسم 33",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/20342093",
+"NodeJS & TypeScript"
+]
+],
+"fs:0p0": [
+[
+"Angela Yu قسم 12",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/19655686",
+"Web Design School (65 د)"
+]
+],
+"fs:0xp2": [
+[
+"يحيى العربي React 19 قسم 6",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/53153141",
+"React 19 Overview (66 د)"
+],
+[
+"Angela Yu قسم 36",
+"https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038306",
+"React.js"
+],
+[
+"react.dev",
+"https://react.dev/learn",
+""
+]
+],
+"fs:05uc": [
+[
+"Catalyst Frontend",
+"https://learning.catalystai.llc/learn/courses/frontend-mastery/lessons/506",
+"The render model"
+]
+],
+"fs:06at": [
+[
+"يحيى العربي React 19 قسم 7",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/53209773",
+"React Standard Hooks (156 د)"
+],
+[
+"react.dev: State",
+"https://react.dev/learn/state-a-components-memory",
+""
+]
+],
+"fs:0z7w": [
+[
+"react.dev: Forms",
+"https://react.dev/reference/react-dom/components/input",
+""
+]
+],
+"fs:0z2m": [
+[
+"يحيى العربي React 19 قسم 7",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/53153233",
+"useEffect"
+],
+[
+"Catalyst Frontend",
+"https://learning.catalystai.llc/learn/courses/frontend-mastery/lessons/510",
+"Hooks and the closure trap"
+]
+],
+"fs:011p": [
+[
+"يحيى العربي React 19 قسم 11",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/53856177",
+"React Routing & Navigation (80 د)"
+]
+],
+"fs:05me": [
+[
+"يحيى العربي React 19 قسم 3",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/54374795",
+"TypeScript Refresher"
+]
+],
+"fs:02jn": [
+[
+"Next.js (Udemy) قسم 1",
+"https://www.udemy.com/course/nextjs-build-dynamic-fast-scalable-web-applications/learn/lecture/51857189",
+"Introduction to Next.js (39 د)"
+],
+[
+"Next.js (Udemy) قسم 2",
+"https://www.udemy.com/course/nextjs-build-dynamic-fast-scalable-web-applications/learn/lecture/51857297",
+"Next.js Fundamentals (52 د)"
+],
+[
+"nextjs.org/learn",
+"https://nextjs.org/learn",
+""
+]
+],
+"fs:05br": [
+[
+"Next.js (Udemy) قسم 3",
+"https://www.udemy.com/course/nextjs-build-dynamic-fast-scalable-web-applications/learn/lecture/51857363",
+"Advanced Next.js Features (36 د)"
+],
+[
+"TanStack Query",
+"https://tanstack.com/query/latest/docs/framework/react/overview",
+""
+]
+],
+"ai:02fj": [
+[
+"Maximilian (Node) قسم 29",
+"https://www.udemy.com/course/nodejs-the-complete-guide/learn/lecture/12198014",
+"Deploying our App (62 د)"
+],
+[
+"12 Factor: Config",
+"https://12factor.net/config",
+""
+],
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/108",
+"Monitoring, Error Handling, Logging"
+]
+],
+"fs:03bk": [
+[
+"Make a README",
+"https://www.makeareadme.com/",
+""
+],
+[
+"Scrimba Fullstack",
+"https://scrimba.com/fullstack-path-c0fullstack/~016b",
+"من «Writing a Resume» لحد «Solution - Pizza Night?»"
+],
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/181",
+"CV, LinkedIn, Salaries, Offers"
+]
+],
+"fs:016b": [
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/181",
+"CV, LinkedIn, Salaries, Offers"
+]
+],
+"fs:0yzu": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17038",
+"Model APIs: Your First Integration"
+],
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17037",
+"Tokens and Context Windows"
+],
+[
+"AI SDK",
+"https://ai-sdk.dev/docs/introduction",
+""
+]
+],
+"fs:06zq": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17041",
+"Prompt Engineering"
+],
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17085",
+"Streaming"
+]
+],
+"ai:02aw": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17039",
+"Structured Outputs"
+],
+[
+"AI SDK: Structured data",
+"https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data",
+""
+]
+],
+"ai:0ju": [
+[
+"OWASP LLM Top 10",
+"https://genai.owasp.org/llm-top-10/",
+""
+],
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17091",
+"Prompt Injection"
+],
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17037",
+"Tokens and Context Windows"
+]
+],
+"ai:0zad": [
+[
+"AI SDK: Chatbot",
+"https://ai-sdk.dev/docs/ai-sdk-ui/chatbot",
+""
+]
+],
+"ai:0g5": [
+[
+"Scrimba Fullstack",
+"https://scrimba.com/fullstack-path-c0fullstack/~0xdu",
+"من «Write ReAct prompt - part 1 - planning» لحد «Nice work!»"
+]
+],
+"ai:03re": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17082",
+"Reliable Tool Design"
+]
+],
+"ai:05ec": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17047",
+"Controlled Agency and Approvals"
+]
+],
+"ai:0x54": [
+[
+"MCP docs",
+"https://modelcontextprotocol.io/docs/getting-started/intro",
+""
+]
+],
+"ai:023x": [
+[
+"Catalyst Backend",
+"https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/108",
+"Monitoring, Error Handling, Logging"
+]
+],
+"fs:0110": [
+[
+"يحيى العربي React 19 قسم 10",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/53209799",
+"React 19 New Hooks (57 د)"
+]
+],
+"fs:014h": [
+[
+"يحيى العربي React 19 قسم 12",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/53940449",
+"Rules of React (40 د)"
+]
+],
+"ai:01i": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17076",
+"Vector Embeddings with pgvector"
+],
+[
+"pgvector-python",
+"https://github.com/pgvector/pgvector-python",
+""
+]
+],
+"ai:01s": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17075",
+"Document Ingestion and Chunking"
+]
+],
+"ai:020": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17074",
+"Retrieval-Augmented Generation"
+],
+[
+"AI SDK: RAG",
+"https://ai-sdk.dev/cookbook/guides/rag-chatbot",
+""
+]
+],
+"ai:0z5g": [
+[
+"Postgres full-text search",
+"https://www.postgresql.org/docs/current/textsearch-intro.html",
+""
+]
+],
+"fs:018e": [
+[
+"Catalyst Frontend",
+"https://learning.catalystai.llc/learn/courses/frontend-mastery/lessons/488",
+"Closures + Anatomy of a re-render"
+]
+],
+"fs:010a": [
+[
+"يحيى العربي React 19 قسم 10",
+"https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/lecture/53209799",
+"React 19 New Hooks (57 د)"
+]
+],
+"fs:07k7": [
+[
+"Scrimba AI Engineer",
+"https://scrimba.com/ai-engineer-path-c02v/~0x5v",
+"من «What Are Agents?»"
+],
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17081",
+"Agent Loops and ReAct"
+],
+[
+"Building effective agents",
+"https://www.anthropic.com/engineering/building-effective-agents",
+""
+]
+],
+"ai:04sb": [
+[
+"Scrimba Fullstack",
+"https://scrimba.com/fullstack-path-c0fullstack/~0xdu",
+"من «Write ReAct prompt - part 1 - planning» لحد «Nice work!»"
+]
+],
+"ai:03yz": [
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17082",
+"Reliable Tool Design"
+],
+[
+"مازن (AI Engineering)",
+"https://arabic.tech/learn/course/46/lesson/17047",
+"Controlled Agency and Approvals"
+]
+],
+"ai:02f4": [
+[
+"MCP docs",
+"https://modelcontextprotocol.io/docs/getting-started/intro",
+""
+]
+],
+"fs:075b": [
+[
+"OpenAI docs: Embeddings",
+"https://platform.openai.com/docs/guides/embeddings",
+""
+],
+[
+"Supabase docs: AI & Vectors",
+"https://supabase.com/docs/guides/ai",
+""
+]
+],
+"fs:04sl": [
+[
+"Supabase docs: AI & Vectors",
+"https://supabase.com/docs/guides/ai",
+""
+],
+[
+"OpenAI docs: Embeddings",
+"https://platform.openai.com/docs/guides/embeddings",
+""
+]
+]
+}

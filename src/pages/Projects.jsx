@@ -6,18 +6,18 @@ import { SecTitle } from '../components/Layout.jsx'
 const g = (k) => gates.find((x) => x.k === k)
 const IC = { Frontend: '🖥️', Backend: '⚙️', Database: '🗄️', AI: '🤖', Infra: '🚀' }
 const PR = [
-  { n: 'ShipOps AI', ic: '🚚', w: 'بيبدأ بعد بوابة React، ويكبر لحد مرحلة AI', c: 'var(--p1)', gate: g('ai'),
-    idea: 'شركة شحن تجريبية: المندوب بيحدّث الشحنة من موبايله، والمشرف بيسأل AI Agent ليه الشحنة اتأخرت ويوزّع الشغل. بيبدأ واجهة React على API وهمي، وبعدها باك إند حقيقي، وبعدها AI.',
+  { n: 'ShipOps AI', ic: '🚚', w: 'المشروع الأساسي', c: 'var(--p1)', gate: g('ai'),
+    idea: 'شركة شحن تجريبية: المندوب بيحدّث الشحنة من موبايله، والمشرف بيسأل مساعد ذكي ليه الشحنة اتأخرت ويوزّع الشغل. بيبدأ واجهة على سيرفر وهمي، وبعدها سيرفر حقيقي، وبعدها المساعد الذكي.',
     L: [['Frontend', ['React', 'TypeScript', 'React Router', 'React Hook Form']], ['Backend', ['Node', 'Express', 'TypeScript', 'Auth']], ['Database', ['PostgreSQL', 'Drizzle']], ['AI', ['AI SDK', 'Agent', 'MCP', 'Evals']], ['Infra', ['Vitest', 'GitHub Actions', 'Render + Vercel']]],
-    items: ['لينك شغال', 'فيديو دقيقتين', 'README بالمعمارية والـevals'] },
-  { n: 'Manhaj RAG', ic: '📚', w: 'بعد ShipOps AI · Python وFastAPI على قد المشروع', c: 'var(--p2)', gate: g('rag'),
-    idea: 'المدرس يرفع كتب المنهج PDF، والطالب يسأل بالعربي أو الإنجليزي، والمساعد يرد من الكتاب بس ويقول الصفحة. لو الإجابة مش في الكتاب يقول كده. ومعاه evals بأرقام.',
+    items: ['لينك شغال', 'فيديو دقيقتين', 'ملف شرح فيه التصميم والتقييم'] },
+  { n: 'Manhaj RAG', ic: '📚', w: 'المشروع التاني', c: 'var(--p2)', gate: g('rag'),
+    idea: 'المدرس يرفع كتب المنهج، والطالب يسأل بالعربي أو الإنجليزي، والمساعد يرد من الكتاب بس ويقول الصفحة. لو الإجابة مش في الكتاب يقول كده. ومعاه تقييم بالأرقام.',
     L: [['Frontend', ['Next.js', 'Streaming chat']], ['Backend', ['Python', 'FastAPI', 'Background jobs']], ['Database', ['PostgreSQL', 'pgvector']], ['AI', ['Embeddings', 'Hybrid search', 'Evals']], ['Infra', ['Tracing', 'CI']]],
-    items: ['لينك شغال', 'Eval report', 'فيديو ديمو'] },
-  { n: 'سيستم القطر', ic: '🚆', w: 'RailOps · المشروع التالت · اختياري · بعد الخطة', c: 'var(--int)', opt: true,
-    idea: 'سيستم محطة قطر: الراكب يدوّر على رحلة ويحجز كرسي، والمحطة تتابع مواعيد القطارات والتأخير لايف على شاشة، وAI بيرد على أسئلة الركاب من جدول الرحلات. مشروع System Design قوي: حجز كراسي من غير تكرار، وتحديثات لحظية، وزحمة.',
-    L: [['Frontend', ['Next.js', 'شاشة المحطة لايف']], ['Backend', ['Node', 'TypeScript', 'WebSockets']], ['Database', ['PostgreSQL', 'Row locking', 'Redis']], ['AI', ['مساعد الركاب', 'Structured output']], ['Infra', ['Docker', 'Load test']]],
-    items: ['لينك شغال', 'حجز بدون تكرار تحت ضغط', 'design doc'] },
+    items: ['لينك شغال', 'تقرير تقييم بالأرقام', 'فيديو قصير'] },
+  { n: 'سيستم القطر', ic: '🚆', w: 'المشروع التالت، اختياري', c: 'var(--int)', opt: true,
+    idea: 'سيستم محطة قطر: الراكب يدوّر على رحلة ويحجز كرسي، والمحطة تتابع المواعيد والتأخير لحظة بلحظة على شاشة، ومساعد ذكي يرد على أسئلة الركاب. تمرين قوي على تصميم الأنظمة: حجز من غير تكرار، وتحديثات لحظية، وزحمة.',
+    L: [['Frontend', ['Next.js', 'Live station board']], ['Backend', ['Node', 'TypeScript', 'WebSockets']], ['Database', ['PostgreSQL', 'Row locking', 'Redis']], ['AI', ['Passenger assistant', 'Structured output']], ['Infra', ['Docker', 'Load test']]],
+    items: ['لينك شغال', 'حجز بدون تكرار تحت ضغط', 'ملف تصميم'] },
 ]
 
 export default function Projects() {
@@ -25,7 +25,7 @@ export default function Projects() {
     <section id="projects-sec" data-nav="المشاريع" className="card" style={{ display: 'grid', gap: 16 }}>
       <div style={{ display: 'grid', gap: 4 }}>
         <SecTitle n={4}>المشاريع</SecTitle>
-        <p className="muted" style={{ fontSize: 14 }}>3 مشاريع بس: ShipOps وManhaj أساسيين، وسيستم القطر (RailOps) مشروع تالت اختياري للـSystem Design. الأساس بتاعك Node وTypeScript، وأي حاجة تانية (زي Python في Manhaj) بتتعلمها على قد المشروع.</p>
+        <p className="muted" style={{ fontSize: 14 }}>3 مشاريع بس: اتنين أساسيين وواحد اختياري بعد الخطة. المشروع الأول بيبدأ بعد بوابة React ويكبر معاك مرحلة بمرحلة.</p>
       </div>
       <div className="projgrid">
         {PR.map((p) => (

@@ -1,9 +1,10 @@
 import { useEffect, useRef } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { DAYS, NW, PHC, PHN, W, wk } from '../lib/plan'
+import { DAYS, NW, PHC, PHN, PH_DESC, PH_FROM, W, fmtD, weekLabel, weekPhases, wk } from '../lib/plan'
 import { useStore } from '../lib/store.jsx'
-import Bdi from '../components/Bdi.jsx'
 import { SecTitle } from '../components/Layout.jsx'
+
+const gateOf = (n) => { const d = DAYS.find((x) => x.w === n && x.gate); return d ? 'بوابة ' + PHN(d.ph) : '' }
 
 // Consecutive weeks of the same phase → legend + colored bands
 const ORDER = W.reduce((o, w) => { const l = o[o.length - 1]; if (l && l.ph === w.ph) l.n++; else o.push({ ph: w.ph, n: 1 }); return o }, [])
@@ -13,17 +14,27 @@ function Detail({ i }) {
   const navigate = useNavigate()
   const w = wk(i), cur = now.cur
   const dlist = DAYS.filter((d) => d.w === i)
+  const phs = weekPhases(i)
   return (
     <div className="detail">
       <div style={{ display: 'grid', gap: 12, alignContent: 'start' }}>
-        <div className="detail-head"><h3>الأسبوع {i} | <Bdi>{w.title}</Bdi></h3>{w.gate && <span className="pill gate">{w.gate}</span>}{i === cur && <span className="pill">الأسبوع الحالي</span>}</div>
-        <div className="muted num" style={{ fontSize: 14 }}>{w.range} | {w.phase}</div>
-        <p><Bdi>{w.goal}</Bdi></p>
-        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🎯 أهداف الأسبوع</b><ul className="checks small" dir="ltr">{w.learn.map((c) => <li key={c}><span>{c}</span></li>)}</ul></div>
-        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🗓️ أيام الأسبوع (التواريخ تقدير)</b>
-          <ul className="checks small">{dlist.map((d) => <li key={d.i}><Link to={`/day/${d.i}`} style={{ color: 'inherit', textDecoration: 'none' }}><span dir="auto"><Bdi>{d.title}</Bdi></span></Link></li>)}</ul></div>
-        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🧩 DSA: <bdi>{w.dsa}</bdi></b>
-          <div className="chips">{w.probs.map(([n, u]) => <a key={u} className="chip" href={u} target="_blank" rel="noopener" dir="ltr">{n}</a>)}</div></div>
+        <div className="detail-head"><h3>الأسبوع {i}</h3>{phs.map((k) => <span key={k} className="pill" style={{ background: `color-mix(in srgb,${PHC(k)} 15%,transparent)`, color: PHC(k) }}>{PHN(k)}</span>)}{w.gate && <span className="pill gate">فيه بوابة</span>}{i === cur && <span className="pill">إنت هنا</span>}</div>
+        <div className="muted num" style={{ fontSize: 14 }}>متوقع من {fmtD(w.start)} لـ {fmtD(w.end)}</div>
+        {phs.map((k) => (
+          <div key={k} style={{ display: 'grid', gap: 2 }}>
+            <span>{PH_DESC[k]}</span>
+            <span className="enline">{PH_FROM[k]}</span>
+          </div>
+        ))}
+        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🗓️ أيام الأسبوع</b>
+          <ul className="checks small">{dlist.map((d) => (
+            <li key={d.i}><Link to={`/day/${d.i}`} style={{ color: 'inherit', textDecoration: 'none', display: 'grid', gap: 2 }}>
+              <span>اليوم {d.i}{d.kind === 'light' ? ' | مراجعة الأسبوع' : d.gate ? ' | بوابة' : ''}</span>
+              {d.kind !== 'light' && <span className="enline">{d.topic}</span>}
+            </Link></li>
+          ))}</ul></div>
+        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🧩 الـDSA في الأسبوع ده</b>
+          <span className="enline">{w.dsa.split(' ← ').join(' → ')}</span></div>
         <div className="navbtns">
           <button className="btn" disabled={i === 1} onClick={() => navigate(`/path/${i - 1}`)}>→ الأسبوع اللي قبله</button>
           <button className="btn" disabled={i === NW} onClick={() => navigate(`/path/${i + 1}`)}>الأسبوع اللي بعده ←</button>
@@ -33,9 +44,12 @@ function Detail({ i }) {
         <b style={{ fontSize: 14 }}>✅ آخر الأسبوع لازم يبقى | علّم لما يخلص</b>
         <ul className="checks" dir="ltr">{w.done.map((e, j) => {
           const id = `e${i}_${j}`, on = !!S[id]
-          return <li key={id}><label className={on ? 'on' : ''}><input type="checkbox" id={id} checked={on} onChange={(ev) => set(id, ev.target.checked)} /><span><Bdi>{e}</Bdi></span></label></li>
+          return <li key={id}><label className={on ? 'on' : ''}><input type="checkbox" id={id} checked={on} onChange={(ev) => set(id, ev.target.checked)} /><span>{e}</span></label></li>
         })}</ul>
-        <div className="gatebox" style={{ background: 'var(--accent-soft)' }}><span className="dia" style={{ background: 'var(--accent)' }} /><span><b>🧪 اختبار الجمعة:</b> <span dir="ltr"><Bdi>{w.test}</Bdi></span></span></div>
+        <div className="gatebox" style={{ background: 'var(--accent-soft)', display: 'grid', gap: 4 }}>
+          <b>🧪 اختبار الجمعة</b>
+          <span className="enline" style={{ color: 'var(--ink)' }}>{w.test}</span>
+        </div>
       </div>
     </div>
   )
@@ -59,7 +73,7 @@ export default function Path() {
   }, [sel])
 
   return (
-    <section id="path" data-nav="المسار" className="card" style={{ display: 'grid', gap: 16 }}>
+    <section id="path" data-nav="المسار" className="card" style={{ display: 'grid', gap: 16, '--nw': NW }}>
       <div className="track-head">
         <div style={{ display: 'grid', gap: 4 }}>
           <SecTitle n={3}>المراحل والأسابيع</SecTitle>
@@ -74,10 +88,10 @@ export default function Path() {
             const i = w.n, done = evDone(i) === w.done.length
             return (
               <button key={i} type="button" className={'wk' + (w.gate ? ' gate' : '') + (done ? ' done' : '') + (i === cur ? ' current' : '')}
-                style={{ '--c': PHC(w.ph), '--i': i }} aria-pressed={i === sel} aria-label={`الأسبوع ${i}: ${w.title}`} onClick={() => navigate(`/path/${i}`)}>
+                style={{ '--c': PHC(w.ph), '--i': i }} aria-pressed={i === sel} aria-label={`الأسبوع ${i}`} onClick={() => navigate(`/path/${i}`)}>
                 <span className="node"><span>{done ? '✓' : i}</span></span>
-                <span className="lbl">{w.title}</span>
-                {w.gate ? <span className="tag">{w.gate}</span> : i === cur ? <span className="tag" style={{ color: 'var(--accent)' }}>إنت هنا</span> : null}
+                <span className="lbl">{weekLabel(i)}</span>
+                {w.gate ? <span className="tag">{gateOf(i)}</span> : i === cur ? <span className="tag" style={{ color: 'var(--accent)' }}>إنت هنا</span> : null}
               </button>
             )
           })}

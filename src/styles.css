@@ -251,7 +251,13 @@ h2.sec::after{content:"";display:block;height:3px;width:56px;margin-top:10px;bor
 .dnav .btn{min-width:44px;font-weight:700}
 .dayhead{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
 .dayhead b{font-family:var(--display);font-size:18px}
-.dayhead .meta{font-size:13px;color:var(--muted)}
+.dayhead .dh-main{display:grid;gap:4px;min-width:0;flex:1 1 320px}
+.dayhead .dh-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.dayhead .dh-title{font-size:15.5px;font-weight:600;color:var(--ink)}
+.dayhead .dh-title.en{text-align:right}
+.dayhead .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}
+.dayhead .meta a{color:var(--accent);font-weight:600;text-decoration:none}
+.dayhead .meta a:hover{text-decoration:underline}
 .dayhead .dp{margin-inline-start:auto;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}
 .dayhead .dbar{width:120px;height:8px;border-radius:8px;background:var(--line);overflow:hidden}
 .dayhead .dbar i{display:block;height:100%;background:var(--accent);transition:width .5s cubic-bezier(.2,.8,.2,1)}
@@ -311,10 +317,13 @@ h2.sec::after{content:"";display:block;height:3px;width:56px;margin-top:10px;bor
 .heat-leg i.h2{background:var(--accent)}
 .heat-leg i.hcur{outline:2px solid var(--gate)}
 /* TODAY */
-.today{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:var(--accent-soft);color:var(--ink);text-decoration:none;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);transition:transform .2s}
+.today{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px;padding:12px 14px;border-radius:12px;background:var(--accent-soft);color:var(--ink);text-decoration:none;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);transition:transform .2s}
 .today:hover{transform:translateY(-1px)}
 .today span{font-size:13px;font-weight:700;color:var(--accent)}
-.today b{font-family:var(--display);font-size:16px}
+.today b{font-family:var(--display);font-size:16px;grid-column:1 / -1;direction:ltr;text-align:right}
+.chain{display:flex;flex-wrap:wrap;gap:4px;align-items:center;direction:ltr;justify-content:flex-end;font-size:12.5px;font-weight:600}
+.chain span{padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+.chain i{font-style:normal;color:var(--muted)}
 .today i{font-style:normal;font-size:12px;color:var(--accent)}
 /* CFG */
 .cfg{border-top:1px dashed var(--line);padding-top:10px;font-size:14px}
@@ -513,11 +522,16 @@ html,body{overflow-x:clip}
 @keyframes float{50%{transform:translateY(-4px)}}
 @media (prefers-reduced-motion: reduce){.hero::before,.hero::after,.now::before{display:none}.stg{opacity:1;transform:none}}
 
-.track{grid-template-columns:repeat(26,minmax(64px,1fr));min-width:1700px}
-.bands{grid-template-columns:repeat(26,minmax(64px,1fr));min-width:1700px}
-.heat{grid-template-columns:repeat(26,1fr);gap:3px}
+.track{grid-template-columns:repeat(var(--nw,20),minmax(84px,1fr));min-width:calc(var(--nw,20) * 88px)}
+.bands{grid-template-columns:repeat(var(--nw,20),minmax(84px,1fr));min-width:calc(var(--nw,20) * 88px)}
+.heat{grid-template-columns:repeat(var(--nw,20),1fr);gap:4px}
+.heat .wcol{justify-items:stretch}
+.heat .wcol small{text-align:center}
+.heat button{max-width:none}
+.wk .lbl{max-width:82px;font-size:12px}
+.wk .tag{max-width:82px;text-align:center;line-height:1.3}
 .dsa{grid-template-columns:repeat(6,1fr)}
-@media (max-width:760px){.heat{overflow-x:auto;grid-template-columns:repeat(26,minmax(18px,1fr))}.dsa{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.heat{overflow-x:auto;grid-template-columns:repeat(var(--nw,20),minmax(18px,1fr))}.dsa{grid-template-columns:repeat(2,1fr)}}
 a.btn{text-decoration:none;color:var(--ink,inherit);display:inline-flex;align-items:center}
 a.btn.primary{color:var(--surface)}
 a.chip{text-decoration:none;color:inherit}
@@ -647,3 +661,31 @@ a.chip{text-decoration:none;color:inherit}
 .fl-not{display:grid;gap:6px;padding:12px 14px;border-radius:12px;border:1px dashed var(--line);background:var(--bg)}
 .fl-not-l{display:flex;flex-wrap:wrap;gap:6px}
 .fl-not-l span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--int) 70%,transparent);color:var(--muted)}
+
+/* Sources page: one link per card */
+.srcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.src{display:grid;gap:4px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}
+.src:hover{transform:translateY(-2px);border-color:var(--accent)}
+.src b{font-size:14.5px;color:var(--accent)}
+.src b.en{direction:ltr;text-align:right}
+.src span{font-size:13px;color:var(--muted);line-height:1.6}
+/* Phase cards on the rules page */
+.phase{display:grid;gap:8px;padding:14px;border:1px solid var(--line);border-radius:12px}
+.phase.live{border-color:var(--accent)}
+.phase-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.phase-h b{font-size:16px}
+.phase-h small{color:var(--muted);font-size:12.5px}
+.enline{direction:ltr;text-align:right;font-size:13.5px;color:var(--muted)}
+.enlist{direction:ltr;text-align:left;margin:0;padding-inline-start:18px;font-size:13.5px;display:grid;gap:2px}
+.topt{margin-inline-start:76px;display:grid;gap:6px;font-size:13px;color:var(--muted)}
+.topt b{font-weight:600}
+.topt .sl{display:flex;gap:6px;flex-wrap:wrap}
+@media (max-width:640px){.topt{margin-inline-start:0}}
+.ring2 small{display:block;font-size:10px}
+.band{padding:6px 4px;font-size:12px}
+/* keep long English lines and chips inside the card on phones */
+.tasks li.task,.tasks li.task > *,.hist,.dayhead .dh-main{min-width:0}
+.topt .tl,.tsteps .tl{white-space:normal;text-align:left}
+.tgoal,.tsteps,.tdw{overflow-wrap:anywhere}
+.topt,.topt > *{min-width:0}
+.topt .tl{max-width:100%}

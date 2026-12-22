@@ -90,6 +90,56 @@ def habits(n_day, daily_apply, gate, phase_k):
     mins = 30 + (30 if daily_apply else 0) + (20 if gate else 0)
     return dict(ic='🔁', k='habit', t=f'Daily habits (≈{mins} min)', s=s)
 
+# ---------- optional sources: only for when a lesson is unclear (never required) ----------
+OPT = json.load(open('optional_sources.json', encoding='utf8'))
+DOCS = [  # (module starts with, [label, url]) fallbacks from the official docs
+ ('Essential JavaScript', ['javascript.info', 'https://javascript.info/']), ('Essential JavaScript', ['MDN: JavaScript Guide', 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide']),
+ ('Responsive Design', ['web.dev: Responsive design', 'https://web.dev/learn/design']), ('Responsive Design', ['MDN: CSS layout', 'https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout']),
+ ('Accessible Development', ['MDN: Accessibility', 'https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility']),
+ ('APIs & Async JS', ['MDN: Using Fetch', 'https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch']), ('APIs & Async JS', ['javascript.info: Promises, async/await', 'https://javascript.info/async']),
+ ('TypeScript in React', ['react.dev: Using TypeScript', 'https://react.dev/learn/typescript']),
+ ('TypeScript', ['TypeScript Handbook', 'https://www.typescriptlang.org/docs/handbook/intro.html']),
+ ('UI Design', ['web.dev: Learn Design', 'https://web.dev/learn/design']),
+ ('React Fundamentals', ['react.dev: Learn', 'https://react.dev/learn']),
+ ('Testing', ['Vitest guide', 'https://vitest.dev/guide/']), ('Testing', ['Testing Library: React', 'https://testing-library.com/docs/react-testing-library/intro/']),
+ ('Advanced React: Persistence', ['Supabase docs: JavaScript', 'https://supabase.com/docs/reference/javascript/introduction']),
+ ('Advanced React: Authentication', ['Supabase docs: Auth', 'https://supabase.com/docs/guides/auth']),
+ ('Advanced React', ['react.dev: Reference', 'https://react.dev/reference/react']),
+ ('React Router', ['React Router docs', 'https://reactrouter.com/']),
+ ('Node.js', ['Node.js: Learn', 'https://nodejs.org/en/learn']),
+ ('Databases', ['SQLBolt', 'https://sqlbolt.com/']), ('Databases', ['PostgreSQL tutorial', 'https://www.postgresql.org/docs/current/tutorial.html']),
+ ('Express.js', ['Express guide', 'https://expressjs.com/en/guide/routing.html']),
+ ('Next.js', ['Next.js: Learn', 'https://nextjs.org/learn']),
+ ('AI Engineer Path: Model Context Protocol', ['MCP docs', 'https://modelcontextprotocol.io/']),
+ ('AI Engineer Path: Vercel AI SDK', ['AI SDK docs', 'https://ai-sdk.dev/docs']),
+ ('AI Engineer Path: Deployment', ['Render docs', 'https://render.com/docs']),
+ ('AI Engineer Path: Agents', ['OpenAI docs: Function calling', 'https://platform.openai.com/docs/guides/function-calling']),
+ ('AI Engineering: RAG', ['OpenAI docs: Embeddings', 'https://platform.openai.com/docs/guides/embeddings']),
+ ('AI Engineering: AI Agents', ['OpenAI docs: Function calling', 'https://platform.openai.com/docs/guides/function-calling']),
+ ('AI Engineer Path: Context Engineering', ['AI SDK docs', 'https://ai-sdk.dev/docs']),
+ ('AI Engineering', ['OpenAI docs: Text generation', 'https://platform.openai.com/docs/guides/text']),
+]
+def opt_label(x):
+    x = re.sub(r'^Angela Yu قسم (\d+)$', r'Angela Yu bootcamp, section \1', x)
+    x = re.sub(r'^Maximilian \(Node\) قسم (\d+)$', r'Maximilian Node.js, section \1', x)
+    x = re.sub(r'^يحيى العربي React 19 قسم (\d+)$', r'Yahya El-Araby React 19 (in Arabic), section \1', x)
+    x = re.sub(r'^Next\.js \(Udemy\) قسم (\d+)$', r'Next.js Udemy course, section \1', x)
+    return x.replace('مازن (AI Engineering)', 'Mazen AI Engineering (in Arabic)')
+def optional(u):
+    key = ('ai' if 'ai-engineer' in u['url'] else 'fs') + ':' + u['url'].rsplit('~', 1)[1]
+    out = []
+    for lab, url, note in OPT.get(key, []):
+        if 'scrimba.com' in url: continue
+        lab = opt_label(lab)
+        note = re.sub(r' د\)', ' min)', note or '')
+        if re.search('[\u0600-\u06FF]', lab) or lab in [x[0] for x in out]: continue
+        if note and not re.search('[\u0600-\u06FF]', note): lab += ': ' + note
+        out.append([lab, url])
+    for start, link in DOCS:
+        if len(out) >= 3: break
+        if u['module'].startswith(start) and link[1] not in [x[1] for x in out]: out.append(link)
+    return out[:3]
+
 def goal_task(u, first):
     recall = dict(t='Recall (10 min)', n=('Close everything. Write from memory what you know about variables, functions, arrays, objects and the DOM. Then check.' if first else
                   'Close everything. Write the 3 key ideas of your last session from memory, then check your Notes. Anything you missed goes into Notes for review.'))
@@ -112,7 +162,10 @@ def goal_task(u, first):
             s.append(dict(t=et, n=en_, l=[el]))
             dw.append('Git section finished and one pull request merged')
         s.append(dict(t='Push (5 min)', n='Commit to GitHub with a clear message (repo: scrimba-practice).'))
-        return dict(ic='🎯', k='goal', t=f'{u["module"]}: {u["main"]} (≈3 h 15)', goal=goal, s=s, dw=dw), f'{u["module"]}: {u["main"]}'
+        g = dict(ic='🎯', k='goal', t=f'{u["module"]}: {u["main"]} (≈3 h 15)', goal=goal, s=s, dw=dw)
+        opt = optional(u)
+        if opt: g['alt'] = opt
+        return g, f'{u["module"]}: {u["main"]}'
     if u['type'] == 'build':
         s = [recall] + [dict(t=a, n=b) for a, b in u['steps']]
         if u['links']: s[-1]['l'] = u['links']

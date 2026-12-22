@@ -1,36 +1,74 @@
 import { SecTitle } from '../components/Layout.jsx'
 
-const LIB = [
-  ['Scrimba: Fullstack Path', 'https://scrimba.com/fullstack-path-c0fullstack', 'الكورس الأساسي', 'كل الموديولات اللي فاضلالك، درس درس من غير ما حاجة تتنط: Accessible Development وEssential JavaScript وResponsive وAPIs، وTypeScript، وUI Design وReact وTesting وAdvanced React، وNode وDatabases وExpress، وNext.js وCareer وAI Engineering. كل يوم ليه دروس محددة بلينك مباشر، وأسماء الدروس متراجعة على Scrimba يوم 22 ديسمبر 2026.', true],
-  ['Scrimba: AI Engineer Path', 'https://scrimba.com/ai-engineer-path-c02v', 'الأساسي بعد كده', 'الموديولات اللي مش متكررة في Fullstack: Context Engineering وAgents وMCP وDeployment وVercel AI SDK. موديولين اختياريين مش في الأيام: Working with Images and Files وOpen-source Models.', true],
-  ['مصطفى سعد: C++ وبعدها DSA', 'https://cskilled.mykajabi.com/products/c', 'الـDSA كل يوم', 'من درس 10 (2D Arrays Practice) لحد الـOOP، وبعدها دبلومة هياكل البيانات والخوارزميات.', true],
-  ['الـdocs الرسمية وقت ما تحتاجها', 'https://developer.mozilla.org/', 'مش كورس', 'MDN وTypeScript Handbook وZod وReact Router وReact Hook Form وDrizzle وVitest، وPython وFastAPI لـ Manhaj. بتفتحها من لينك جوه مهمة اليوم بس، على قد اللي المشروع محتاجه.'],
-  ['System Design Primer', 'https://github.com/donnemartin/system-design-primer', 'آخر مرحلة', 'Scaling وCaching وQueues، ومنه design docs لـ ShipOps وسيستم القطر.'],
-  ['YouGlish وHelloTalk وTandem', 'https://youglish.com/', 'English', 'نطق الكلمات التقنية، ومحادثة مع إنسان كل جمعة.'],
-  ['LeetCode وCodeforces', 'https://leetcode.com/', 'تمرين زيادة', 'مسألة على نفس موضوع الـDSA لو فاضل وقت، ومسألة أساسية في يوم التمرين.'],
+// Every card is one link to one site. [name, url, Arabic note]
+const GROUPS = [
+  ['الأساسي', 'دول اللي ماشي عليهم كل يوم.', [
+    ['Scrimba Fullstack Path', 'https://scrimba.com/fullstack-path-c0fullstack', 'الكورس الأساسي. كل يوم ليه دروس محددة منه.'],
+    ['Scrimba AI Engineer Path', 'https://scrimba.com/ai-engineer-path-c02v', 'بعد الكورس الأساسي، في مرحلة الذكاء الاصطناعي.'],
+    ['C++ (Dr. Mostafa Saad)', 'https://cskilled.mykajabi.com/products/c', 'وقت حل المسائل كل يوم، من درس 10.'],
+    ['DSA (Dr. Mostafa Saad)', 'https://cskilled.mykajabi.com/products/c-5', 'بعد ما تخلص كورس C++.'],
+  ]],
+  ['اختياري: لو حاجة مش واضحة', 'كورساتك التانية. مش في الأيام، بترجع لها بس لو درس ما اتفهمش.', [
+    ['Angela Yu: Web Bootcamp', 'https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/', 'شرح أبسط للأساسيات.'],
+    ['Maximilian: Node.js', 'https://www.udemy.com/course/nodejs-the-complete-guide/learn/', 'شرح تاني للباك إند.'],
+    ['Yahya El-Araby: React 19', 'https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/', 'شرح بالعربي.'],
+    ['Next.js (Udemy)', 'https://www.udemy.com/course/nextjs-build-dynamic-fast-scalable-web-applications/learn/', 'شرح تاني.'],
+    ['Catalyst: Backend Mastery', 'https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/100', 'تعمّق في الباك إند.'],
+    ['Catalyst: Frontend Mastery', 'https://learning.catalystai.llc/learn/courses/frontend-mastery/lessons/100', 'تعمّق في الواجهات.'],
+    ['Mazen: AI Engineering', 'https://arabic.tech/learn/course/46/lesson/17038', 'شرح بالعربي.'],
+  ]],
+  ['المراجع الرسمية', 'بتفتحها من اللينك اللي جوه مهمة اليوم، على قد اللي محتاجه.', [
+    ['MDN Web Docs', 'https://developer.mozilla.org/', 'المرجع الأساسي للويب.'],
+    ['javascript.info', 'https://javascript.info/', 'شرح مكتوب ومرتب.'],
+    ['TypeScript Handbook', 'https://www.typescriptlang.org/docs/handbook/intro.html', 'المرجع الرسمي.'],
+    ['react.dev', 'https://react.dev/learn', 'المرجع الرسمي.'],
+    ['React Router', 'https://reactrouter.com/', 'التنقل بين الصفحات.'],
+    ['React Hook Form', 'https://react-hook-form.com/get-started', 'الفورمات.'],
+    ['Zod', 'https://zod.dev/', 'التحقق من الداتا.'],
+    ['Node.js Learn', 'https://nodejs.org/en/learn', 'المرجع الرسمي.'],
+    ['Express', 'https://expressjs.com/', 'المرجع الرسمي.'],
+    ['PostgreSQL Tutorial', 'https://www.postgresql.org/docs/current/tutorial.html', 'المرجع الرسمي.'],
+    ['Drizzle ORM', 'https://orm.drizzle.team/docs/get-started', 'التعامل مع قاعدة البيانات.'],
+    ['Vitest', 'https://vitest.dev/guide/', 'الاختبارات.'],
+    ['Next.js Learn', 'https://nextjs.org/learn', 'المرجع الرسمي.'],
+    ['AI SDK', 'https://ai-sdk.dev/docs', 'المرجع الرسمي.'],
+    ['Model Context Protocol', 'https://modelcontextprotocol.io/', 'المرجع الرسمي.'],
+    ['Python Tutorial', 'https://docs.python.org/3/tutorial/', 'للمشروع التاني بس.'],
+    ['FastAPI', 'https://fastapi.tiangolo.com/tutorial/', 'للمشروع التاني بس.'],
+    ['System Design Primer', 'https://github.com/donnemartin/system-design-primer', 'آخر مرحلة.'],
+  ]],
+  ['الإنجليزي', 'نص ساعة كلام كل يوم.', [
+    ['YouGlish', 'https://youglish.com/', 'نطق الكلمات من فيديوهات حقيقية.'],
+    ['HelloTalk', 'https://www.hellotalk.com/', 'محادثة مع ناس.'],
+    ['Tandem', 'https://www.tandem.net/', 'محادثة مع ناس.'],
+  ]],
+  ['تمرين زيادة', 'مسألة على نفس موضوع اليوم لو فاضل وقت.', [
+    ['LeetCode', 'https://leetcode.com/', 'مسائل.'],
+    ['Codeforces', 'https://codeforces.com/', 'مسائل.'],
+    ['NeetCode Roadmap', 'https://neetcode.io/roadmap', 'ترتيب المواضيع.'],
+  ]],
 ]
 
 export default function Sources() {
   return (
-    <section id="library" data-nav="المصادر" className="card" style={{ display: 'grid', gap: 16 }}>
+    <section id="library" data-nav="المصادر" className="card" style={{ display: 'grid', gap: 18 }}>
       <div style={{ display: 'grid', gap: 4 }}>
-        <SecTitle n={5}>المصادر: كورس واحد</SecTitle>
-        <p className="muted" style={{ fontSize: 14 }}>مصدر أساسي واحد لكل حاجة. ترتيب الموديولات ماشي على مراحلك (JavaScript ← TypeScript ← React ← الباك إند ← AI)، وده مختلف عن ترتيب Scrimba نفسه اللي بيحط الباك إند قبل React وTypeScript في الآخر. الكورسات التانية اللي معاك (Udemy وCatalyst ومازن) مش في الخطة. ولو حاجة مش واضحة، ارجع للـchallenge وحلّه تاني بدل ما تفتح مصدر جديد.</p>
+        <SecTitle n={5}>المصادر</SecTitle>
+        <p className="muted" style={{ fontSize: 14 }}>كل كارت لينك لموقع واحد. مصدر أساسي واحد لكل حاجة، والباقي اختياري.</p>
       </div>
-      <div style={{ overflowX: 'auto' }}>
-        <table className="comp lib">
-          <thead><tr><th>الكورس</th><th>دوره</th><th>هتاخد منه إيه</th></tr></thead>
-          <tbody>
-            {LIB.map(([n, u, role, what, main]) => (
-              <tr key={n}>
-                <td>{u ? <a href={u} target="_blank" rel="noopener">{n}</a> : n}</td>
-                <td className={main ? 'use' : ''}>{role}</td>
-                <td>{what}</td>
-              </tr>
+      {GROUPS.map(([title, note, items]) => (
+        <div key={title} style={{ display: 'grid', gap: 8 }}>
+          <div><h3>{title}</h3><span className="muted" style={{ fontSize: 13.5 }}>{note}</span></div>
+          <div className="srcgrid">
+            {items.map(([n, u, d]) => (
+              <a key={u} className="src" href={u} target="_blank" rel="noopener">
+                <b className="en">{n} ↗</b>
+                <span>{d}</span>
+              </a>
             ))}
-          </tbody>
-        </table>
-      </div>
+          </div>
+        </div>
+      ))}
     </section>
   )
 }
