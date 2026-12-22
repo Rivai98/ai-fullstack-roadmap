@@ -67,7 +67,7 @@ export default function Home() {
         <div className="lead">
           <span className="eyebrow">{PHL.length} مراحل | بدأت {fmtD(P.start)} | التواريخ تقدير بس</span>
           <h1>من الرجوع للكود لحد وظيفة <span className="shine" style={{ whiteSpace: 'nowrap' }}>AI Full-Stack</span> <span className="shine">Engineer</span></h1>
-          <p className="muted">كورس واحد بالترتيب (<b>Scrimba Fullstack</b> وبعده <b>Scrimba AI Engineer</b>)، وهدف واحد واضح كل يوم بالإنجليزي، وكل مرحلة بتخلص بشروط مش بتاريخ. JavaScript ← TypeScript ← React، وبعدها <b>ShipOps</b> ← الباك إند ← AI ← <b>Manhaj</b>. وDSA كل يوم. كل قاعدة هنا مبنية على أبحاث، شوفها في <Link to="/today" style={{ color: 'var(--accent)', fontWeight: 600 }}>يومك</Link>. نفس المهام في <a href={NOTION_HUB} target="_blank" rel="noopener" style={{ color: 'var(--accent)', fontWeight: 600 }}>نوشن</a>.</p>
+          <p className="muted">كورس واحد (<b>Scrimba Fullstack</b> وبعده <b>Scrimba AI Engineer</b>)، موديولاته مترتبة على مراحلك مش على ترتيب Scrimba. هدف واحد واضح كل يوم بالإنجليزي، وكل مرحلة بتخلص بشروط مش بتاريخ. JavaScript ← TypeScript ← React، وبعدها <b>ShipOps</b> ← الباك إند ← AI ← <b>Manhaj</b>. وDSA كل يوم. كل قاعدة هنا مبنية على أبحاث، شوفها في <Link to="/today" style={{ color: 'var(--accent)', fontWeight: 600 }}>يومك</Link>. نفس المهام في <a href={NOTION_HUB} target="_blank" rel="noopener" style={{ color: 'var(--accent)', fontWeight: 600 }}>نوشن</a>.</p>
           <div className="dnav" style={{ marginTop: 6 }}>
             <Link className="btn primary" to="/path">المراحل والأسابيع ←</Link>
             <Link className="btn" to="/today">يومك والأبحاث</Link>

@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 # Builds src/data/plan.json for the v4 plan (started 22 Dec 2026).
-# - One spine course in order (Scrimba Fullstack, then Scrimba AI Engineer). No alternative sources.
+# - One spine course (Scrimba Fullstack, then Scrimba AI Engineer). No alternative sources. The modules follow
+#   the phases Omar asked for (JS -> TS -> React -> backend -> AI), which is not Scrimba's own module order.
+#   Lesson names and ranges were checked against scrimba.com on 22 Dec 2026.
 # - One SMART goal per day, in English, with "Done when" checks (goal-setting theory).
 # - Every lesson day starts with recall and ends with a rebuild from scratch (retrieval practice, generation).
 # - Fridays: weekly retrieval test without AI + weekly review (spaced practice, progress principle).
@@ -23,7 +25,7 @@ def cap(s): return s[:1].upper() + s[1:]
 def en(t):
     t = re.sub(r'^واجب ', 'Homework: ', t); t = re.sub(r'^حلول ', 'Solutions: ', t); t = re.sub(r'^حل ', 'Solution: ', t)
     t = re.sub(r'^مشروع ', 'Project: ', t)
-    t = t.replace('(كمّل)', '(finish)').replace('مراجعة + ', 'Review + ').replace('مراجعة الأسبوع', 'Review of the week')
+    t = t.replace(' + واجب ', ' + Homework ').replace('(كمّل)', '(finish)').replace('مراجعة + ', 'Review + ').replace('مراجعة الأسبوع', 'Review of the week')
     t = t.replace('مناقشة الواجبات (اختياري)', 'Homework discussion (optional)').replace('مسايل مختلطة', 'Mixed problems')
     return t
 def en_topic(t):
@@ -94,12 +96,22 @@ def goal_task(u, first):
     if u['type'] == 'scrimba':
         rng = f'«{u["a"]}» → «{u["b"]}»' if u['b'] else f'«{u["a"]}»'
         frm = f'from «{u["a"]}» to «{u["b"]}»' if u['b'] else f'from «{u["a"]}»'
-        goal = f'Finish Scrimba {u["module"]} {frm}, solving every challenge before the solution, then rebuild {u["main"]} from a blank file in 45 min without AI.'
+        if u.get('solo'):
+            goal = f'Finish Scrimba {u["module"]} {frm}, solving every challenge before the solution, then start the solo project «{u["solo"]}» without AI.'
+            last = dict(t=f'Solo project: {u["solo"]} (45 min)', n='Read the requirements, set up the files and build the first feature. No video, no AI. You finish it in Saturday\'s solo block.')
+            dw = ['Every challenge tried before the solution', f'Solo project «{u["solo"]}» started and pushed to GitHub']
+        else:
+            goal = f'Finish Scrimba {u["module"]} {frm}, solving every challenge before the solution, then rebuild {u["main"]} from a blank file in 45 min without AI.'
+            last = dict(t='Rebuild (45 min)', n=f'Rebuild {u["main"]} from a blank file. No video, no AI. Compare with the solution only at the end.')
+            dw = ['Every challenge tried before the solution', f'{cap(u["main"])} rebuilt from scratch without AI', 'Pushed to GitHub']
         s = [recall,
              dict(t=f'Scrimba (≈2.5 h): {rng}', n='Pause at every challenge and solve it before watching the solution. Stuck 15 min? Re-watch the explanation, not the answer.', l=[['Open on Scrimba', u['url']]]),
-             dict(t='Rebuild (45 min)', n=f'Rebuild {u["main"]} from a blank file. No video, no AI. Compare with the solution only at the end.'),
-             dict(t='Push (5 min)', n='Commit to GitHub with a clear message (repo: scrimba-practice).')]
-        dw = ['Every challenge tried before the solution', f'{cap(u["main"])} rebuilt from scratch without AI', 'Pushed to GitHub']
+             last]
+        if u.get('extra'):
+            et, en_, el = u['extra']
+            s.append(dict(t=et, n=en_, l=[el]))
+            dw.append('Git section finished and one pull request merged')
+        s.append(dict(t='Push (5 min)', n='Commit to GitHub with a clear message (repo: scrimba-practice).'))
         return dict(ic='🎯', k='goal', t=f'{u["module"]}: {u["main"]} (≈3 h 15)', goal=goal, s=s, dw=dw), f'{u["module"]}: {u["main"]}'
     if u['type'] == 'build':
         s = [recall] + [dict(t=a, n=b) for a, b in u['steps']]
@@ -116,6 +128,7 @@ def goal_task(u, first):
 seq = [(p, u) for p in PHASES for u in p['units']]
 react_gate = max(i for i, (p, u) in enumerate(seq) if p['k'] == 'react')  # daily applying starts after this
 days, weeks, wk_units = [], [], []
+pending = []  # Scrimba solo projects started but not finished yet
 date, ui, slot_i, step_i, prob_i, wn = START, 0, 0, 0, 0, 1
 week_start = START
 PHN = {p['k']: [p['name'], p['c']] for p in PHASES}
@@ -140,7 +153,7 @@ def close_week(end):
 while ui < len(seq) or (days and days[-1]['kind'] != 'light'):
     i = len(days) + 1
     base = dict(i=i, date=date.isoformat(), w=wn, dn=dname(date))
-    if date.weekday() == 4:  # Friday: light review day
+    if date.weekday() == 4 or ui >= len(seq):  # Friday (or the day after the last goal): light review day
         ph = days[-1]['ph']
         wd = [d for d in days if d['w'] == wn and d['kind'] != 'light']
         apply_more = ' And write this week\'s LinkedIn post: one thing you learned or built.' if any(p['k'] == ph for p in PHASES[3:]) else ''
@@ -151,14 +164,12 @@ while ui < len(seq) or (days and days[-1]['kind'] != 'light'):
               dw=['A line for every goal, from memory', 'The hardest challenge rebuilt without help']),
          dict(ic='🔄', k='review', t='Weekly review (20 min)', s=[dict(t='Answer 4 questions in Weekly Reviews', n='What worked? What stopped me? What did I finish? What will I change next week?', l=[['Weekly Reviews', REVIEWS]]),
               dict(t='Plan next week (if-then)', n='Write when and where you will study each day: "At [time], at [place], I open Scrimba." Plus one plan for your biggest blocker: "If [blocker], then I [action]."')]),
-         dict(ic='📚', k='catch', t='Catch up (1 h)', s=[dict(t='Finish what is open', n='Any goal not ticked yet. Nothing open? Redo the test challenge you found hardest, or review your Notes marked for today.', l=[['Notes', NOTES]])]),
+         dict(ic='📚', k='catch', t='Catch up (1 h)', s=[dict(t='Finish what is open', n='Any goal not ticked yet' + ((', then keep going on your open solo project: ' + ', '.join(pending) + '.') if pending else '.') + ' Nothing open? Redo the test challenge you found hardest, or review your Notes marked for today.', l=[['Notes', NOTES]])]),
          dict(ic='🗣️', k='english', t='English with a person (30 min)', s=[dict(t='Conversation', n='30 min on HelloTalk, Tandem or with a tutor. Can\'t find anyone? 30 min with a voice AI and record yourself.', l=[['HelloTalk', 'https://www.hellotalk.com/'], ['Tandem', 'https://www.tandem.net/']])]),
          dict(ic='📨', k='apply', t='Apply (45 min)', s=[dict(t='Applications', n=f'Follow up on old applications, then 2 quality applications. {ROLES}{apply_more}', l=[['Jobs site', JOBS]])]),
         ]
         days.append(dict(base, kind='light', gate=False, deep=False, ph=ph, phname=PHN[ph][0], topic=f'Weekly review {wn}', title=f'اليوم {i} · مراجعة الأسبوع {wn}', tasks=tasks))
         close_week(date)
-    elif ui >= len(seq):
-        pass  # all goals done: go straight to the last weekly review
     else:
         deep = date.weekday() == 5
         p, u = seq[ui]
@@ -170,8 +181,15 @@ while ui < len(seq) or (days and days[-1]['kind'] != 'light'):
         else:
             slot = STEPS[step_i]; step_i += 1
         slot_i += 1
+        if u.get('solo'): pending.append(u['solo'])
         tasks = [g, dsa_task(slot, deep)]
-        if deep: tasks.append(dict(ic='🛠️', k='build', t='Solo practice (2 h)', s=[dict(t='Build something alone', n=p['solo'])]))
+        if deep:
+            if pending:
+                sp = pending.pop(0)
+                tasks.append(dict(ic='🛠️', k='build', t=f'Solo project: {sp} (2 h)', s=[dict(t=f'Finish the Scrimba solo project «{sp}»', n='Build it from the requirements on Scrimba. No AI. Deploy it and push it to GitHub.' + (f' Still open after this one: {", ".join(pending)}.' if pending else ''))],
+                                  dw=['It meets the requirements listed on Scrimba', 'Deployed with a link and pushed to GitHub']))
+            else:
+                tasks.append(dict(ic='🛠️', k='build', t='Solo practice (2 h)', s=[dict(t='Build something alone', n=p['solo'])]))
         tasks.append(habits(i, ui > react_gate, u['type'] == 'gate', p['k']))
         days.append(dict(base, kind='work', gate=u['type'] == 'gate', deep=deep, ph=p['k'], phname=p['name'], topic=topic, dsa_topic=slot[0],
                          title=f'اليوم {i} · {topic}', tasks=tasks))
