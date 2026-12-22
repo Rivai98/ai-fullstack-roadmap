@@ -19,9 +19,8 @@ function Detail({ i }) {
         <div className="detail-head"><h3>الأسبوع {i} | <Bdi>{w.title}</Bdi></h3>{w.gate && <span className="pill gate">{w.gate}</span>}{i === cur && <span className="pill">الأسبوع الحالي</span>}</div>
         <div className="muted num" style={{ fontSize: 14 }}>{w.range} | {w.phase}</div>
         <p><Bdi>{w.goal}</Bdi></p>
-        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🛠️ ShipOps آخر الأسبوع</b><span><Bdi>{w.product}</Bdi></span></div>
-        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>📚 هتتعلم</b><div className="chips">{w.learn.map((c) => <span key={c} className="chip" dir="auto">{c}</span>)}</div></div>
-        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🗓️ أيام الأسبوع</b>
+        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🎯 أهداف الأسبوع</b><ul className="checks small" dir="ltr">{w.learn.map((c) => <li key={c}><span>{c}</span></li>)}</ul></div>
+        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🗓️ أيام الأسبوع (التواريخ تقدير)</b>
           <ul className="checks small">{dlist.map((d) => <li key={d.i}><Link to={`/day/${d.i}`} style={{ color: 'inherit', textDecoration: 'none' }}><span dir="auto"><Bdi>{d.title}</Bdi></span></Link></li>)}</ul></div>
         <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🧩 DSA: <bdi>{w.dsa}</bdi></b>
           <div className="chips">{w.probs.map(([n, u]) => <a key={u} className="chip" href={u} target="_blank" rel="noopener" dir="ltr">{n}</a>)}</div></div>
@@ -32,11 +31,11 @@ function Detail({ i }) {
       </div>
       <div style={{ display: 'grid', gap: 10, alignContent: 'start' }}>
         <b style={{ fontSize: 14 }}>✅ آخر الأسبوع لازم يبقى | علّم لما يخلص</b>
-        <ul className="checks">{w.done.map((e, j) => {
+        <ul className="checks" dir="ltr">{w.done.map((e, j) => {
           const id = `e${i}_${j}`, on = !!S[id]
           return <li key={id}><label className={on ? 'on' : ''}><input type="checkbox" id={id} checked={on} onChange={(ev) => set(id, ev.target.checked)} /><span><Bdi>{e}</Bdi></span></label></li>
         })}</ul>
-        <div className="gatebox" style={{ background: 'var(--accent-soft)' }}><span className="dia" style={{ background: 'var(--accent)' }} /><span><b>🧪 اختبار الجمعة:</b> <Bdi>{w.test}</Bdi></span></div>
+        <div className="gatebox" style={{ background: 'var(--accent-soft)' }}><span className="dia" style={{ background: 'var(--accent)' }} /><span><b>🧪 اختبار الجمعة:</b> <span dir="ltr"><Bdi>{w.test}</Bdi></span></span></div>
       </div>
     </div>
   )
@@ -63,8 +62,8 @@ export default function Path() {
     <section id="path" data-nav="المسار" className="card" style={{ display: 'grid', gap: 16 }}>
       <div className="track-head">
         <div style={{ display: 'grid', gap: 4 }}>
-          <SecTitle n={3}>المسار أسبوع بأسبوع</SecTitle>
-          <p className="muted" style={{ fontSize: 14 }}>كل دايرة أسبوع، والمعيّن بوابة لازم تعديها قبل اللي بعدها. دوس على أي أسبوع تشوف تفاصيله.</p>
+          <SecTitle n={3}>المراحل والأسابيع</SecTitle>
+          <p className="muted" style={{ fontSize: 14 }}>كل دايرة أسبوع بالتقدير، والمعيّن بوابة آخر المرحلة. «إنت هنا» بيمشي مع أول هدف لسه ما خلصش، مش مع التاريخ.</p>
         </div>
         <div className="legend">{ORDER.map((o, k) => <span key={k}><i style={{ background: PHC(o.ph) }} />{PHN(o.ph)}</span>)}</div>
       </div>

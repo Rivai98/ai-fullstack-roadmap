@@ -280,6 +280,15 @@ h2.sec::after{content:"";display:block;height:3px;width:56px;margin-top:10px;bor
 .tsteps .alt .stt{color:var(--muted)}
 .tasks a.tl{font-size:12.5px;font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap;padding:4px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
 @media (max-width:640px){.tsteps{padding-inline-start:0}}
+/* v4: SMART goal + Done-when box (tasks are in English, laid out LTR) */
+.tasks li.task{text-align:left}
+.tgoal{margin:0;padding-inline-start:76px;font-size:14px;line-height:1.7;color:var(--ink)}
+.tgoal b{color:var(--c)}
+.tdw{margin-inline-start:76px;border:1px dashed color-mix(in srgb,var(--c) 45%,transparent);border-radius:10px;padding:8px 12px;font-size:13.5px;line-height:1.7;background:color-mix(in srgb,var(--c) 6%,transparent)}
+.tdw b{font-size:13px}
+.tdw ul{margin:4px 0 0;padding-inline-start:20px}
+.tdw li::marker{color:var(--c)}
+@media (max-width:640px){.tgoal{padding-inline-start:0}.tdw{margin-inline-start:0}}
 .alldone{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,var(--accent-soft),color-mix(in srgb,var(--p2) 12%,transparent));animation:pop .5s both}
 .alldone b{font-family:var(--display);font-size:16px}
 .alldone .btn{margin-inline-start:auto;font-weight:700}

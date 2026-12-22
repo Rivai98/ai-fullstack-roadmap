@@ -13,7 +13,10 @@ export const notionUrl = (i) => notion[String(i)]
 export const PHC = (k) => plan.phases[k][1]
 export const PHN = (k) => plan.phases[k][0]
 export const wk = (n) => W[n - 1]
-export const gates = W.filter((w) => w.gate)
+export const PHL = plan.phaseList
+export const phaseOf = (k) => PHL.find((p) => p.k === k)
+// Checkpoint days (one per phase), in order
+export const gates = PHL.map((p) => ({ ...p, gate: 'بوابة ' + p.name, gdate: p.est, day: DAYS[p.gateDay - 1] }))
 
 const DAY = 864e5
 const MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']
@@ -30,17 +33,22 @@ export function cairoToday() {
   }
 }
 
-// Everything that depends on "today"
-export function getNow() {
+// Everything that depends on progress. The plan moves when you finish a goal, not when the date changes:
+// "now" is the first day whose goal (task 0) is not ticked yet. Dates are estimates only.
+export function getNow(S = {}) {
   const todayStr = cairoToday()
-  const today = utc(todayStr)
-  const rawIdx = Math.round((today - utc(P.start)) / DAY) + 1
-  const dayIdx = Math.max(0, Math.min(TOTAL, rawIdx))
-  const cur = rawIdx < 1 ? 0 : rawIdx > TOTAL ? NW + 1 : Math.ceil(rawIdx / 7)
-  const daysUntil = (iso) => Math.max(0, Math.round((utc(iso) - today) / DAY))
-  const nextGate = gates.find((g) => utc(g.gdate) >= today) || gates[gates.length - 1]
-  return { todayStr, rawIdx, dayIdx, cur, daysUntil, nextGate, curWeek: Math.min(Math.max(cur, 1), NW), firstDay: Math.max(1, Math.min(TOTAL, dayIdx || 1)) }
+  let ptr = DAYS.findIndex((d) => !S[`d${d.i}_0`]) + 1
+  const finished = ptr === 0
+  if (finished) ptr = TOTAL
+  const D = DAYS[ptr - 1]
+  const cur = finished ? NW + 1 : D.w
+  const phase = phaseOf(D.ph)
+  const nextGate = gates.find((g) => g.gateDay >= ptr) || gates[gates.length - 1]
+  const goalsLeft = (toDay) => DAYS.filter((d) => d.i >= ptr && d.i <= toDay && d.kind === 'work').length
+  const late = Math.max(0, Math.round((utc(todayStr) - utc(D.date)) / DAY))
+  return { todayStr, rawIdx: ptr, dayIdx: ptr, cur, finished, phase, nextGate, goalsLeft, late,
+    curWeek: Math.min(Math.max(cur, 1), NW), firstDay: ptr }
 }
 
 // Colors for task kinds (same as the old site)
-export const KC = { english: 'var(--int)', learn: 'var(--buf)', build: 'var(--p1)', dsa: 'var(--p2)', apply: 'var(--gate)', log: 'var(--accent)', review: 'var(--p2)', test: 'var(--int)', catch: 'var(--prep)' }
+export const KC = { english: 'var(--int)', learn: 'var(--buf)', goal: 'var(--accent)', habit: 'var(--int)', build: 'var(--p1)', dsa: 'var(--p2)', apply: 'var(--gate)', log: 'var(--accent)', review: 'var(--p2)', test: 'var(--int)', catch: 'var(--prep)' }

@@ -1,33 +1,21 @@
 import { SecTitle } from '../components/Layout.jsx'
 
 const LIB = [
-  ['Scrimba: Fullstack Path', 'https://scrimba.com/fullstack-path-c0fullstack', 'العمود الفقري', 'خلصت منه 22%. هتكمّل من Essential JavaScript لحد Next.js وCareer، والدروس مربوطة بالأيام بلينكات مباشرة.', true],
-  ['Scrimba: AI Engineer Path', 'https://scrimba.com/ai-engineer-path-c02v', 'أساسي للـAI', 'Structured output، وContext، وAI SDK، وAgents، وMCP، وEmbeddings وRAG. وroadmap.sh نفسه بيرشّحه.', true],
-  ['Maximilian: NodeJS', 'https://www.udemy.com/course/nodejs-the-complete-guide/learn/', 'بديل للباك إند', 'Express، وREST، وValidation، وError handling، وAuth، وTesting، وDeploy، وNode + TypeScript.'],
-  ['Angela Yu: Bootcamp', 'https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/', 'بديل أبسط', 'DOM، وFlexbox وGrid، وGit، وAPIs، وSQL وPostgreSQL، وAuth، وReact.'],
-  ['يحيى العربي: React 19', 'https://www.udemy.com/course/reactjs-19-the-complete-guide-for-beginners/learn/', 'بديل عربي', 'JS وTS refresher، وReact Hooks، وRouting، وRules of React.'],
-  ['Next.js (Udemy)', 'https://www.udemy.com/course/nextjs-build-dynamic-fast-scalable-web-applications/learn/', 'بديل', 'أساسيات Next.js في أسبوع 11.'],
-  ['Catalyst: Backend + Frontend Mastery', 'https://learning.catalystai.llc/learn/courses/backend-mastery/lessons/100', 'عمق', 'HTTP، وSQL، وTransactions، وAuth، وDocker، وCI/CD، وSystem Design، والانترفيو.'],
-  ['مازن: AI Engineering (arabic.tech)', 'https://arabic.tech/learn/course/46/lesson/17038', 'بديل عربي للـAI', 'Prompting، وStructured outputs، وAgents، وRAG، وEvals، وPrompt injection.'],
-  ['مصطفى سعد: دبلومة البرمجة والـOOP بـ C++', 'https://cskilled.mykajabi.com/products/c', 'وقت الـDSA (45 د)', 'إنت واقف عند درس 10. هتكمّل منه: Functions وRecursion وStruct وSTL وPointers وOOP، وكل درس وواجبه.', true],
-  ['مصطفى سعد: دبلومة هياكل البيانات والخوارزميات بـ C++', 'https://cskilled.mykajabi.com/products/c-5', 'وقت الـDSA بعدها', 'من أسبوع 10: Vector وLinked List وStack وQueue وTrees وHeap وHash وSorting وBinary Search وGraphs وDP.', true],
-  ['TypeScript Handbook + Total TypeScript', 'https://www.typescriptlang.org/docs/handbook/intro.html', 'أسبوع TypeScript', 'Narrowing وGenerics وUtility types وstrict mode. وZod للـvalidation.', true],
-  ['Python Tutorial (الرسمي)', 'https://docs.python.org/3/tutorial/', 'أسبوع Python', 'الأساسيات وdata structures وclasses وmodules، ومعاه pytest وhttpx.', true],
-  ['FastAPI Tutorial (الرسمي)', 'https://fastapi.tiangolo.com/tutorial/', 'Manhaj backend', 'Pydantic وDependencies وSQL وSecurity وTesting وDocker.', true],
-  ['Docker + Redis + BullMQ docs', 'https://docs.docker.com/get-started/', 'عمق الباك إند', 'Dockerfile وCompose، والكاش بـ Redis، والـqueues بـ retries.'],
-  ['System Design Primer', 'https://github.com/donnemartin/system-design-primer', 'أسبوعين System Design', 'Scaling وCaching وQueues وReplication، وأسئلة شائعة.'],
-  ['YouGlish', 'https://youglish.com/', 'English', 'نطق الكلمات التقنية من فيديوهات حقيقية.'],
-  ['HelloTalk وTandem', 'https://www.hellotalk.com/', 'English مع ناس', 'تبادل لغات ببلاش: محادثة كل جمعة مع حد بيتعلم عربي. أو tutor لو حابب.'],
-  ['LeetCode وCodeforces وNeetCode', 'https://neetcode.io/roadmap', 'تمرين إضافي', 'مسألة على نفس موضوع اليوم لو فاضل وقت. مش لازم تمشي بالترتيب.'],
-  ['roadmap.sh', 'https://roadmap.sh/full-stack', 'خريطة', 'نقط التفتيش (Static ← Interactivity ← CRUD ← Deployment ← CI/CD) ومواضيع الـAI Engineer.'],
+  ['Scrimba: Fullstack Path', 'https://scrimba.com/fullstack-path-c0fullstack', 'الكورس الأساسي', 'بالترتيب: Essential JavaScript وResponsive وAPIs، وTypeScript، وReact وAdvanced React، وNode وSQL وExpress وTesting، وNext.js وCareer وAI Engineering. كل يوم ليه دروس محددة بلينك مباشر.', true],
+  ['Scrimba: AI Engineer Path', 'https://scrimba.com/ai-engineer-path-c02v', 'الأساسي بعد كده', 'Structured output وContext وAI SDK وAgents وMCP، وبعدها Embeddings وRAG لـ Manhaj.', true],
+  ['مصطفى سعد: C++ وبعدها DSA', 'https://cskilled.mykajabi.com/products/c', 'الـDSA كل يوم', 'من درس 10 (2D Arrays Practice) لحد الـOOP، وبعدها دبلومة هياكل البيانات والخوارزميات.', true],
+  ['الـdocs الرسمية وقت ما تحتاجها', 'https://developer.mozilla.org/', 'مش كورس', 'MDN وTypeScript Handbook وZod وReact Router وReact Hook Form وDrizzle وVitest، وPython وFastAPI لـ Manhaj. بتفتحها من لينك جوه مهمة اليوم بس، على قد اللي المشروع محتاجه.'],
+  ['System Design Primer', 'https://github.com/donnemartin/system-design-primer', 'آخر مرحلة', 'Scaling وCaching وQueues، ومنه design docs لـ ShipOps وسيستم القطر.'],
+  ['YouGlish وHelloTalk وTandem', 'https://youglish.com/', 'English', 'نطق الكلمات التقنية، ومحادثة مع إنسان كل جمعة.'],
+  ['LeetCode وCodeforces', 'https://leetcode.com/', 'تمرين زيادة', 'مسألة على نفس موضوع الـDSA لو فاضل وقت، ومسألة أساسية في يوم التمرين.'],
 ]
 
 export default function Sources() {
   return (
     <section id="library" data-nav="المصادر" className="card" style={{ display: 'grid', gap: 16 }}>
       <div style={{ display: 'grid', gap: 4 }}>
-        <SecTitle n={5}>كل الكورسات اللي معاك</SecTitle>
-        <p className="muted" style={{ fontSize: 14 }}>كل درس ليه مصدر أساسي، ومعاه مصادر بديلة من باقي كورساتك. لو حاجة مش واضحة، اسمعها من حد تاني بدل ما تقف.</p>
+        <SecTitle n={5}>المصادر: كورس واحد بالترتيب</SecTitle>
+        <p className="muted" style={{ fontSize: 14 }}>مصدر أساسي واحد لكل حاجة. الكورسات التانية اللي معاك (Udemy وCatalyst ومازن) مش في الخطة. ولو حاجة مش واضحة، ارجع للـchallenge وحلّه تاني بدل ما تفتح مصدر جديد.</p>
       </div>
       <div style={{ overflowX: 'auto' }}>
         <table className="comp lib">

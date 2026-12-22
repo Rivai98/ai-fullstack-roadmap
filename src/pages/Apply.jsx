@@ -1,13 +1,14 @@
 import { useState } from 'react'
-import { JOBS_URL } from '../lib/plan'
+import { JOBS_URL, PHL } from '../lib/plan'
 import { useStore } from '../lib/store.jsx'
 import Bdi from '../components/Bdi.jsx'
 import { SecTitle } from '../components/Layout.jsx'
 
+// [label, what, details, first phase, last phase] (phase order in plan.phaseList)
 const STEPS = [
-  ['من النهارده لأسبوع 12', 'خفيف: 2 طلب جودة كل يوم (حوالي 12 في الأسبوع)', 'وظايف Full Stack أو Frontend (React) مناسبة لخبرتك في زون نت. لو فيها React Native جنب الويب عادي، بس مش وظايف موبايل بس. CV مناسب + سطرين + follow-up بعد 7 أيام. الأولوية: مصر، وبعدها الخليج.', 1, 12],
-  ['من أسبوع 13', 'الجد: 3 طلبات جودة كل يوم (حوالي 18 في الأسبوع)', 'ShipOps منشور: لينكه في كل طلب + referral. بوست LinkedIn كل أسبوع، وبوست عند كل بوابة.', 13, 17],
-  ['من أسبوع 18', 'الجد + AI وremote', 'ShipOps AI منشور: ضيف وظايف AI Full Stack وremote عالمي (LinkedIn وWellfound وRemoteOK)، ومن أسبوع 22 لينك Manhaj كمان.', 18, 26],
+  ['لحد بوابة React', 'خفيف: يوم الجمعة بس (2 طلب جودة + follow-up)', 'وظايف Full Stack أو Frontend (React) مناسبة لخبرتك في زون نت. CV مناسب + سطرين + follow-up بعد 7 أيام. الأولوية: مصر، وبعدها الخليج. الوقت الباقي كله للأساسيات.', 0, 2],
+  ['من بداية ShipOps', 'كل يوم: 2 طلب جودة (30 د) + الجمعة', 'لينك ShipOps في كل طلب أول ما يبقى منشور. بوست LinkedIn كل أسبوع، وبوست عند كل بوابة.', 3, 5],
+  ['من مرحلة AI', 'كل يوم + وظايف AI وremote', 'ضيف وظايف AI Full Stack وremote عالمي (LinkedIn وWellfound وRemoteOK)، ولينك Manhaj لما يخلص.', 6, 8],
 ]
 
 export default function Apply() {
@@ -20,8 +21,8 @@ export default function Apply() {
   return (
     <section id="apply" data-nav="التقديم" className="card" style={{ display: 'grid', gap: 16 }}>
       <div style={{ display: 'grid', gap: 4 }}>
-        <SecTitle n={6}>التقديم: من النهارده</SecTitle>
-        <p className="muted" style={{ fontSize: 14 }}>إنت عندك خبرة حقيقية: 4 تطبيقات منشورة من شغلك في زون نت. قدّم بيها من أول يوم، والمشاريع بتقوّي الـCV كل أسبوع.</p>
+        <SecTitle n={6}>التقديم</SecTitle>
+        <p className="muted" style={{ fontSize: 14 }}>إنت عندك خبرة حقيقية: 4 تطبيقات منشورة من شغلك في زون نت. قدّم بيها كل جمعة من دلوقتي، وكل يوم من أول ما تبدأ ShipOps.</p>
         <div className="jobcta">
           <span className="jc-ic">📨</span>
           <div className="jc-tx"><b>موقع الوظايف</b><span>الوظايف المتجمعة من LinkedIn وWuzzuf وBayt، ومعاها الـCVs</span><code dir="ltr">tinyurl.com/omar-jobs-cairo</code></div>
@@ -30,7 +31,7 @@ export default function Apply() {
       </div>
       <div className="steps">
         {STEPS.map(([k, b, d, a, z]) => {
-          const live = now.cur >= a && now.cur <= z
+          const pi = PHL.findIndex((p) => p.k === now.phase.k), live = pi >= a && pi <= z
           return <div key={k} className={'step' + (live ? ' live' : '')}><span className="k">{k}{live ? ' | دلوقتي' : ''}</span><b>{b}</b><span className="muted" style={{ fontSize: 14 }}><Bdi>{d}</Bdi></span></div>
         })}
       </div>

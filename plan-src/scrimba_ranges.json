@@ -1,0 +1,382 @@
+{
+"0dh": [
+"Welcome to Essential JavaScript",
+"Form Data 1",
+"https://scrimba.com/fullstack-path-c0fullstack/~0dh"
+],
+"0e7": [
+"Aside: FormData methods",
+"Render the radios inputs",
+"https://scrimba.com/fullstack-path-c0fullstack/~0e7"
+],
+"0et": [
+"Aside: .includes()",
+"Recap",
+"https://scrimba.com/fullstack-path-c0fullstack/~0et"
+],
+"0fp": [
+"Intro",
+"Like a tweet part 4: handleLikeClick()",
+"https://scrimba.com/fullstack-path-c0fullstack/~0fp"
+],
+"0gb": [
+"Like a tweet part 5: find the tweet object",
+"Recap",
+"https://scrimba.com/fullstack-path-c0fullstack/~0gb"
+],
+"0lf": [
+"Introduction to Branching and Pull Requests",
+null,
+"https://scrimba.com/fullstack-path-c0fullstack/~0lf"
+],
+"0gu": [
+"Intro to Mini Projects",
+"The Ternary Operator for Complex Conditionals",
+"https://scrimba.com/fullstack-path-c0fullstack/~0gu"
+],
+"0ho": [
+"Ternary Operator Challenge",
+"Solo Project - Restaurant Ordering app",
+"https://scrimba.com/fullstack-path-c0fullstack/~0ho"
+],
+"07dy": [
+"Welcome to Responsive Design",
+"Wrap the featured items with flexbox",
+"https://scrimba.com/fullstack-path-c0fullstack/~07dy"
+],
+"0ji": [
+"Recap",
+"Product splash page recap",
+"https://scrimba.com/fullstack-path-c0fullstack/~0ji"
+],
+"0ka": [
+"Deploy your splash page to Netlify",
+"Solo Project - Learning Journal",
+"https://scrimba.com/fullstack-path-c0fullstack/~0ka"
+],
+"05tk": [
+"Welcome to Accessible Development",
+"Outro",
+"https://scrimba.com/fullstack-path-c0fullstack/~05tk"
+],
+"0lo": [
+"Welcome to APIs and Async JS",
+"Section Recap",
+"https://scrimba.com/fullstack-path-c0fullstack/~0lo"
+],
+"0ma": [
+"Section Intro",
+"Section Recap",
+"https://scrimba.com/fullstack-path-c0fullstack/~0ma"
+],
+"0n0": [
+"Solo Project - Color Scheme Generator",
+"War - Styling part 1",
+"https://scrimba.com/fullstack-path-c0fullstack/~0n0"
+],
+"0nl": [
+"War - Styling part 2",
+"Promises review",
+"https://scrimba.com/fullstack-path-c0fullstack/~0nl"
+],
+"0oa": [
+"Promise rejection",
+"Module Outro",
+"https://scrimba.com/fullstack-path-c0fullstack/~0oa"
+],
+"04lp": [
+"Welcome to Node",
+"Wrapping Things Up",
+"https://scrimba.com/fullstack-path-c0fullstack/~04lp"
+],
+"03gq": [
+"Intro",
+"serve the frontend",
+"https://scrimba.com/fullstack-path-c0fullstack/~03gq"
+],
+"05is": [
+"Getting the JSON Data",
+"Solo Project - GoldDigger",
+"https://scrimba.com/fullstack-path-c0fullstack/~05is"
+],
+"03b2": [
+"Introduction",
+"MAX, MIN, AVG",
+"https://scrimba.com/fullstack-path-c0fullstack/~03b2"
+],
+"0znp": [
+"GROUP BY",
+"Recap",
+"https://scrimba.com/fullstack-path-c0fullstack/~0znp"
+],
+"0ylq": [
+"Welcome to Express",
+"Wrapping Things Up",
+"https://scrimba.com/fullstack-path-c0fullstack/~0ylq"
+],
+"052t": [
+"Intro",
+"Add user to DB",
+"https://scrimba.com/fullstack-path-c0fullstack/~052t"
+],
+"02d4": [
+"Aside: Hash & bcrypt",
+"Outro",
+"https://scrimba.com/fullstack-path-c0fullstack/~02d4"
+],
+"03ha": [
+"Welcome to the Testing Module",
+"Congratulations!",
+"https://scrimba.com/fullstack-path-c0fullstack/~03ha"
+],
+"027m": [
+"Welcome to TypeScript",
+"Utility Types & Partial",
+"https://scrimba.com/fullstack-path-c0fullstack/~027m"
+],
+"0mw": [
+"Intro to Express & TypeScript",
+null,
+"https://scrimba.com/fullstack-path-c0fullstack/~0mw"
+],
+"0p0": [
+"Welcome to the UI Design Module",
+"Desktop Media Query",
+"https://scrimba.com/fullstack-path-c0fullstack/~0p0"
+],
+"0xp2": [
+"Welcome to React.js Fundamentals",
+"Custom Components - Parent/Child Components",
+"https://scrimba.com/fullstack-path-c0fullstack/~0xp2"
+],
+"05uc": [
+"Styling with Classes",
+"Props part 3: Create a contact component",
+"https://scrimba.com/fullstack-path-c0fullstack/~05uc"
+],
+"03po": [
+"Props part 4: Passing data into a component",
+"Section 2 Recap",
+"https://scrimba.com/fullstack-path-c0fullstack/~03po"
+],
+"06at": [
+"Section 3 Intro",
+"Complex state: Objects",
+"https://scrimba.com/fullstack-path-c0fullstack/~06at"
+],
+"0z7w": [
+"Complex state: updating state objects",
+"Conditional rendering quiz",
+"https://scrimba.com/fullstack-path-c0fullstack/~0z7w"
+],
+"0xhy": [
+"Chef Claude: conditional rendering challenge 1",
+"Section 3 Outro",
+"https://scrimba.com/fullstack-path-c0fullstack/~0xhy"
+],
+"0z2m": [
+"Section 4 Intro",
+"Meme Generator - Fetch Memes",
+"https://scrimba.com/fullstack-path-c0fullstack/~0z2m"
+],
+"07ld": [
+"State and Effect practices",
+"Tenzies: Hold dice - part 3",
+"https://scrimba.com/fullstack-path-c0fullstack/~07ld"
+],
+"05kc": [
+"Tenzies: End game - part 1",
+"Assembly Endgame - Only display correctly guessed letters in word",
+"https://scrimba.com/fullstack-path-c0fullstack/~05kc"
+],
+"0zdh": [
+"Assembly Endgame - Wrong guess count",
+"Module Outro",
+"https://scrimba.com/fullstack-path-c0fullstack/~0zdh"
+],
+"011p": [
+"Introduction to React Router 6",
+"Nesting the /host routes",
+"https://scrimba.com/fullstack-path-c0fullstack/~011p"
+],
+"05me": [
+"Omit Utility Type",
+"Congrats!",
+"https://scrimba.com/fullstack-path-c0fullstack/~05me"
+],
+"02jn": [
+"Welcome to Next.js",
+"Links in Next.js",
+"https://scrimba.com/fullstack-path-c0fullstack/~02jn"
+],
+"0xyn": [
+"Challenge - Add Links to Navbar",
+"Cat Facts - SSG Pt. 1",
+"https://scrimba.com/fullstack-path-c0fullstack/~0xyn"
+],
+"05br": [
+"CatFacts - Add Fetch",
+"Reading Models from the Database",
+"https://scrimba.com/fullstack-path-c0fullstack/~05br"
+],
+"0zmd": [
+"Reading Categories from the Database",
+"Sending Sort Params to the Data Layer",
+"https://scrimba.com/fullstack-path-c0fullstack/~0zmd"
+],
+"05df": [
+"Sorting Data with SQL ORDER BY",
+"Updating the URL with a Page Query",
+"https://scrimba.com/fullstack-path-c0fullstack/~05df"
+],
+"07qi": [
+"Reading the Page Query on the Server",
+"Section 3 Outro",
+"https://scrimba.com/fullstack-path-c0fullstack/~07qi"
+],
+"02fj": [
+"Intro",
+"Outro",
+"https://scrimba.com/ai-engineer-path-c02v/~02fj"
+],
+"03bk": [
+"Welcome to the Career Module",
+"LinkedIn Outro",
+"https://scrimba.com/fullstack-path-c0fullstack/~03bk"
+],
+"016b": [
+"Writing a Resume",
+"Solution - Pizza Night?",
+"https://scrimba.com/fullstack-path-c0fullstack/~016b"
+],
+"017g": [
+"Challenge - Find Free Podcasts",
+"Interview Questions: The Virtual DOM",
+"https://scrimba.com/fullstack-path-c0fullstack/~017g"
+],
+"0yzu": [
+"Welcome to AI Engineering",
+"Streaming AI Responses",
+"https://scrimba.com/fullstack-path-c0fullstack/~0yzu"
+],
+"06zq": [
+"Gift Genie UI Streaming Challenge",
+"Solo Project - Translation App",
+"https://scrimba.com/fullstack-path-c0fullstack/~06zq"
+],
+"02aw": [
+"Few Shot Prompting",
+"Structured Outputs",
+"https://scrimba.com/ai-engineer-path-c02v/~02aw"
+],
+"0ju": [
+"Aside: Token Costs & Context Windows",
+"Rendering Markdown Safely",
+"https://scrimba.com/ai-engineer-path-c02v/~0ju"
+],
+"02fs": [
+"Context Engineering Intro",
+"Context Engineering Outro",
+"https://scrimba.com/ai-engineer-path-c02v/~02fs"
+],
+"0zad": [
+"Vercel ai sdk basics",
+"Challenge: Vercel ai sdk structured outputs",
+"https://scrimba.com/ai-engineer-path-c02v/~0zad"
+],
+"075b": [
+"Your next big step in AI engineering",
+"Build action functions",
+"https://scrimba.com/fullstack-path-c0fullstack/~075b"
+],
+"0x5v": [
+"What Are Agents?",
+null,
+"https://scrimba.com/ai-engineer-path-c02v/~0x5v"
+],
+"0g5": [
+"The Loop",
+"Returning Tool Results",
+"https://scrimba.com/ai-engineer-path-c02v/~0g5"
+],
+"0xdu": [
+"Write ReAct prompt - part 1 - planning",
+"Nice work!",
+"https://scrimba.com/fullstack-path-c0fullstack/~0xdu"
+],
+"03re": [
+"Tool Inputs Are Still Inputs",
+"When Tools Fail",
+"https://scrimba.com/ai-engineer-path-c02v/~03re"
+],
+"05ec": [
+"Handling Every Tool Call",
+null,
+"https://scrimba.com/ai-engineer-path-c02v/~05ec"
+],
+"0x54": [
+"Intro to MCP",
+"Recap and Where MCP Is Heading",
+"https://scrimba.com/ai-engineer-path-c02v/~0x54"
+],
+"023x": [
+"Health Endpoint",
+null,
+"https://scrimba.com/ai-engineer-path-c02v/~023x"
+],
+"02rn": [
+"Welcome to Advanced React",
+"Summarize Challenge - Compound Components in React",
+"https://scrimba.com/fullstack-path-c0fullstack/~02rn"
+],
+"010a": [
+"Prop Drilling Problem #2 - Implicit State",
+"onToggle event listener",
+"https://scrimba.com/fullstack-path-c0fullstack/~010a"
+],
+"0110": [
+"Menu onClose event",
+"Reusability section recap",
+"https://scrimba.com/fullstack-path-c0fullstack/~0110"
+],
+"014h": [
+"Performance Intro",
+"Solo Project - Component Library++",
+"https://scrimba.com/fullstack-path-c0fullstack/~014h"
+],
+"0137": [
+"Using Links to add search params",
+"Section wrapup",
+"https://scrimba.com/fullstack-path-c0fullstack/~0137"
+],
+"01i": [
+"Your next big step in AI engineering",
+"Query embeddings using similarity search",
+"https://scrimba.com/ai-engineer-path-c02v/~01i"
+],
+"01s": [
+"Create a conversational response using OpenAI",
+"Error handling",
+"https://scrimba.com/ai-engineer-path-c02v/~01s"
+],
+"020": [
+"Query database and manage multiple matches",
+"Retrieval-augmented generation (RAG)",
+"https://scrimba.com/ai-engineer-path-c02v/~020"
+],
+"03ns": [
+"Customer support ai agent intro",
+"Challenge: Vector database retrieval",
+"https://scrimba.com/ai-engineer-path-c02v/~03ns"
+],
+"0z5g": [
+"Agentic retrieval routing",
+"Complete customer support ai agent",
+"https://scrimba.com/ai-engineer-path-c02v/~0z5g"
+],
+"018e": [
+"Interview Questions: React Limitations",
+"Interview Question: Got any questions for me?",
+"https://scrimba.com/fullstack-path-c0fullstack/~018e"
+]
+}

@@ -1,4 +1,4 @@
-import { DAYS, KC, TOTAL, W, notionUrl, wk } from '../lib/plan'
+import { DAYS, KC, TOTAL, W, fmtD, notionUrl, wk } from '../lib/plan'
 import { useStore } from '../lib/store.jsx'
 import { celebrate } from '../lib/fx'
 import Bdi from './Bdi.jsx'
@@ -15,8 +15,8 @@ function Item({ st }) {
     <>
       {open
         ? <a className="stt sa" href={st.l[0][1]} target="_blank" rel="noopener"><Bdi>{st.t}</Bdi> ↗</a>
-        : <span className="stt"><Bdi>{st.t}</Bdi></span>}
-      {st.n && <span className="stn"><Bdi>{st.n}</Bdi></span>}
+        : <span className="stt" dir="auto"><Bdi>{st.t}</Bdi></span>}
+      {st.n && <span className="stn" dir="auto"><Bdi>{st.n}</Bdi></span>}
       {!open && <Links l={st.l} />}
     </>
   )
@@ -28,7 +28,7 @@ function Steps({ steps, alt }) {
   return (
     <div className="tsteps">
       {one ? (
-        <div className="st one"><span className="stt"><Bdi>{steps[0].t}</Bdi></span><Links l={steps[0].l} /></div>
+        <div className="st one"><Item st={steps[0]} /></div>
       ) : (
         <ol>{steps.map((st, j) => (
           <li key={j} className="st">
@@ -50,6 +50,25 @@ function Steps({ steps, alt }) {
   )
 }
 
+function Goal({ x }) {
+  if (!x.goal && !x.dw) return null
+  return (
+    <>
+      {x.goal && <p className="tgoal"><b>Goal:</b> <Bdi>{x.goal}</Bdi></p>}
+    </>
+  )
+}
+
+function DoneWhen({ dw }) {
+  if (!dw || !dw.length) return null
+  return (
+    <div className="tdw">
+      <b>✅ Done when</b>
+      <ul>{dw.map((d) => <li key={d}><Bdi>{d}</Bdi></li>)}</ul>
+    </div>
+  )
+}
+
 function Heat({ sel, setSel }) {
   const { dayDone, now } = useStore()
   let full = 0, td = 0, ta = 0
@@ -67,7 +86,7 @@ function Heat({ sel, setSel }) {
     <div className="hist">
       <div className="track-head"><h3>سجل الأيام</h3><span className="muted" style={{ fontSize: 13.5 }}>أيام خلصتها كاملة: {full} | مهام خلصتها: {td} من {ta}</span></div>
       <div className="heat">{cols}</div>
-      <div className="heat-leg"><span><i className="h0" />لسه</span><span><i className="h1" />جزء</span><span><i className="h2" />خلص كله</span><span><i className="hcur" />النهارده</span></div>
+      <div className="heat-leg"><span><i className="h0" />لسه</span><span><i className="h1" />جزء</span><span><i className="h2" />خلص كله</span><span><i className="hcur" />اللي عليه الدور</span></div>
     </div>
   )
 }
@@ -75,7 +94,8 @@ function Heat({ sel, setSel }) {
 export default function Tasks({ sel, setSel }) {
   const { S, set, dayDone, now } = useStore()
   const i = sel, D = DAYS[i - 1], w = wk(D.w), done = dayDone(i), total = D.tasks.length
-  const rel = i === now.rawIdx ? 'النهارده' : i === now.rawIdx + 1 ? 'بكرة' : i === now.rawIdx - 1 ? 'امبارح' : ''
+  const rel = i === now.rawIdx ? 'اللي عليه الدور' : i < now.rawIdx ? 'خلص هدفه' : ''
+  const kind = D.kind === 'light' ? 'يوم مراجعة (الجمعة)' : D.gate ? 'بوابة المرحلة' : D.deep ? 'يوم طويل (السبت)' : 'يوم عادي'
 
   const toggle = (id, on) => {
     set(id, on)
@@ -87,11 +107,11 @@ export default function Tasks({ sel, setSel }) {
       <div className="track-head">
         <div style={{ display: 'grid', gap: 4 }}>
           <SecTitle n={1}>مهام اليوم</SecTitle>
-          <p className="muted" style={{ fontSize: 14 }}>علّم على كل مهمة لما تخلصها. نفس المهام دي في صفحة اليوم في نوشن.</p>
+          <p className="muted" style={{ fontSize: 14 }}>الخطة بتمشي بالإنجاز مش بالتاريخ: اليوم اللي عليه الدور هو أول يوم هدفه (🎯 المهمة الأولى) لسه ما اتعلّمش. علّم على الهدف بس لما كل حاجة في Done when تبقى صح.</p>
         </div>
         <div className="dnav">
           <button className="btn" type="button" aria-label="اليوم اللي قبله" disabled={i <= 1} onClick={() => setSel(i - 1)}>→</button>
-          <button className="btn" type="button" onClick={() => setSel(now.firstDay)}>النهارده</button>
+          <button className="btn" type="button" onClick={() => setSel(now.firstDay)}>اللي عليه الدور</button>
           <button className="btn" type="button" aria-label="اليوم اللي بعده" disabled={i >= TOTAL} onClick={() => setSel(i + 1)}>←</button>
         </div>
       </div>
@@ -99,7 +119,7 @@ export default function Tasks({ sel, setSel }) {
       <div className="dayhead">
         <div>
           <b><Bdi>{D.title}</Bdi></b> {rel && <span className="pill">{rel}</span>}{D.gate && <> <span className="pill gate">بوابة</span></>}
-          <div className="meta">اليوم {i} من {TOTAL} | الأسبوع {D.w}: <Bdi>{w.title}</Bdi>
+          <div className="meta">{kind} | المرحلة: <Bdi>{D.phname}</Bdi> | متوقع {fmtD(D.date)}
             {notionUrl(i) && <> | <a href={notionUrl(i)} target="_blank" rel="noopener" style={{ color: 'var(--accent)' }}>افتح اليوم في نوشن ↗</a></>}
           </div>
         </div>
@@ -110,13 +130,15 @@ export default function Tasks({ sel, setSel }) {
         {D.tasks.map((x, k) => {
           const id = `d${i}_${k}`, on = !!S[id]
           return (
-            <li key={id} className={'task' + (on ? ' on' : '')} style={{ '--c': KC[x.k] || 'var(--accent)', '--i': k }}>
+            <li key={id} dir="ltr" className={'task' + (on ? ' on' : '')} style={{ '--c': KC[x.k] || 'var(--accent)', '--i': k }}>
               <label>
                 <input type="checkbox" id={id} checked={on} onChange={(e) => toggle(id, e.target.checked)} />
                 <span className="ti">{x.ic}</span>
-                <b className="tn"><Bdi>{x.t}</Bdi></b>
+                <b className="tn" dir="auto"><Bdi>{x.t}</Bdi></b>
               </label>
+              <Goal x={x} />
               <Steps steps={x.s} alt={x.alt} />
+              <DoneWhen dw={x.dw} />
             </li>
           )
         })}
@@ -124,7 +146,7 @@ export default function Tasks({ sel, setSel }) {
 
       {done === total && (
         <div className="alldone"><span style={{ fontSize: 24 }}>🎉</span>
-          <div><b>خلصت مهام اليوم ده</b><div className="muted" style={{ fontSize: 13.5 }}>لو لسه عندك وقت، ابدأ في اليوم اللي بعده.</div></div>
+          <div><b>خلصت مهام اليوم ده</b><div className="muted" style={{ fontSize: 13.5 }}>كفاية كده النهارده. اليوم اللي بعده هيبقى أول حاجة بكرة.</div></div>
           {i < TOTAL && <button className="btn primary" type="button" onClick={() => setSel(i + 1)}>اليوم اللي بعده ←</button>}
         </div>
       )}

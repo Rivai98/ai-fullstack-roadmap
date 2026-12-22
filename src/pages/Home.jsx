@@ -1,50 +1,51 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { DAYS, NOTION_HUB, NW, P, PHC, TOTAL, W, fmtD, wk } from '../lib/plan'
+import { DAYS, NOTION_HUB, PHL, P, TOTAL, fmtD } from '../lib/plan'
 import { useStore } from '../lib/store.jsx'
 import { countUp, heroFx } from '../lib/fx'
 import Bdi from '../components/Bdi.jsx'
 import Tasks from '../components/Tasks.jsx'
 
-const STACK = ['JavaScript', 'DOM', 'Node.js', 'Express', 'PostgreSQL', 'TypeScript', 'React', 'Next.js', 'Tailwind', 'Vitest', 'AI SDK', 'Agents', 'MCP', 'RAG', 'pgvector', 'Evals', 'Docker', 'GitHub Actions']
+const STACK = ['JavaScript', 'DOM', 'TypeScript', 'React', 'React Router', 'Node.js', 'Express', 'PostgreSQL', 'Vitest', 'Next.js', 'AI SDK', 'Agents', 'MCP', 'RAG', 'pgvector', 'Python', 'FastAPI', 'Evals']
 
 function Now() {
-  const { now, doneEv, totalEv } = useStore()
+  const { now, S } = useStore()
   const ref = useRef(null)
-  const { cur, dayIdx, nextGate: ng, daysUntil } = now
-  const n = now.curWeek, w = wk(n)
-  const td = DAYS[Math.max(1, dayIdx) - 1]
-  const pct = Math.round((doneEv / totalEv) * 100)
+  const { rawIdx: ptr, phase, nextGate: ng, goalsLeft, late, finished } = now
+  const td = DAYS[ptr - 1]
+  const doneDays = DAYS.filter((d) => S[`d${d.i}_0`]).length
+  const pct = Math.round((doneDays / TOTAL) * 100)
+  const pi = PHL.findIndex((p) => p.k === phase.k) + 1
   useEffect(() => { countUp(ref.current) }, [])
   return (
     <div className="card now" ref={ref}>
       <div className="now-top"><span className="muted">إنت دلوقتي في</span>
-        <span className="pill" style={{ background: `color-mix(in srgb,${PHC(w.ph)} 15%,transparent)`, color: PHC(w.ph) }}>{w.phase}</span></div>
+        <span className="pill" style={{ background: `color-mix(in srgb,${phase.c} 15%,transparent)`, color: phase.c }}>{phase.name}</span></div>
       <div className="nowrow">
         <div style={{ display: 'grid', gap: 6 }}>
-          <div className="big">{cur > NW ? 'خلصت 🎯' : 'الأسبوع ' + n}</div>
-          <div className="muted" style={{ fontSize: 15 }}><Bdi>{w.title}</Bdi> | {w.range}</div>
+          <div className="big">{finished ? 'خلصت 🎯' : 'اليوم ' + ptr}</div>
+          <div className="muted" style={{ fontSize: 15 }}>متوقع {fmtD(td.date)}{late > 0 ? ` | متأخر ${late} يوم عن التقدير، عادي: كمّل من هنا` : ''}</div>
         </div>
-        <div className="ring2" title={`الأسبوع من ${NW}`}>
-          <svg viewBox="0 0 100 100"><circle className="bg" cx="50" cy="50" r="42" /><circle className="arc" cx="50" cy="50" r="42" style={{ '--off': 264 - (264 * n) / NW }} /></svg>
-          <div><span><b>{n}</b>من {NW}</span></div>
+        <div className="ring2" title={`المرحلة ${pi} من ${PHL.length}`}>
+          <svg viewBox="0 0 100 100"><circle className="bg" cx="50" cy="50" r="42" /><circle className="arc" cx="50" cy="50" r="42" style={{ '--off': 264 - (264 * pi) / PHL.length }} /></svg>
+          <div><span><b>{pi}</b>من {PHL.length}</span></div>
         </div>
       </div>
-      <a className="today" href="#tasks"><span>📘 النهارده</span><b><Bdi>{td.topic}</Bdi></b><i>مهام النهارده ↓</i></a>
+      <a className="today" href="#tasks"><span>🎯 اللي عليه الدور</span><b dir="auto"><Bdi>{td.topic}</Bdi></b><i>المهام ↓</i></a>
       <div style={{ display: 'grid', gap: 6 }}>
-        <div className="now-top" style={{ fontSize: 13 }}><span>🛠️ ShipOps الأسبوع ده</span></div>
-        <div style={{ fontSize: 14 }}><Bdi>{w.product}</Bdi></div>
+        <div className="now-top" style={{ fontSize: 13 }}><span>🚪 البوابة الجاية: {ng.gate}</span></div>
+        <div style={{ fontSize: 14 }} dir="ltr"><Bdi>{ng.gate && ng.dw ? ng.dw.join(' · ') : ''}</Bdi></div>
       </div>
       <div style={{ display: 'grid', gap: 6 }}>
-        <div className="now-top" style={{ fontSize: 13 }}><span>اللي خلصته من الخطة</span><span className="num">{doneEv} من {totalEv}</span></div>
+        <div className="now-top" style={{ fontSize: 13 }}><span>اللي خلصته من الخطة</span><span className="num">{doneDays} من {TOTAL}</span></div>
         <div className="meter"><i style={{ '--p': pct + '%' }} /></div>
       </div>
       <div className="stats">
-        <div className="stat"><b className="num">{dayIdx}</b><span>اليوم من {TOTAL}</span></div>
-        <div className="stat"><b className="num">{Math.max(0, TOTAL - dayIdx)}</b><span>يوم فاضل</span></div>
-        <div className="stat"><b className="num">{daysUntil(ng.gdate)}</b><span>يوم لـ{ng.gate}</span></div>
+        <div className="stat"><b className="num">{doneDays}</b><span>يوم خلصت هدفه</span></div>
+        <div className="stat"><b className="num">{goalsLeft(ng.gateDay)}</b><span>هدف للبوابة</span></div>
+        <div className="stat"><b className="num">{TOTAL - doneDays}</b><span>يوم فاضل</span></div>
       </div>
-      <div className="pill gate" style={{ justifySelf: 'start' }}>{ng.gate}: {fmtD(ng.gdate)}</div>
+      <div className="pill gate" style={{ justifySelf: 'start' }}>{ng.gate}: متوقع {fmtD(ng.est)}</div>
     </div>
   )
 }
@@ -64,12 +65,12 @@ export default function Home() {
       <section className="hero">
         <canvas id="heroFx" ref={cv} aria-hidden="true" />
         <div className="lead">
-          <span className="eyebrow">{NW} أسبوع | {fmtD(P.start)} ← {fmtD(P.end)}</span>
+          <span className="eyebrow">{PHL.length} مراحل | بدأت {fmtD(P.start)} | التواريخ تقدير بس</span>
           <h1>من الرجوع للكود لحد وظيفة <span className="shine" style={{ whiteSpace: 'nowrap' }}>AI Full-Stack</span> <span className="shine">Engineer</span></h1>
-          <p className="muted">خطة متدرجة على طريقة Scrimba: منتج واحد اسمه <b>ShipOps</b> بيكبر معاك من أول يوم. كل حاجة تتعلمها النهارده تبنيها فيه النهارده. وبعده مشروع تاني <b>Manhaj RAG</b>، وDSA كل يوم، والتقديم من أول يوم. نفس المهام بالظبط موجودة في <a href={NOTION_HUB} target="_blank" rel="noopener" style={{ color: 'var(--accent)', fontWeight: 600 }}>نوشن</a>.</p>
+          <p className="muted">كورس واحد بالترتيب (<b>Scrimba Fullstack</b> وبعده <b>Scrimba AI Engineer</b>)، وهدف واحد واضح كل يوم بالإنجليزي، وكل مرحلة بتخلص بشروط مش بتاريخ. JavaScript ← TypeScript ← React، وبعدها <b>ShipOps</b> ← الباك إند ← AI ← <b>Manhaj</b>. وDSA كل يوم. كل قاعدة هنا مبنية على أبحاث، شوفها في <Link to="/today" style={{ color: 'var(--accent)', fontWeight: 600 }}>يومك</Link>. نفس المهام في <a href={NOTION_HUB} target="_blank" rel="noopener" style={{ color: 'var(--accent)', fontWeight: 600 }}>نوشن</a>.</p>
           <div className="dnav" style={{ marginTop: 6 }}>
-            <Link className="btn primary" to="/path">المسار أسبوع بأسبوع ←</Link>
-            <Link className="btn" to="/today">شكل يومك</Link>
+            <Link className="btn primary" to="/path">المراحل والأسابيع ←</Link>
+            <Link className="btn" to="/today">يومك والأبحاث</Link>
           </div>
         </div>
         <Now />
