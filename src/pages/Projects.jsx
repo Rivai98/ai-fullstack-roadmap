@@ -14,11 +14,7 @@ const PR = [
     idea: 'مساعد عربي/إنجليزي بيجاوب من المناهج بالمصدر، ومعاه evals بأرقام حقيقية.',
     L: [['Frontend', ['Next.js', 'Streaming chat']], ['Backend', ['TypeScript', 'Background jobs']], ['Database', ['PostgreSQL', 'pgvector']], ['AI', ['Embeddings', 'Hybrid search', 'Evals']], ['Infra', ['Tracing', 'CI']]],
     items: ['لينك شغال', 'Eval report', 'فيديو ديمو'] },
-  { n: 'Job Copilot', ic: '🎯', w: 'اختياري · بعد الخطة', c: 'var(--p3)', opt: true,
-    idea: 'مساعد للتقديم على الشغل: تحط وصف الوظيفة، يقارنه بالـCV بتاعك، ويطلّع CV ورسالة مناسبين للوظيفة، ويتابع طلباتك وإمتى تعمل follow-up. ومعاه تطبيق موبايل بـ Expo، وده بيستغل خبرتك في الموبايل.',
-    L: [['Frontend', ['Next.js', 'Expo (React Native)']], ['Backend', ['TypeScript', 'tRPC أو REST']], ['Database', ['PostgreSQL']], ['AI', ['Structured output', 'CV matching', 'Evals']], ['Infra', ['Vercel', 'EAS Build']]],
-    items: ['لينك شغال', 'تطبيق موبايل', 'فيديو ديمو'] },
-  { n: 'سيستم القطر', ic: '🚆', w: 'RailOps · اختياري · بعد الخطة', c: 'var(--int)', opt: true,
+  { n: 'سيستم القطر', ic: '🚆', w: 'RailOps · المشروع التالت · اختياري · System Design', c: 'var(--int)', opt: true,
     idea: 'سيستم محطة قطر: الراكب يدوّر على رحلة ويحجز كرسي، والمحطة تتابع مواعيد القطارات والتأخير لايف على شاشة، وAI بيرد على أسئلة الركاب من جدول الرحلات. مشروع System Design قوي: حجز كراسي من غير تكرار، وتحديثات لحظية، وزحمة.',
     L: [['Frontend', ['Next.js', 'شاشة المحطة لايف']], ['Backend', ['Node', 'TypeScript', 'WebSockets']], ['Database', ['PostgreSQL', 'Row locking', 'Redis']], ['AI', ['مساعد الركاب', 'Structured output']], ['Infra', ['Docker', 'Load test']]],
     items: ['لينك شغال', 'حجز بدون تكرار تحت ضغط', 'design doc'] },
@@ -29,9 +25,9 @@ export default function Projects() {
     <section id="projects-sec" data-nav="المشاريع" className="card" style={{ display: 'grid', gap: 16 }}>
       <div style={{ display: 'grid', gap: 4 }}>
         <SecTitle n={4}>المشاريع</SecTitle>
-        <p className="muted" style={{ fontSize: 14 }}>مشروعين أساسيين عميقين أحسن من كتير سطحيين: ShipOps بيكبر معاك من أسبوع 1 لأسبوع 17، وManhaj من أسبوع 19 لأسبوع 21 (Python + FastAPI + RAG). وفيه مشروعين اختياريين بعد ما الخطة تخلص: Job Copilot وسيستم القطر، لو لسه ما اشتغلتش أو حابب تقوّي الـCV أكتر.</p>
+        <p className="muted" style={{ fontSize: 14 }}>3 مشاريع بس: ShipOps وManhaj أساسيين، وسيستم القطر (RailOps) مشروع تالت اختياري للـSystem Design بعد ما الأساسيين يخلصوا.</p>
       </div>
-      <div className="projgrid four">
+      <div className="projgrid">
         {PR.map((p) => (
           <article key={p.n} className="pc" style={{ '--c': p.c }}>
             <header className="pc-h"><span className="pc-ic">{p.ic}</span><div className="pc-t"><h3>{p.n}</h3><span className="pc-w">{p.w}</span></div></header>

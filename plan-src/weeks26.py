@@ -345,7 +345,7 @@ dict(n=26, ph='p4', title='Mock interviews + التقديم برا', product='ج
   d('تقديم مركّز','تقديم الخليج وremote',
     P(D('موقع الوظايف', JOBS),),
     'تقديم مركّز','10 شركات مختارة (الخليج وremote): CV مخصوص ورسالة لكل واحدة، وreferral لو تقدر.'),
-  o(18, 5, bdesc='CV نهائي، وfollow-ups لكل الطلبات، وخطة الـ4 أسابيع الجاية (Job Copilot أو باقي كورس الـDSA).'),
+  o(18, 5, bdesc='CV نهائي، وfollow-ups لكل الطلبات، وخطة الـ4 أسابيع الجاية (RailOps أو باقي كورس الـDSA).'),
  )),
 ]
 assert len(WEEKS) == 26, len(WEEKS)
