@@ -69,7 +69,7 @@ const STAGES = [
       'Agent بيجاوب من ملفات الشركة (PDF) بالمصدر.',
       'تقييم بوت موجود عند العميل بالأرقام.',
     ],
-    setup: ['اعمل demo كامل لعيادة وهمية بعد البوابة (في أيام الـSolo practice)، وحطه أول حاجة في معرض أعمالك.'],
+    setup: ['اعمل demo كامل لعيادة وهمية بعد البوابة (في وقت مشروع يوم السبت)، وحطه أول حاجة في معرض أعمالك.'],
     show: 'Manhaj: لينك + eval report بالأرقام',
   },
 ]
@@ -128,10 +128,10 @@ const AGENT_TYPES = [
 ]
 
 const AGENT_BUILD = [
-  ['مرحلة AI (1)', 'أول طلب AI وstreaming وstructured output.'],
-  ['مرحلة AI (2)', 'Agent بأدوات، وتأكيد الإنسان قبل أي حاجة بتغيّر داتا.'],
-  ['مرحلة AI (3)', 'MCP وأمان الأدوات.'],
-  ['مرحلة AI (4)', 'Production: tracing وتكلفة، وبعدها بوابة ShipOps AI.'],
+  ['مرحلة AI: الأساسيات', 'أول طلب AI وstreaming وstructured output.'],
+  ['مرحلة AI: Agents', 'Agent بأدوات، وتأكيد الإنسان قبل أي حاجة بتغيّر داتا.'],
+  ['مرحلة AI: MCP', 'MCP وأمان الأدوات.'],
+  ['مرحلة AI: مشروع ShipOps AI', 'النشر والـevals والتكلفة، وبعدها بوابة ShipOps AI.'],
   ['مرحلة Manhaj', 'RAG: الـagent يجاوب من ملفات الشركة، وبعدها بوابة Manhaj.'],
 ]
 
@@ -280,7 +280,7 @@ export default function Freelance() {
         <div className="grid2 plain">
           <div style={{ display: 'grid', gap: 10, alignContent: 'start' }}>
             <h3>هتتعلمه فين في الخطة</h3>
-            <ol className="fl-build">{AGENT_BUILD.map(([w, d]) => <li key={w}><b>{w}</b><br /><Bdi>{d}</Bdi></li>)}</ol>
+            <ol className="fl-build">{AGENT_BUILD.map(([w, d]) => <li key={w}><b><Bdi>{w}</Bdi></b><br /><Bdi>{d}</Bdi></li>)}</ol>
           </div>
           <div style={{ display: 'grid', gap: 10, alignContent: 'start' }}>
             <h3>إزاي تبيعه</h3>

@@ -54,7 +54,7 @@ export default function Today() {
       <div style={{ display: 'grid', gap: 8 }}>
         <h3>ليه الخطة كده؟ الأبحاث اللي وراها</h3>
         <div style={{ overflowX: 'auto' }}>
-          <table className="comp lib">
+          <table className="comp lib evid">
             <thead><tr><th>القاعدة</th><th>البحث</th><th>بيقول إيه، وإزاي اتطبق</th></tr></thead>
             <tbody>
               {EVIDENCE.map(([rule, src, what, url]) => (

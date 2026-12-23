@@ -21,7 +21,7 @@ export default function Apply() {
     <section id="apply" data-nav="التقديم" className="card" style={{ display: 'grid', gap: 16 }}>
       <div style={{ display: 'grid', gap: 4 }}>
         <SecTitle n={6}>التقديم</SecTitle>
-        <p className="muted" style={{ fontSize: 14 }}>إنت عندك خبرة حقيقية: 4 تطبيقات منشورة من شغلك في زون نت. قدّم بيها كل جمعة من دلوقتي، وكل يوم من أول ما تبدأ المشروع الأول.</p>
+        <p className="muted" style={{ fontSize: 14, marginBottom: 14 }}>إنت عندك خبرة حقيقية: 4 تطبيقات منشورة من شغلك في زون نت. قدّم بيها كل جمعة من دلوقتي، وكل يوم من أول ما تبدأ المشروع الأول.</p>
         <div className="jobcta">
           <span className="jc-ic">📨</span>
           <div className="jc-tx"><b>موقع الوظايف</b><span>كل الوظايف المتجمعة في مكان واحد، ومعاها السير الذاتية</span><code dir="ltr">tinyurl.com/omar-jobs-cairo</code></div>

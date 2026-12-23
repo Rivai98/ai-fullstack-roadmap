@@ -34,7 +34,11 @@ export default function Layout({ children }) {
       if (a.offsetLeft < pl || a.offsetLeft + a.offsetWidth > pl + pw) p.scrollTo({ left: a.offsetLeft - pw / 2 + a.offsetWidth / 2, behavior: 'smooth' })
     }
     place(); addEventListener('resize', place)
-    return () => removeEventListener('resize', place)
+    // The web font loads after the first paint and changes every pill's width, so place again then.
+    document.fonts?.ready.then(place)
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(place) : null
+    if (ro && pills.current) { ro.observe(pills.current); pills.current.querySelectorAll('a').forEach((x) => ro.observe(x)) }
+    return () => { removeEventListener('resize', place); ro?.disconnect() }
   }, [pathname])
 
   // Scroll progress bar

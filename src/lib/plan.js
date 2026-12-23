@@ -11,7 +11,7 @@ export const JOBS_URL = 'https://tinyurl.com/omar-jobs-cairo'
 export const notionUrl = (i) => notion[String(i)]
 
 // Short phase names for the UI (one language per label, so nothing gets mixed up on screen)
-export const PH_NAME = { js: 'JavaScript', ts: 'TypeScript', react: 'React', fe: 'واجهة ShipOps', be: 'الباك إند', job: 'جاهز للتقديم', ai: 'AI', rag: 'Manhaj', int: 'الانترفيو' }
+export const PH_NAME = { js: 'JavaScript', ts: 'TypeScript', react: 'React', fe: 'ShipOps', be: 'الباك إند', job: 'جاهز للتقديم', ai: 'AI', rag: 'Manhaj', int: 'الانترفيو' }
 // What each phase is for (Arabic) and what it takes from the course (English, shown on its own line)
 export const PH_DESC = { js: 'ترجّع إيدك على الأساسيات لحد ما تبني صفحة كاملة لوحدك.', ts: 'تكتب نفس الكود بأنواع واضحة ومن غير أخطاء.', react: 'تبني واجهات كاملة لحد تسجيل الدخول.', fe: 'أول نسخة من المشروع على سيرفر وهمي.', be: 'سيرفر حقيقي للمشروع مكان الوهمي.', job: 'المشروع جاهز يتعرض، والتقديم يبقى كل يوم.', ai: 'مساعد ذكي جوه المشروع.', rag: 'المشروع التاني: مساعد بيجاوب من الكتب.', int: 'تدريب على الانترفيو وتصميم الأنظمة.' }
 export const PH_FROM = { js: 'Essential JavaScript · Responsive Design · Accessible Development · APIs & Async JS', ts: 'TypeScript Fundamentals', react: 'UI Design · React Fundamentals · Testing · TypeScript in React · Advanced React', fe: 'Docs only: Vite · React Router · React Hook Form · Zod', be: 'Node.js · Databases · Express.js · TypeScript & Express', job: 'Next.js · Launching Your Career', ai: 'AI Engineering · Context Engineering · Agents · MCP · Deployment', rag: 'RAG and Vector Databases · Vercel AI SDK · Python and FastAPI docs', int: 'Interview Challenges · System Design Primer' }

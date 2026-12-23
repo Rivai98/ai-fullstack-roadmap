@@ -1,4 +1,5 @@
 import { SecTitle } from '../components/Layout.jsx'
+import Bdi from '../components/Bdi.jsx'
 
 // Every card is one link to one site. [name, url, Arabic note]
 const GROUPS = [
@@ -63,7 +64,7 @@ export default function Sources() {
             {items.map(([n, u, d]) => (
               <a key={u} className="src" href={u} target="_blank" rel="noopener">
                 <b className="en">{n} ↗</b>
-                <span>{d}</span>
+                <span><Bdi>{d}</Bdi></span>
               </a>
             ))}
           </div>

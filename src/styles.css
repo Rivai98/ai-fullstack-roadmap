@@ -689,3 +689,14 @@ a.chip{text-decoration:none;color:inherit}
 .tgoal,.tsteps,.tdw{overflow-wrap:anywhere}
 .topt,.topt > *{min-width:0}
 .topt .tl{max-width:100%}
+
+.heat .gap{max-width:none}
+.heat-leg i.hfri{border-style:dashed}
+.lib a{color:inherit}
+@media (max-width:760px){
+  .evid thead{display:none}
+  .evid,.evid tbody,.evid tr,.evid td{display:block;width:100%}
+  .evid tr{padding:10px 0;border-bottom:1px solid var(--line)}
+  .evid td{border:0;padding:2px 0}
+  .evid td:nth-child(2){white-space:normal;font-size:13px}
+}

@@ -9,6 +9,8 @@ const RE = new RegExp(`(${W}(?:(?: |: | - | \\+ | & )(?:${W}|${P}|[0-9]+))*)`, '
 const TAIL = /[.;:,!?]+$/
 export default function Bdi({ children }) {
   if (typeof children !== 'string') return children ?? null
+  // Pure English text needs no help, and marks added to it would flip a dir="auto" line to RTL.
+  if (!/[\u0600-\u06FF]/.test(children)) return children
   return children.split(RE).map((p, i) => {
     if (i % 2 === 0) return p
     const t = (p.match(TAIL) || [''])[0]

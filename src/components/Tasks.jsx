@@ -74,6 +74,8 @@ function Heat({ sel, setSel }) {
   let full = 0, td = 0, ta = 0
   const cols = W.map((w) => (
     <div className="wcol" key={w.n}><small>{w.n}</small>
+      {/* A short first week starts lower, so every Friday sits on the same row. */}
+      {Array.from({ length: Math.max(0, 7 - DAYS.filter((d) => d.w === w.n).length) }, (_, g) => <span className="gap" key={'g' + g} />)}
       {DAYS.filter((d) => d.w === w.n).map((D) => {
         const t = D.tasks.length, d = dayDone(D.i); ta += t; td += d; if (d === t) full++
         const fri = new Date(D.date + 'T00:00:00Z').getUTCDay() === 5
@@ -86,7 +88,7 @@ function Heat({ sel, setSel }) {
     <div className="hist">
       <div className="track-head"><h3>سجل الأيام</h3><span className="muted" style={{ fontSize: 13.5 }}>كل عمود أسبوع، وكل مربع يوم. خلصت {full} يوم كامل، و{td} مهمة من {ta}.</span></div>
       <div className="heat">{cols}</div>
-      <div className="heat-leg"><span><i className="h0" />لسه</span><span><i className="h1" />جزء</span><span><i className="h2" />خلص كله</span><span><i className="hcur" />اللي عليه الدور</span></div>
+      <div className="heat-leg"><span><i className="h0" />لسه</span><span><i className="h1" />جزء</span><span><i className="h2" />خلص كله</span><span><i className="hcur" />اللي عليه الدور</span><span><i className="hfri" />الجمعة: مراجعة خفيفة</span></div>
     </div>
   )
 }
