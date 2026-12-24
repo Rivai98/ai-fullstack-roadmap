@@ -7,11 +7,11 @@
 # - Every lesson day starts with recall and ends with a rebuild from scratch (retrieval practice, generation).
 # - Fridays: weekly retrieval test without AI + weekly review (spaced practice, progress principle).
 # - Phases end on their checkpoint's Done-when list, not on a date. Dates are estimates only.
-# - DSA continues from C++ lesson 10 (2D Arrays Practice) with Dr. Mostafa Saad.
+# - Dr. Mostafa Saad's C++ and DSA courses get a block of hours every day (2 h, rising to 4 h), not a lesson a day:
+#   the lectures are about 2 hours long and one can take days. Progress there is ticked by topic (saad.py).
 import json, re, datetime as dt
 from units import PHASES
-import dsa as DSA
-from weeks import WEEKS as OLD
+import saad as SAAD
 from src import NOTES, REVIEWS, BRAG, JOBS
 
 START = dt.date(2026, 12, 22)  # Tuesday
@@ -21,53 +21,24 @@ def dname(x): return f'{DAYN[x.weekday()]} {x.day} {MON[x.month-1]}'
 def short(x): return f'{x.day} {MON[x.month-1]}'
 def cap(s): return s[:1].upper() + s[1:]
 
-# ---------- DSA: course steps from lesson 10, a practice day after every 3 steps ----------
-def en(t):
-    t = re.sub(r'^واجب ', 'Homework: ', t); t = re.sub(r'^حلول ', 'Solutions: ', t); t = re.sub(r'^حل ', 'Solution: ', t)
-    t = re.sub(r'^مشروع ', 'Project: ', t)
-    t = t.replace(' + واجب ', ' + Homework ').replace('(كمّل)', '(finish)').replace('مراجعة + ', 'Review + ').replace('مراجعة الأسبوع', 'Review of the week')
-    t = t.replace('مناقشة الواجبات (اختياري)', 'Homework discussion (optional)').replace('مسايل مختلطة', 'Mixed problems')
-    return t
-def en_topic(t):
-    return (t.replace('مراجعة', 'Review').replace('مشروع', 'Project').replace('آخر C++ + بداية DSA', 'End of C++ + start of DSA')
-             .replace('مسايل مختلطة', 'Mixed problems'))
-STEPS = [(en_topic(w['topic']), x) for w in DSA.W for x in w['days']]
-STEPS = [s for s in STEPS if not s[1][0].startswith('مراجعة Arrays') and 'بعد الخطة' not in s[1][0]]
-used = {x[3][1] for _, x in STEPS if x[3]}
-POOL = []
-for w in OLD:
-    for name, slug in w['probs']:
-        u = 'https://leetcode.com/problems/' + slug + '/'
-        if u not in used and u not in [p[1] for p in POOL]: POOL.append((name, u))
-
-def lab(x):
-    t = x.replace('كورس C++ (مصطفى سعد)', 'C++ course').replace('كورس DSA (مصطفى سعد)', 'DSA course')
-    t = t.replace('حلول المشروع', 'Project solutions').replace('الحلول', 'Solutions').replace('حلول', 'Solutions').replace('الحل', 'Solution').replace('حل ', 'Solution ')
-    return t
-
-def dsa_task(slot, deep):
-    topic, (title, _d, links, prob) = slot
-    mins = '1 h' if deep else '45 min'
-    t = en(title)
-    if t == 'Practice':
-        s = [dict(t='Finish open homework (25 min)', n='Any homework from the last 3 lessons that you did not finish.'),
-             dict(t=f'Solve: {prob[0]}', n='No hints for the first 20 minutes. Then check the solution and write in Notes what you missed.', l=[[prob[0], prob[1]]])]
-        return dict(ic='🧩', k='dsa', t=f'DSA practice ({mins})', s=s, dw=['Solved or understood the problem', 'One line in Notes about the idea'])
-    kind = 'hw' if t.startswith(('Homework', 'Project')) else 'sol' if t.startswith('Solution') else 'lesson'
-    if kind == 'lesson':
-        topic = topic
-        s = [dict(t=f'C++ course: {t}', n='Code along. Pause and write each example yourself before he does.', l=[[lab(x[0]), x[1]] for x in links])]
-        dw = ['The lesson\'s main code written by you', 'You can explain the idea in one sentence']
-    elif kind == 'hw':
-        links = [[lab(x[0]), x[1]] for x in links]
-        s = [dict(t=f'C++ course: {t}', n='Solve every problem yourself first. Stuck more than 20 minutes on one? Then watch its solution.', l=[list(x) for x in links])]
-        dw = ['Every problem tried by yourself first']
-    else:
-        links = [[lab(x[0]), x[1]] for x in links]
-        s = [dict(t=f'C++ course: {t}', n='Watch only the solutions of the problems you could not solve, then re-solve them from scratch.', l=[list(x) for x in links])]
-        dw = ['Every problem you missed is re-solved from scratch']
-    if prob: s.append(dict(t=f'Extra if time is left: {prob[0]}', l=[[prob[0], prob[1]]]))
-    return dict(ic='🧩', k='dsa', t=f'DSA: {t} ({mins})', s=s, dw=dw)
+# ---------- C++ and DSA with Dr. Mostafa Saad: a block of hours every day, progress by topic ----------
+RAMP = [(1, 120), (3, 150), (4, 180), (5, 210), (6, 240)]  # from week n: minutes a day (2 h, +30 min a week, up to 4 h)
+SAT_MAX = 120  # Saturday also has the 2 h solo project, so the block stays at 2 h there
+def dsa_min(week, deep):
+    m = [x for w, x in RAMP if week >= w][-1]
+    return min(m, SAT_MAX) if deep else m
+def hm(m):
+    h, r = divmod(m, 60)
+    return f'{h} h' + (f' {r}' if r else '')
+def dsa_task(mins, est):
+    t = hm(mins)
+    return dict(ic='🧩', k='dsa', t=f'C++ and DSA with Dr. Mostafa Saad ({t})',
+        goal=f'{t} of focused work on the course, from where you stopped. Depth before speed: one lecture can take several days.',
+        s=[dict(t='Continue the current topic', cur=True, n=f'Watch in short parts. Pause and write every example yourself before he does. On the average estimate, this day falls in: {est}.'),
+           dict(t='Homework before solutions', n='Solve each challenge alone first. Stuck for 30 minutes? Watch only that solution, close it, then solve it again from a blank file.'),
+           dict(t='Tick what you finished', n='On the DSA page of the site, tick a lecture or a homework set only when it is really done.'),
+           dict(t='Log your stopping point (5 min)', n='One line in Notes: the lecture and minute, or the homework and problem number, and what blocked you.', l=[['Notes', NOTES]])],
+        dw=[f'{t} done with a timer and the phone away', 'Every challenge tried alone before its solution', 'Stopping point written in Notes'])
 
 ENG = [
  'Speak 20 min with a voice AI: teach it today\'s lesson like it is a junior developer. Ask it to correct your grammar and pronunciation.',
@@ -182,7 +153,7 @@ seq = [(p, u) for p in PHASES for u in p['units']]
 react_gate = max(i for i, (p, u) in enumerate(seq) if p['k'] == 'react')  # daily applying starts after this
 days, weeks, wk_units = [], [], []
 pending = []  # Scrimba solo projects started but not finished yet
-date, ui, slot_i, step_i, prob_i, wn = START, 0, 0, 0, 0, 1
+date, ui, wn = START, 0, 1
 week_start = START
 PHN = {p['k']: [p['name'], p['c']] for p in PHASES}
 
@@ -196,11 +167,10 @@ def close_week(end):
     if gday: done = gday['tasks'][0]['dw'] + done
     weeks.append(dict(n=wn, ph=phs[-1], phase=' ← '.join(PHN[k][0] for k in phs), title=' + '.join(dict.fromkeys(t.split(':')[0] for t in topics)) or 'مراجعة',
         product=' · '.join(topics[:2]) + (' …' if len(topics) > 2 else ''), goal=next(p['about'] for p in PHASES if p['k'] == phs[-1]),
-        learn=list(dict.fromkeys(topics)), done=done, dsa=' ← '.join(dict.fromkeys(t['dsa_topic'] for t in wd if t.get('dsa_topic'))) or '—',
+        learn=list(dict.fromkeys(topics)), done=done, dsaMin=dsa_min(wn, False),
         gate=('بوابة ' + gday['phname']) if gday else None, buffer=False,
         test='From memory: one line per lesson of the week, then rebuild the week\'s hardest challenge from a blank file. No AI.',
-        start=week_start.isoformat(), end=end.isoformat(), range=f'{short(week_start)} – {short(end)}', gdate=(gday or wd[-1])['date'],
-        probs=[x['l'][0] for d in wd for t in d['tasks'] if t['k'] == 'dsa' for x in t['s'] if x.get('l') and ('leetcode' in x['l'][0][1] or 'codeforces' in x['l'][0][1])]))
+        start=week_start.isoformat(), end=end.isoformat(), range=f'{short(week_start)} – {short(end)}', gdate=(gday or wd[-1])['date']))
     wn += 1; week_start = end + dt.timedelta(days=1)
 
 while ui < len(seq) or (days and days[-1]['kind'] != 'light'):
@@ -227,15 +197,8 @@ while ui < len(seq) or (days and days[-1]['kind'] != 'light'):
         deep = date.weekday() == 5
         p, u = seq[ui]
         g, topic = goal_task(u, ui == 0)
-        # DSA slot
-        if slot_i % 4 == 3:
-            prob = POOL[prob_i % len(POOL)]; prob_i += 1
-            slot = (STEPS[step_i - 1][0], ('Practice', '', [], prob))
-        else:
-            slot = STEPS[step_i]; step_i += 1
-        slot_i += 1
         if u.get('solo'): pending.append(u['solo'])
-        tasks = [g, dsa_task(slot, deep)]
+        tasks = [g, dict(k='dsa', mins=dsa_min(wn, deep))]  # filled in after the walk, when the topic estimates are known
         if deep:
             if pending:
                 sp = pending.pop(0)
@@ -244,12 +207,39 @@ while ui < len(seq) or (days and days[-1]['kind'] != 'light'):
             else:
                 tasks.append(dict(ic='🛠️', k='build', t='Solo practice (2 h)', s=[dict(t='Build something alone', n=p['solo'])]))
         tasks.append(habits(i, ui > react_gate, u['type'] == 'gate', p['k']))
-        days.append(dict(base, kind='work', gate=u['type'] == 'gate', deep=deep, ph=p['k'], phname=p['name'], topic=topic, dsa_topic=slot[0],
+        days.append(dict(base, kind='work', gate=u['type'] == 'gate', deep=deep, ph=p['k'], phname=p['name'], topic=topic,
                          title=f'اليوم {i} · {topic}', tasks=tasks))
         ui += 1
     date += dt.timedelta(days=1)
 
-for d in days: d.pop('dsa_topic', None)
+# ---------- Dr. Mostafa Saad's courses: average days per topic, from the daily hours above ----------
+slots = [(d['i'], d['tasks'][1]['mins']) for d in days if d['kind'] == 'work']   # (plan day, minutes of the block)
+AFTER = RAMP[-1][1]                                                               # after the plan: 4 h a day
+topics, si, left = [], 0, 0.0                                                     # left = minutes still free in slots[si]
+est_of = {}
+for ti, t in enumerate(SAAD.TOPICS):
+    need = SAAD.hours(t) * 60
+    first, ndays, extra = None, 0.0, 0.0
+    while need > 1e-6:
+        if si < len(slots):
+            if left <= 0: left = slots[si][1]
+            if first is None: first = slots[si][0]
+            use = min(left, need); need -= use; left -= use; ndays += use / slots[si][1]
+            est_of.setdefault(slots[si][0], ti)
+            last = slots[si][0]
+            if left <= 1e-6: si += 1; left = 0
+        else:
+            extra += need / AFTER; need = 0
+    inplan = extra == 0
+    topics.append(dict(c=t['c'], name=t['name'], url=t['url'], hours=round(SAAD.hours(t), 1), days=max(1, round(ndays + extra)),
+        first=first, last=last if first is not None else None, after=not inplan, partly=(first is not None and not inplan),
+        items=[dict(kind='lec' if it['kind'] == 'qa' else it['kind'], t=it['t'], **({'u': it['u']} if it.get('u') else {})) for it in t['items']]))
+for d in days:
+    if d['kind'] != 'work': continue
+    ti = est_of.get(d['i'], len(topics) - 1)
+    d['tasks'][1] = dsa_task(d['tasks'][1]['mins'], topics[ti]['name'])
+saad_hours = round(sum(t['hours'] for t in topics))
+plan_hours = round(sum(m for _, m in slots) / 60)
 # Phase summaries: estimated dates + 1 buffer week per phase (planning fallacy)
 phase_list = []
 for p in PHASES:
@@ -258,9 +248,10 @@ for p in PHASES:
     phase_list.append(dict(k=p['k'], name=p['name'], c=p['c'], about=p['about'], first=pd[0]['i'], gateDay=gate['i'], goals=len(pd),
                            est=gate['date'], estBuffer=(dt.date.fromisoformat(gate['date']) + dt.timedelta(days=7 * (len(phase_list) + 1))).isoformat(),
                            gate=gate['tasks'][0]['goal'], dw=gate['tasks'][0]['dw']))
-nprobs = len({x['l'][0][1] for d in days for t in d['tasks'] if t['k'] == 'dsa' for x in t['s'] if x.get('l') and ('leetcode' in x['l'][0][1] or 'codeforces' in x['l'][0][1])})
 plan = dict(version=4, start=START.isoformat(), end=days[-1]['date'], total=len(days), phases=PHN, phaseList=phase_list,
-            weeks=weeks, days=days, dsaProblems=nprobs)
+            weeks=weeks, days=days,
+            saad=dict(ramp=RAMP, satMax=SAT_MAX, hours=saad_hours, planHours=plan_hours, topics=topics))
 json.dump(plan, open('../src/data/plan.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
-print(len(days), 'days,', len(weeks), 'weeks, ends', days[-1]['date'], '| goals', len(seq), '| DSA steps used', step_i, 'of', len(STEPS), '| problems', nprobs)
+print(len(days), 'days,', len(weeks), 'weeks, ends', days[-1]['date'], '| goals', len(seq), '| Saad hours', saad_hours, 'of which in plan', plan_hours)
+for t in topics: print(f"{t['name'][:44]:>44}  {t['hours']:>5} h  {t['days']:>3} days  day {t['first']}–{t['last']}" + ('  (after the plan)' if t['after'] else ''))
 for p in phase_list: print(f"{p['name']:>22}  day {p['first']:>3}–{p['gateDay']:>3}  est {p['est']}  (+buffer {p['estBuffer']})")

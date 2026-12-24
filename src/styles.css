@@ -700,3 +700,34 @@ a.chip{text-decoration:none;color:inherit}
   .evid td{border:0;padding:2px 0}
   .evid td:nth-child(2){white-space:normal;font-size:13px}
 }
+
+/* Dr. Mostafa Saad's courses: daily block, topics and their average days */
+.saadnow{display:grid;gap:4px;margin-top:6px;padding:8px 10px;border-radius:10px;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);background:color-mix(in srgb,var(--c) 7%,transparent);font-size:13.5px}
+.saadnow .sn-item a{color:var(--accent);font-weight:700;text-decoration:none}
+.saadnow button.tl{cursor:pointer;font:inherit;font-size:12.5px;font-weight:700;appearance:none;-webkit-appearance:none;background:var(--accent);color:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:4px 12px}
+.saadnow a.tl{align-self:center}
+.saad-ramp{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.saad-ramp div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:grid;gap:2px;background:var(--bg)}
+.saad-ramp small{color:var(--muted);font-size:12px}
+.saad-ramp b{font-size:14.5px}
+.saad-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.saad-sum div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:2px}
+.saad-sum b{font-size:16px;font-family:var(--display);text-align:right}
+.saad-sum span{font-size:12.5px;color:var(--muted)}
+.saad-cur{display:grid;gap:2px;padding:10px 14px;border-radius:12px;background:var(--accent-soft);border:1px solid var(--accent);font-size:14px}
+.saad-cur b{text-align:right}
+.stopic{border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.stopic.live{border-color:var(--accent)}
+.stopic summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:10px 14px}
+.stopic summary::-webkit-details-marker{display:none}
+.stopic .st-name{font-weight:700;font-size:14.5px}
+.stopic .st-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.sitems{list-style:none;margin:0;padding:4px 14px 12px;display:grid;gap:4px;border-top:1px dashed var(--line)}
+.sitems li{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;font-size:14px;padding:4px 0}
+.sitems label{display:flex;gap:8px;align-items:center;cursor:pointer;min-width:0}
+.sitems li.on label span{text-decoration:line-through;color:var(--muted)}
+.sitems .si-k{font-size:12px;color:var(--muted)}
+.sitems a{color:var(--accent);text-decoration:none;font-weight:700}
+.saad-how{display:grid;gap:4px;font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px}
+.saad-how b{color:var(--ink)}
+@media (max-width:760px){.saad-ramp{grid-template-columns:repeat(2,1fr)}.saad-sum{grid-template-columns:repeat(2,1fr)}.stopic summary{align-items:flex-start;flex-direction:column}}

@@ -1,4 +1,5 @@
-import { DAYS, KC, PHN, TOTAL, W, fmtD, notionUrl } from '../lib/plan'
+import { Link } from 'react-router-dom'
+import { DAYS, KC, PHN, TOTAL, W, fmtD, notionUrl, saadKey, saadNow } from '../lib/plan'
 import { useStore } from '../lib/store.jsx'
 import { celebrate } from '../lib/fx'
 import Bdi from './Bdi.jsx'
@@ -9,6 +10,26 @@ function Links({ l }) {
   return <span className="sl">{l.map(([lb, url]) => <a key={url + lb} className="tl" href={url} target="_blank" rel="noopener"><Bdi>{lb}</Bdi> ↗</a>)}</span>
 }
 
+// The current spot in Dr. Mostafa Saad's courses. It follows the ticks on the DSA page, not the day.
+function SaadNow() {
+  const { S, set } = useStore()
+  const n = saadNow(S)
+  if (n.finished) return <span className="saadnow"><b>Both courses are finished.</b> Use this block for LeetCode problems by topic.</span>
+  const kind = { lec: 'Lecture', hw: 'Homework', proj: 'Project' }[n.item.kind]
+  return (
+    <span className="saadnow">
+      <span><b>Now: {n.topic.name}</b> · about {n.topic.days} days on average · {n.done} of {n.total} items done</span>
+      <span className="sn-item">
+        {kind}: {n.item.u ? <a href={n.item.u} target="_blank" rel="noopener">{n.item.t} ↗</a> : <a href={n.topic.url} target="_blank" rel="noopener">{n.item.t} ↗</a>}
+      </span>
+      <span className="sl">
+        <button type="button" className="tl" onClick={() => set(saadKey(n.ti, n.ii), true)}>✓ I finished this one</button>
+        <Link className="tl" to="/dsa">All topics</Link>
+      </span>
+    </span>
+  )
+}
+
 function Item({ st }) {
   const open = st.l && st.l.length === 1 && st.l[0][0] === 'افتح'
   return (
@@ -17,6 +38,7 @@ function Item({ st }) {
         ? <a className="stt sa" href={st.l[0][1]} target="_blank" rel="noopener"><Bdi>{st.t}</Bdi> ↗</a>
         : <span className="stt" dir="auto"><Bdi>{st.t}</Bdi></span>}
       {st.n && <span className="stn" dir="auto"><Bdi>{st.n}</Bdi></span>}
+      {st.cur && <SaadNow />}
       {!open && <Links l={st.l} />}
     </>
   )

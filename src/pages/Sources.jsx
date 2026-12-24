@@ -6,7 +6,7 @@ const GROUPS = [
   ['الأساسي', 'دول اللي ماشي عليهم كل يوم.', [
     ['Scrimba Fullstack Path', 'https://scrimba.com/fullstack-path-c0fullstack', 'الكورس الأساسي. كل يوم ليه دروس محددة منه.'],
     ['Scrimba AI Engineer Path', 'https://scrimba.com/ai-engineer-path-c02v', 'بعد الكورس الأساسي، في مرحلة الذكاء الاصطناعي.'],
-    ['C++ (Dr. Mostafa Saad)', 'https://cskilled.mykajabi.com/products/c', 'وقت حل المسائل كل يوم، من درس 10.'],
+    ['C++ (Dr. Mostafa Saad)', 'https://cskilled.mykajabi.com/products/c', 'وقت ثابت كل يوم، من محاضرة 10.'],
     ['DSA (Dr. Mostafa Saad)', 'https://cskilled.mykajabi.com/products/c-5', 'بعد ما تخلص كورس C++.'],
   ]],
   ['اختياري: لو حاجة مش واضحة', 'كورساتك التانية. مش في الأيام، بترجع لها بس لو درس ما اتفهمش.', [

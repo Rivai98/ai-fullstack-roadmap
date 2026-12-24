@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { DAYS, NW, PHC, PHN, PH_DESC, PH_FROM, W, fmtD, weekLabel, weekPhases, wk } from '../lib/plan'
+import { DAYS, NW, PHC, PHN, PH_DESC, PH_FROM, W, fmtD, hoursAr, weekLabel, weekPhases, wk } from '../lib/plan'
 import { useStore } from '../lib/store.jsx'
 import { SecTitle } from '../components/Layout.jsx'
 
@@ -33,8 +33,8 @@ function Detail({ i }) {
               {d.kind !== 'light' && <span className="enline">{d.topic}</span>}
             </Link></li>
           ))}</ul></div>
-        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🧩 الـDSA في الأسبوع ده</b>
-          <span className="enline">{w.dsa.split(' ← ').join(' → ')}</span></div>
+        <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🧩 كورسات د. مصطفى سعد</b>
+          <span className="muted" style={{ fontSize: 14 }}>{hoursAr(w.dsaMin)} كل يوم في الأسبوع ده، والسبت ساعتين. <Link to="/dsa">المواضيع ومتوسط أيامها</Link></span></div>
         <div className="navbtns">
           <button className="btn" disabled={i === 1} onClick={() => navigate(`/path/${i - 1}`)}>→ الأسبوع اللي قبله</button>
           <button className="btn" disabled={i === NW} onClick={() => navigate(`/path/${i + 1}`)}>الأسبوع اللي بعده ←</button>

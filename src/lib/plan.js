@@ -60,3 +60,19 @@ export function getNow(S = {}) {
 
 // Colors for task kinds (same as the old site)
 export const KC = { english: 'var(--int)', learn: 'var(--buf)', goal: 'var(--accent)', habit: 'var(--int)', build: 'var(--p1)', dsa: 'var(--p2)', apply: 'var(--gate)', log: 'var(--accent)', review: 'var(--p2)', test: 'var(--int)', catch: 'var(--prep)' }
+
+// Dr. Mostafa Saad's C++ and DSA courses: a daily block of hours, progress ticked by topic item (ms_<topic>_<item>).
+export const SAAD = plan.saad
+export const saadKey = (ti, ii) => `ms_${ti}_${ii}`
+export const hoursAr = (m) => ({ 120: 'ساعتين', 150: 'ساعتين ونص', 180: '3 ساعات', 210: '3 ساعات ونص', 240: '4 ساعات' }[m] || (m / 60) + ' ساعة')
+export const SAAD_ITEMS = SAAD.topics.reduce((a, t) => a + t.items.length, 0)
+// "Now" in the courses = the first item that is not ticked yet.
+export function saadNow(S = {}) {
+  let done = 0, cur = null
+  SAAD.topics.forEach((t, ti) => t.items.forEach((it, ii) => {
+    if (S[saadKey(ti, ii)]) done++
+    else if (!cur) cur = { ti, ii, topic: t, item: it }
+  }))
+  return { ...(cur || {}), done, total: SAAD_ITEMS, finished: !cur }
+}
+export const saadTopicDone = (S, ti) => SAAD.topics[ti].items.filter((_, ii) => S[saadKey(ti, ii)]).length
