@@ -34,7 +34,7 @@ function Detail({ i }) {
             </Link></li>
           ))}</ul></div>
         <div style={{ display: 'grid', gap: 6 }}><b style={{ fontSize: 14 }}>🧩 كورسات د. مصطفى سعد</b>
-          <span className="muted" style={{ fontSize: 14 }}>{hoursAr(w.dsaMin)} كل يوم في الأسبوع ده، والسبت ساعتين. <Link to="/dsa">المواضيع ومتوسط أيامها</Link></span></div>
+          <span className="muted" style={{ fontSize: 14 }}>{hoursAr(w.dsaMin)} كل يوم في الأسبوع ده، والسبت ساعة. <Link to="/dsa">المواضيع ومتوسط أيامها</Link></span></div>
         <div className="navbtns">
           <button className="btn" disabled={i === 1} onClick={() => navigate(`/path/${i - 1}`)}>→ الأسبوع اللي قبله</button>
           <button className="btn" disabled={i === NW} onClick={() => navigate(`/path/${i + 1}`)}>الأسبوع اللي بعده ←</button>

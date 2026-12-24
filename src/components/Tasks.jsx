@@ -119,7 +119,7 @@ export default function Tasks({ sel, setSel }) {
   const { S, set, dayDone, now } = useStore()
   const i = sel, D = DAYS[i - 1], done = dayDone(i), total = D.tasks.length
   const rel = i === now.rawIdx ? 'اللي عليه الدور' : i < now.rawIdx ? 'خلص هدفه' : ''
-  const kind = D.kind === 'light' ? 'يوم مراجعة' : D.gate ? 'بوابة المرحلة، من غير مساعدة' : D.deep ? 'يوم طويل (السبت)' : 'يوم عادي'
+  const kind = D.kind === 'light' ? 'يوم مراجعة' : D.gate ? 'بوابة المرحلة، من غير مساعدة' : D.deep ? 'السبت: يوم المشروع' : 'يوم عادي'
 
   const toggle = (id, on) => {
     set(id, on)

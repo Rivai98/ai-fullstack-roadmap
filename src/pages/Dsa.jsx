@@ -9,18 +9,12 @@ const COURSES = [
   ['دبلومة C++ والبرمجة الكائنية، من محاضرة 10', (t) => t.c === 'cpp'],
   ['دبلومة هياكل البيانات والخوارزميات', (t) => t.c !== 'cpp'],
 ]
-// "From week n" steps of the daily block, as readable labels
-const rampLabel = (i) => {
-  const [w] = SAAD.ramp[i], next = SAAD.ramp[i + 1]
-  if (!next) return `من الأسبوع ${w}`
-  return next[0] - w > 1 ? `الأسبوع ${w} و${next[0] - 1}` : `الأسبوع ${w}`
-}
-
 export default function Dsa() {
   const { S, set } = useStore()
   const now = saadNow(S)
   const afterH = SAAD.topics.filter((t) => t.after).reduce((a, t) => a + t.hours, 0)
-  const weekH = (SAAD.ramp[SAAD.ramp.length - 1][1] * 5 + SAAD.satMax) / 60
+  const B = SAAD.blocks
+  const weekH = (B.dayApply * 5 + B.sat + B.fri) / 60
   const lastIn = [...SAAD.topics].reverse().find((t) => !t.after)
   const when = (t) => (t.first == null ? 'بعد الخطة' : `اليوم ${t.first} لـ${t.last}${t.partly ? '، وباقيه بعد الخطة' : ''} | ${fmtD(DAYS[t.first - 1].date)}`)
 
@@ -28,17 +22,18 @@ export default function Dsa() {
     <section id="dsa-sec" data-nav="DSA" className="card" style={{ display: 'grid', gap: 16 }}>
       <div style={{ display: 'grid', gap: 4 }}>
         <SecTitle n={7}>كورسات د. مصطفى سعد</SecTitle>
-        <p className="muted" style={{ fontSize: 14 }}>دي أساسيات، فليها وقت ثابت كل يوم مش درس في اليوم. المحاضرة حوالي ساعتين، وممكن تاخد منك كذا يوم بين المشاهدة والحل. علّم على المحاضرة أو الواجب لما يخلص فعلاً، ومهمة اليوم بتوريك اللي عليه الدور.</p>
+        <p className="muted" style={{ fontSize: 14 }}>دي أساسيات، فليها وقت ثابت كل يوم من أول يوم مش درس في اليوم. المحاضرة حوالي ساعتين، وممكن تاخد منك كذا يوم بين المشاهدة والحل. علّم على المحاضرة أو الواجب لما يخلص فعلاً، ومهمة اليوم بتوريك اللي عليه الدور.</p>
       </div>
 
       <div style={{ display: 'grid', gap: 8 }}>
         <h3>الوقت كل يوم</h3>
         <div className="saad-ramp">
-          {SAAD.ramp.map(([w, m], i) => <div key={w}><small>{rampLabel(i)}</small><b>{hoursAr(m)}</b></div>)}
-          <div><small>السبت</small><b>{hoursAr(SAAD.satMax)}</b></div>
-          <div><small>الجمعة</small><b>راحة</b></div>
+          <div><small>من الأحد للخميس</small><b>{hoursAr(B.day)}</b></div>
+          <div><small>بعد بوابة React</small><b>{hoursAr(B.dayApply)}</b></div>
+          <div><small>السبت، يوم المشروع</small><b>{hoursAr(B.sat)}</b></div>
+          <div><small>الجمعة</small><b>{hoursAr(B.fri)}</b></div>
         </div>
-        <span className="muted" style={{ fontSize: 13.5 }}>السبت ساعتين بس عشان فيه ساعتين لمشروع Scrimba.</span>
+        <span className="muted" style={{ fontSize: 13.5 }}>اليوم {SAAD.dayHours} ساعات: هدف الكورس الأساسي 3 ساعات ونص، والعادات نص ساعة، والباقي للكورسات دي. بعد بوابة React نص ساعة منهم بتروح للتقديم.</span>
       </div>
 
       <div className="saad-sum">

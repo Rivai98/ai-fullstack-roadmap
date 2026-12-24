@@ -706,7 +706,7 @@ a.chip{text-decoration:none;color:inherit}
 .saadnow .sn-item a{color:var(--accent);font-weight:700;text-decoration:none}
 .saadnow button.tl{cursor:pointer;font:inherit;font-size:12.5px;font-weight:700;appearance:none;-webkit-appearance:none;background:var(--accent);color:var(--surface);border:1px solid var(--accent);border-radius:999px;padding:4px 12px}
 .saadnow a.tl{align-self:center}
-.saad-ramp{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.saad-ramp{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .saad-ramp div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:grid;gap:2px;background:var(--bg)}
 .saad-ramp small{color:var(--muted);font-size:12px}
 .saad-ramp b{font-size:14.5px}

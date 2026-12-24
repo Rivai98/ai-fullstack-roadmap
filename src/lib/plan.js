@@ -64,7 +64,12 @@ export const KC = { english: 'var(--int)', learn: 'var(--buf)', goal: 'var(--acc
 // Dr. Mostafa Saad's C++ and DSA courses: a daily block of hours, progress ticked by topic item (ms_<topic>_<item>).
 export const SAAD = plan.saad
 export const saadKey = (ti, ii) => `ms_${ti}_${ii}`
-export const hoursAr = (m) => ({ 120: 'ساعتين', 150: 'ساعتين ونص', 180: '3 ساعات', 210: '3 ساعات ونص', 240: '4 ساعات' }[m] || (m / 60) + ' ساعة')
+export const hoursAr = (m) => {
+  const h = Math.floor(m / 60), r = m % 60
+  const hh = h === 0 ? '' : h === 1 ? 'ساعة' : h === 2 ? 'ساعتين' : h + ' ساعات'
+  const rr = r === 0 ? '' : r === 30 && h ? 'ونص' : (h ? 'و' : '') + r + ' دقيقة'
+  return [hh, rr].filter(Boolean).join(' ')
+}
 export const SAAD_ITEMS = SAAD.topics.reduce((a, t) => a + t.items.length, 0)
 // "Now" in the courses = the first item that is not ticked yet.
 export function saadNow(S = {}) {

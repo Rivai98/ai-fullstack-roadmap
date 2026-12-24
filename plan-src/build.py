@@ -7,7 +7,8 @@
 # - Every lesson day starts with recall and ends with a rebuild from scratch (retrieval practice, generation).
 # - Fridays: weekly retrieval test without AI + weekly review (spaced practice, progress principle).
 # - Phases end on their checkpoint's Done-when list, not on a date. Dates are estimates only.
-# - Dr. Mostafa Saad's C++ and DSA courses get a block of hours every day (2 h, rising to 4 h), not a lesson a day:
+# - Study is the full-time job: every day is 8 working hours (DAY). Extra time is optional overtime.
+# - Dr. Mostafa Saad's C++ and DSA courses get the rest of the 8 hours every day (about 4 h), not a lesson a day:
 #   the lectures are about 2 hours long and one can take days. Progress there is ticked by topic (saad.py).
 import json, re, datetime as dt
 from units import PHASES
@@ -22,11 +23,14 @@ def short(x): return f'{x.day} {MON[x.month-1]}'
 def cap(s): return s[:1].upper() + s[1:]
 
 # ---------- C++ and DSA with Dr. Mostafa Saad: a block of hours every day, progress by topic ----------
-RAMP = [(1, 120), (3, 150), (4, 180), (5, 210), (6, 240)]  # from week n: minutes a day (2 h, +30 min a week, up to 4 h)
-SAT_MAX = 120  # Saturday also has the 2 h solo project, so the block stays at 2 h there
-def dsa_min(week, deep):
-    m = [x for w, x in RAMP if week >= w][-1]
-    return min(m, SAT_MAX) if deep else m
+DAY = 480    # 8 working hours, every day
+GOAL = 210   # the day's goal: recall 10 + Scrimba 150 + rebuild 45 + push 5
+SOLO = 180   # Saturday: the Scrimba solo project
+FRI = dict(test=45, review=20, english=30, apply=45)   # Friday's review tasks; catch-up takes what is left
+def saad_min(deep, habit_min):
+    """The courses get what is left of the 8 hours after the goal, the habits and (on Saturday) the solo project."""
+    return DAY - GOAL - habit_min - (SOLO if deep else 0)
+SAAD_FRI = 240
 def hm(m):
     h, r = divmod(m, 60)
     return f'{h} h' + (f' {r}' if r else '')
@@ -50,6 +54,7 @@ ENG = [
 LOG = 'Write 3 lines in Notes: what I learned, what confused me (set its review date to tomorrow), and the first step of the next session. Then tick today\'s goal.'
 ROLES = 'Full Stack or Frontend (React) roles. Priority: Egypt, then the Gulf, then remote.'
 
+def habit_min(daily_apply, gate): return 30 + (30 if daily_apply else 0) + (20 if gate else 0)
 def habits(n_day, daily_apply, gate, phase_k):
     s = [dict(t='English (20 min)', n=ENG[n_day % len(ENG)], l=[['YouGlish', 'https://youglish.com/']])]
     if daily_apply:
@@ -58,7 +63,7 @@ def habits(n_day, daily_apply, gate, phase_k):
     if gate:
         s.append(dict(t='LinkedIn (20 min)', n='Post what you just finished, with a screenshot or the link.'))
     s.append(dict(t='Log (10 min)', n=LOG, l=[['Notes', NOTES], ['Brag doc', BRAG]]))
-    mins = 30 + (30 if daily_apply else 0) + (20 if gate else 0)
+    mins = habit_min(daily_apply, gate)
     return dict(ic='🔁', k='habit', t=f'Daily habits (≈{mins} min)', s=s)
 
 # ---------- optional sources: only for when a lesson is unclear (never required) ----------
@@ -133,7 +138,7 @@ def goal_task(u, first):
             s.append(dict(t=et, n=en_, l=[el]))
             dw.append('Git section finished and one pull request merged')
         s.append(dict(t='Push (5 min)', n='Commit to GitHub with a clear message (repo: scrimba-practice).'))
-        g = dict(ic='🎯', k='goal', t=f'{u["module"]}: {u["main"]} (≈3 h 15)', goal=goal, s=s, dw=dw)
+        g = dict(ic='🎯', k='goal', t=f'{u["module"]}: {u["main"]} (≈3 h 30)', goal=goal, s=s, dw=dw)
         opt = optional(u)
         if opt: g['alt'] = opt
         return g, f'{u["module"]}: {u["main"]}'
@@ -141,7 +146,7 @@ def goal_task(u, first):
         s = [recall] + [dict(t=a, n=b) for a, b in u['steps']]
         if u['links']: s[-1]['l'] = u['links']
         s.append(dict(t='Push (5 min)', n='Commit with a clear message and update the README if something changed.'))
-        return dict(ic='🛠️', k='goal', t=f'{u["title"]} (≈3 h 15)', goal=u['goal'], s=s, dw=u['dw']), u['title']
+        return dict(ic='🛠️', k='goal', t=f'{u["title"]} (≈3 h 30)', goal=u['goal'], s=s, dw=u['dw']), u['title']
     s = [dict(t='Rules', n='No AI and no videos. Official docs (MDN, React, Node) are allowed. One sitting.'),
          dict(t='Build (≤ 3 h)', n='Start from a blank folder and set a 3-hour timer. Build what the goal above says.', l=u['links'] or None),
          dict(t='Check (15 min)', n='Go through every Done-when box. Anything missing becomes your next session\'s first step. The next phase opens only when every box is ticked.')]
@@ -167,7 +172,7 @@ def close_week(end):
     if gday: done = gday['tasks'][0]['dw'] + done
     weeks.append(dict(n=wn, ph=phs[-1], phase=' ← '.join(PHN[k][0] for k in phs), title=' + '.join(dict.fromkeys(t.split(':')[0] for t in topics)) or 'مراجعة',
         product=' · '.join(topics[:2]) + (' …' if len(topics) > 2 else ''), goal=next(p['about'] for p in PHASES if p['k'] == phs[-1]),
-        learn=list(dict.fromkeys(topics)), done=done, dsaMin=dsa_min(wn, False),
+        learn=list(dict.fromkeys(topics)), done=done, dsaMin=max(d['tasks'][1]['mins'] for d in wd if d['kind'] == 'work' and not d['deep']),
         gate=('بوابة ' + gday['phname']) if gday else None, buffer=False,
         test='From memory: one line per lesson of the week, then rebuild the week\'s hardest challenge from a blank file. No AI.',
         start=week_start.isoformat(), end=end.isoformat(), range=f'{short(week_start)} – {short(end)}', gdate=(gday or wd[-1])['date']))
@@ -185,9 +190,10 @@ while ui < len(seq) or (days and days[-1]['kind'] != 'light'):
               s=[dict(t='Write (15 min)', n='One line per goal: ' + ' | '.join(d['topic'] for d in wd) if wd else 'One line per lesson.'),
                  dict(t='Rebuild (30 min)', n='Pick the challenge that was hardest this week and rebuild it from a blank file.')],
               dw=['A line for every goal, from memory', 'The hardest challenge rebuilt without help']),
+         dict(k='dsa', mins=SAAD_FRI),  # filled in after the walk
          dict(ic='🔄', k='review', t='Weekly review (20 min)', s=[dict(t='Answer 4 questions in Weekly Reviews', n='What worked? What stopped me? What did I finish? What will I change next week?', l=[['Weekly Reviews', REVIEWS]]),
               dict(t='Plan next week (if-then)', n='Write when and where you will study each day: "At [time], at [place], I open Scrimba." Plus one plan for your biggest blocker: "If [blocker], then I [action]."')]),
-         dict(ic='📚', k='catch', t='Catch up (1 h)', s=[dict(t='Finish what is open', n='Any goal not ticked yet' + ((', then keep going on your open solo project: ' + ', '.join(pending) + '.') if pending else '.') + ' Nothing open? Redo the test challenge you found hardest, or review your Notes marked for today.', l=[['Notes', NOTES]])]),
+         dict(ic='📚', k='catch', t=f'Catch up ({hm(DAY - sum(FRI.values()) - SAAD_FRI)})', s=[dict(t='Finish what is open', n='Any goal not ticked yet' + ((', then keep going on your open solo project: ' + ', '.join(pending) + '.') if pending else '.') + ' Nothing open? Redo the test challenge you found hardest, or review your Notes marked for today.', l=[['Notes', NOTES]])]),
          dict(ic='🗣️', k='english', t='English with a person (30 min)', s=[dict(t='Conversation', n='30 min on HelloTalk, Tandem or with a tutor. Can\'t find anyone? 30 min with a voice AI and record yourself.', l=[['HelloTalk', 'https://www.hellotalk.com/'], ['Tandem', 'https://www.tandem.net/']])]),
          dict(ic='📨', k='apply', t='Apply (45 min)', s=[dict(t='Applications', n=f'Follow up on old applications, then 2 quality applications. {ROLES}{apply_more}', l=[['Jobs site', JOBS]])]),
         ]
@@ -198,23 +204,25 @@ while ui < len(seq) or (days and days[-1]['kind'] != 'light'):
         p, u = seq[ui]
         g, topic = goal_task(u, ui == 0)
         if u.get('solo'): pending.append(u['solo'])
-        tasks = [g, dict(k='dsa', mins=dsa_min(wn, deep))]  # filled in after the walk, when the topic estimates are known
+        gate_day = u['type'] == 'gate'
+        apply_today = ui > react_gate and not deep   # Saturday is the project day: no applying
+        tasks = [g, dict(k='dsa', mins=saad_min(deep, habit_min(apply_today, gate_day)))]  # filled in after the walk, when the topic estimates are known
         if deep:
             if pending:
                 sp = pending.pop(0)
-                tasks.append(dict(ic='🛠️', k='build', t=f'Solo project: {sp} (2 h)', s=[dict(t=f'Finish the Scrimba solo project «{sp}»', n='Build it from the requirements on Scrimba. No AI. Deploy it and push it to GitHub.' + (f' Still open after this one: {", ".join(pending)}.' if pending else ''))],
+                tasks.append(dict(ic='🛠️', k='build', t=f'Solo project: {sp} ({hm(SOLO)})', s=[dict(t=f'Finish the Scrimba solo project «{sp}»', n='Build it from the requirements on Scrimba. No AI. Deploy it and push it to GitHub.' + (f' Still open after this one: {", ".join(pending)}.' if pending else ''))],
                                   dw=['It meets the requirements listed on Scrimba', 'Deployed with a link and pushed to GitHub']))
             else:
-                tasks.append(dict(ic='🛠️', k='build', t='Solo practice (2 h)', s=[dict(t='Build something alone', n=p['solo'])]))
-        tasks.append(habits(i, ui > react_gate, u['type'] == 'gate', p['k']))
+                tasks.append(dict(ic='🛠️', k='build', t=f'Solo practice ({hm(SOLO)})', s=[dict(t='Build something alone', n=p['solo'])]))
+        tasks.append(habits(i, apply_today, gate_day, p['k']))
         days.append(dict(base, kind='work', gate=u['type'] == 'gate', deep=deep, ph=p['k'], phname=p['name'], topic=topic,
                          title=f'اليوم {i} · {topic}', tasks=tasks))
         ui += 1
     date += dt.timedelta(days=1)
 
 # ---------- Dr. Mostafa Saad's courses: average days per topic, from the daily hours above ----------
-slots = [(d['i'], d['tasks'][1]['mins']) for d in days if d['kind'] == 'work']   # (plan day, minutes of the block)
-AFTER = RAMP[-1][1]                                                               # after the plan: 4 h a day
+slots = [(d['i'], d['tasks'][1]['mins']) for d in days]   # (plan day, minutes of the block)
+AFTER = 240                                    # after the plan: 4 h a day
 topics, si, left = [], 0, 0.0                                                     # left = minutes still free in slots[si]
 est_of = {}
 for ti, t in enumerate(SAAD.TOPICS):
@@ -235,7 +243,6 @@ for ti, t in enumerate(SAAD.TOPICS):
         first=first, last=last if first is not None else None, after=not inplan, partly=(first is not None and not inplan),
         items=[dict(kind='lec' if it['kind'] == 'qa' else it['kind'], t=it['t'], **({'u': it['u']} if it.get('u') else {})) for it in t['items']]))
 for d in days:
-    if d['kind'] != 'work': continue
     ti = est_of.get(d['i'], len(topics) - 1)
     d['tasks'][1] = dsa_task(d['tasks'][1]['mins'], topics[ti]['name'])
 saad_hours = round(sum(t['hours'] for t in topics))
@@ -250,7 +257,7 @@ for p in PHASES:
                            gate=gate['tasks'][0]['goal'], dw=gate['tasks'][0]['dw']))
 plan = dict(version=4, start=START.isoformat(), end=days[-1]['date'], total=len(days), phases=PHN, phaseList=phase_list,
             weeks=weeks, days=days,
-            saad=dict(ramp=RAMP, satMax=SAT_MAX, hours=saad_hours, planHours=plan_hours, topics=topics))
+            saad=dict(blocks=dict(day=saad_min(False, habit_min(False, False)), dayApply=saad_min(False, habit_min(True, False)), sat=saad_min(True, habit_min(False, False)), fri=SAAD_FRI), dayHours=DAY // 60, hours=saad_hours, planHours=plan_hours, topics=topics))
 json.dump(plan, open('../src/data/plan.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
 print(len(days), 'days,', len(weeks), 'weeks, ends', days[-1]['date'], '| goals', len(seq), '| Saad hours', saad_hours, 'of which in plan', plan_hours)
 for t in topics: print(f"{t['name'][:44]:>44}  {t['hours']:>5} h  {t['days']:>3} days  day {t['first']}–{t['last']}" + ('  (after the plan)' if t['after'] else ''))
